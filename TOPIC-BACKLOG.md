@@ -17,7 +17,7 @@ When Search Console data exists (see scripts/gsc_report.py), topics with real im
 - [x] (2026-10-16) `event-t-shirts` — T-shirts for events and festivals: quantities, colours, lead times, cost per guest
 
 ## Print & custom
-- [ ] `custom-hoodies-cheap` — Cheap custom printed hoodies: blank + print cost, minimum orders, DIY vs print shop
+- [x] (2026-10-21) `custom-hoodies-cheap` — Cheap custom printed hoodies: blank + print cost, minimum orders, DIY vs print shop
 - [ ] `screen-print-vs-dtg` — Screen printing vs DTG vs vinyl vs embroidery: price per piece at 10, 50, 250 pcs
 - [ ] `print-on-demand` — Print on demand with Fruit of the Loom blanks: margins, when bulk buying beats POD
 - [ ] `diy-printing` — DIY printing at home (iron-on, vinyl, screen kit) on Fruit of the Loom tees

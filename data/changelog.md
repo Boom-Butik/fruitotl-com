@@ -34,3 +34,10 @@
 - Oversættelser: alle 10 sprog komplette (28 artikler + forside) før ny artikel.
 - Ny artikel: `event-t-shirts` (T-shirts til events og festivaler: antal, farver, leveringstid, pris pr. gæst) på alle 10 sprog; trykpriser genbrugt fra price-per-100; sv med SEK/PostNord.
 - Friskhed: date_modified bumpet på kids, tracksuit, sustainability, deals.
+
+## 2026-10-21
+- Search Console: stadig ikke adgang (service-kontoen mangler adgang til fruitotl.com-ejendommen) — ingen klik/visninger at sammenligne.
+- Priser: ingen ændringer (EUR og SEK).
+- Oversættelser: alle 10 sprog komplette (29 artikler + forside) før ny artikel.
+- Ny artikel: `custom-hoodies-cheap` (billige hoodies med tryk: blank + tryk vs. print on demand vs. DIY) på alle 10 sprog; trykpriser genbrugt fra price-per-100, print on demand-pris tjekket på printful.com/de (fra 24 €); sv med SEK/PostNord.
+- Friskhed: date_modified bumpet på hoodies, vs-gildan, size-guide, bulk-tshirts.
