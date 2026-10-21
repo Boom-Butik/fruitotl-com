@@ -27,6 +27,13 @@ DOMAIN = "https://fruitotl.com"
 SHOP = "https://marmaladeco.com"
 CHECK_ONLY = "--check" in sys.argv
 TODAY = datetime.date.today().isoformat()
+# fruitotl.com is published by Marmalade Co. (official Fruit of the Loom retailer) — never present the site as independent
+PUBLISHER = {"@type":"Organization","@id":"https://marmaladeco.com/#organization","name":"Marmalade Co.",
+             "legalName":"Skønheden i det simple ApS","url":"https://marmaladeco.com/",
+             "identifier":{"@type":"PropertyValue","propertyID":"CVR","value":"44150875"},
+             "address":{"@type":"PostalAddress","streetAddress":"Nørrebrogade 106","postalCode":"2200","addressLocality":"København N","addressCountry":"DK"},
+             "email":"contact@marmaladeco.com",
+             "description":"Official Fruit of the Loom retailer and publisher of fruitotl.com."}
 
 # ---------------------------------------------------------------- helpers
 def read_json(path):
@@ -115,25 +122,25 @@ def rel_prefix(site):
 
 # ---------------------------------------------------------------- prices (content/prices.json)
 PRICE_L10N = {
- "en": {"caption":"What Fruit of the Loom costs in bulk at Marmalade Co. (EUR incl. VAT, incl. €{ship} shipping, prices checked {date})","product":"Product","pcs":"pcs","each":"each","calc_h":"Bulk price calculator","calc_p":"Choose a product and quantity — the total includes the quantity discount (5 % from 3 pcs, 10 % from 5 pcs) and €{ship} shipping.","qty":"Quantity","total":"Total","per_piece":"Per piece","go":"See this product at Marmalade Co.",
+ "en": {"caption":"What Fruit of the Loom costs in packs at Marmalade Co. (EUR incl. VAT; pack prices incl. DHL pickup-point delivery: €{ship}, free from €{free}; prices checked {date})","product":"Product","pcs":"pcs","each":"each","calc_h":"Pack price calculator","calc_p":"Choose a product and quantity — the estimate combines the shop's pack prices (1, 3, 5 and 10 pcs) and adds DHL pickup-point delivery (€{ship}, free from €{free}). Need more than 10? Marmalade Co. also makes personal quotes.","qty":"Quantity","total":"Estimated total","per_piece":"Per piece","go":"See this product at Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"V-neck t-shirt","long-sleeve":"Long-sleeve t-shirt","tank-top":"Tank top","polo":"Polo shirt","shorts":"Shorts","sweatshirt":"Crewneck sweatshirt","sweatpants":"Sweatpants","hoodie":"Hoodie","zip-hoodie":"Zip hoodie"}},
- "de": {"caption":"Was Fruit of the Loom in größeren Mengen bei Marmalade Co. kostet (EUR inkl. MwSt. und {ship} € Versand, Preise geprüft am {date})","product":"Produkt","pcs":"Stk.","each":"pro Stück","calc_h":"Mengenpreis-Rechner","calc_p":"Produkt und Menge wählen — der Gesamtpreis enthält den Mengenrabatt (5 % ab 3 Stück, 10 % ab 5 Stück) und {ship} € Versand.","qty":"Menge","total":"Gesamt","per_piece":"Pro Stück","go":"Dieses Produkt bei Marmalade Co. ansehen",
+ "de": {"caption":"Was Fruit of the Loom im Paket bei Marmalade Co. kostet (EUR inkl. MwSt.; Paketpreise inkl. DHL-Lieferung an einen Paketshop: {ship} €, ab {free} € kostenlos; Preise geprüft am {date})","product":"Produkt","pcs":"Stk.","each":"pro Stück","calc_h":"Paketpreis-Rechner","calc_p":"Produkt und Menge wählen — die Schätzung kombiniert die Paketpreise des Shops (1, 3, 5 und 10 Stück) plus DHL-Lieferung an einen Paketshop ({ship} €, ab {free} € kostenlos). Mehr als 10 Stück? Marmalade Co. erstellt auch individuelle Angebote.","qty":"Menge","total":"Geschätzter Gesamtpreis","per_piece":"Pro Stück","go":"Dieses Produkt bei Marmalade Co. ansehen",
   "names":{"t-shirt":"T-Shirt","v-neck":"T-Shirt mit V-Ausschnitt","long-sleeve":"Langarmshirt","tank-top":"Tanktop","polo":"Poloshirt","shorts":"Shorts","sweatshirt":"Sweatshirt (Rundhals)","sweatpants":"Jogginghose","hoodie":"Hoodie","zip-hoodie":"Zip-Hoodie"}},
- "nl": {"caption":"Wat Fruit of the Loom in grotere aantallen kost bij Marmalade Co. (EUR incl. btw en €{ship} verzending, prijzen gecontroleerd op {date})","product":"Product","pcs":"st.","each":"per stuk","calc_h":"Staffelprijs-calculator","calc_p":"Kies een product en aantal — het totaal is inclusief staffelkorting (5 % vanaf 3 stuks, 10 % vanaf 5 stuks) en €{ship} verzending.","qty":"Aantal","total":"Totaal","per_piece":"Per stuk","go":"Bekijk dit product bij Marmalade Co.",
+ "nl": {"caption":"Wat Fruit of the Loom per pakket kost bij Marmalade Co. (EUR incl. btw; pakketprijzen incl. DHL-levering bij een afhaalpunt: €{ship}, gratis vanaf €{free}; prijzen gecontroleerd op {date})","product":"Product","pcs":"st.","each":"per stuk","calc_h":"Pakketprijs-calculator","calc_p":"Kies een product en aantal — de schatting combineert de pakketprijzen van de winkel (1, 3, 5 en 10 stuks) plus DHL-levering bij een afhaalpunt (€{ship}, gratis vanaf €{free}). Meer dan 10 nodig? Marmalade Co. maakt ook een offerte op maat.","qty":"Aantal","total":"Geschat totaal","per_piece":"Per stuk","go":"Bekijk dit product bij Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"T-shirt met V-hals","long-sleeve":"Longsleeve","tank-top":"Tanktop","polo":"Poloshirt","shorts":"Korte broek","sweatshirt":"Sweater (ronde hals)","sweatpants":"Joggingbroek","hoodie":"Hoodie","zip-hoodie":"Hoodie met rits"}},
- "fr": {"caption":"Prix de Fruit of the Loom en quantité chez Marmalade Co. (EUR TTC, livraison {ship} € incluse, prix vérifiés le {date})","product":"Produit","pcs":"pcs","each":"l'unité","calc_h":"Calculateur de prix en gros","calc_p":"Choisissez un produit et une quantité — le total inclut la remise quantité (5 % dès 3 pièces, 10 % dès 5 pièces) et {ship} € de livraison.","qty":"Quantité","total":"Total","per_piece":"Prix unitaire","go":"Voir ce produit chez Marmalade Co.",
+ "fr": {"caption":"Prix de Fruit of the Loom par lot chez Marmalade Co. (EUR TTC ; prix par lot avec livraison DHL en point relais : {ship} €, offerte dès {free} € ; prix vérifiés le {date})","product":"Produit","pcs":"pcs","each":"l'unité","calc_h":"Calculateur de prix par lot","calc_p":"Choisissez un produit et une quantité — l'estimation combine les prix par lot de la boutique (1, 3, 5 et 10 pièces) et ajoute la livraison DHL en point relais ({ship} €, offerte dès {free} €). Plus de 10 pièces ? Marmalade Co. établit aussi des devis personnalisés.","qty":"Quantité","total":"Total estimé","per_piece":"Prix unitaire","go":"Voir ce produit chez Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"T-shirt col V","long-sleeve":"T-shirt manches longues","tank-top":"Débardeur","polo":"Polo","shorts":"Short","sweatshirt":"Sweat col rond","sweatpants":"Pantalon de jogging","hoodie":"Sweat à capuche","zip-hoodie":"Sweat zippé à capuche"}},
- "es": {"caption":"Cuánto cuesta Fruit of the Loom por cantidad en Marmalade Co. (EUR con IVA y {ship} € de envío incluidos, precios revisados el {date})","product":"Producto","pcs":"uds.","each":"por unidad","calc_h":"Calculadora de precio por cantidad","calc_p":"Elige producto y cantidad: el total incluye el descuento por volumen (5 % desde 3 uds., 10 % desde 5 uds.) y {ship} € de envío.","qty":"Cantidad","total":"Total","per_piece":"Por unidad","go":"Ver este producto en Marmalade Co.",
+ "es": {"caption":"Cuánto cuesta Fruit of the Loom por packs en Marmalade Co. (EUR con IVA; precios por pack con envío DHL a punto de recogida: {ship} €, gratis desde {free} €; precios revisados el {date})","product":"Producto","pcs":"uds.","each":"por unidad","calc_h":"Calculadora de precio por packs","calc_p":"Elige producto y cantidad: la estimación combina los precios por pack de la tienda (1, 3, 5 y 10 uds.) y suma el envío DHL a punto de recogida ({ship} €, gratis desde {free} €). ¿Más de 10? Marmalade Co. también hace presupuestos personalizados.","qty":"Cantidad","total":"Total estimado","per_piece":"Por unidad","go":"Ver este producto en Marmalade Co.",
   "names":{"t-shirt":"Camiseta","v-neck":"Camiseta cuello de pico","long-sleeve":"Camiseta manga larga","tank-top":"Camiseta de tirantes","polo":"Polo","shorts":"Pantalón corto","sweatshirt":"Sudadera cuello redondo","sweatpants":"Pantalón de chándal","hoodie":"Sudadera con capucha","zip-hoodie":"Sudadera con cremallera"}},
- "it": {"caption":"Quanto costa Fruit of the Loom in quantità da Marmalade Co. (EUR IVA inclusa, spedizione {ship} € inclusa, prezzi verificati il {date})","product":"Prodotto","pcs":"pz","each":"cad.","calc_h":"Calcolatore prezzi per quantità","calc_p":"Scegli prodotto e quantità: il totale include lo sconto quantità (5 % da 3 pezzi, 10 % da 5 pezzi) e {ship} € di spedizione.","qty":"Quantità","total":"Totale","per_piece":"Al pezzo","go":"Vedi questo prodotto su Marmalade Co.",
+ "it": {"caption":"Quanto costa Fruit of the Loom a confezioni da Marmalade Co. (EUR IVA inclusa; prezzi a confezione con consegna DHL in punto di ritiro: {ship} €, gratis da {free} €; prezzi verificati il {date})","product":"Prodotto","pcs":"pz","each":"cad.","calc_h":"Calcolatore prezzi a confezione","calc_p":"Scegli prodotto e quantità: la stima combina i prezzi a confezione del negozio (1, 3, 5 e 10 pezzi) e aggiunge la consegna DHL in punto di ritiro ({ship} €, gratis da {free} €). Più di 10 pezzi? Marmalade Co. prepara anche preventivi personalizzati.","qty":"Quantità","total":"Totale stimato","per_piece":"Al pezzo","go":"Vedi questo prodotto su Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"T-shirt scollo a V","long-sleeve":"T-shirt manica lunga","tank-top":"Canotta","polo":"Polo","shorts":"Pantaloncini","sweatshirt":"Felpa girocollo","sweatpants":"Pantaloni tuta","hoodie":"Felpa con cappuccio","zip-hoodie":"Felpa con zip"}},
- "pl": {"caption":"Ile kosztuje Fruit of the Loom w większych ilościach w Marmalade Co. (EUR z VAT i wysyłką {ship} €, ceny sprawdzone {date})","product":"Produkt","pcs":"szt.","each":"za sztukę","calc_h":"Kalkulator cen hurtowych","calc_p":"Wybierz produkt i ilość — suma zawiera rabat ilościowy (5 % od 3 szt., 10 % od 5 szt.) i {ship} € wysyłki.","qty":"Ilość","total":"Razem","per_piece":"Za sztukę","go":"Zobacz ten produkt w Marmalade Co.",
+ "pl": {"caption":"Ile kosztuje Fruit of the Loom w pakietach w Marmalade Co. (EUR z VAT; ceny pakietów z dostawą DHL do punktu odbioru: {ship} €, gratis od {free} €; ceny sprawdzone {date})","product":"Produkt","pcs":"szt.","each":"za sztukę","calc_h":"Kalkulator cen pakietów","calc_p":"Wybierz produkt i ilość — szacunek łączy ceny pakietów sklepu (1, 3, 5 i 10 szt.) i dolicza dostawę DHL do punktu odbioru ({ship} €, gratis od {free} €). Potrzebujesz więcej niż 10? Marmalade Co. przygotowuje też indywidualne wyceny.","qty":"Ilość","total":"Szacowana suma","per_piece":"Za sztukę","go":"Zobacz ten produkt w Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"T-shirt w serek","long-sleeve":"Koszulka z długim rękawem","tank-top":"Tank top","polo":"Koszulka polo","shorts":"Szorty","sweatshirt":"Bluza bez kaptura","sweatpants":"Spodnie dresowe","hoodie":"Bluza z kapturem","zip-hoodie":"Bluza rozpinana z kapturem"}},
- "pt": {"caption":"Quanto custa a Fruit of the Loom em quantidade na Marmalade Co. (EUR com IVA e {ship} € de envio incluídos, preços verificados a {date})","product":"Produto","pcs":"un.","each":"por unidade","calc_h":"Calculadora de preço por quantidade","calc_p":"Escolha o produto e a quantidade — o total inclui o desconto de quantidade (5 % a partir de 3 un., 10 % a partir de 5 un.) e {ship} € de envio.","qty":"Quantidade","total":"Total","per_piece":"Por unidade","go":"Ver este produto na Marmalade Co.",
+ "pt": {"caption":"Quanto custa a Fruit of the Loom em packs na Marmalade Co. (EUR com IVA; preços por pack com entrega DHL num ponto de recolha: {ship} €, grátis a partir de {free} €; preços verificados a {date})","product":"Produto","pcs":"un.","each":"por unidade","calc_h":"Calculadora de preço por packs","calc_p":"Escolha o produto e a quantidade — a estimativa combina os preços por pack da loja (1, 3, 5 e 10 un.) e soma a entrega DHL num ponto de recolha ({ship} €, grátis a partir de {free} €). Mais de 10? A Marmalade Co. também faz orçamentos personalizados.","qty":"Quantidade","total":"Total estimado","per_piece":"Por unidade","go":"Ver este produto na Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"T-shirt decote em V","long-sleeve":"T-shirt de manga comprida","tank-top":"Top de alças","polo":"Polo","shorts":"Calções","sweatshirt":"Sweatshirt gola redonda","sweatpants":"Calças de fato de treino","hoodie":"Sweatshirt com capuz","zip-hoodie":"Casaco com capuz e fecho"}},
- "fi": {"caption":"Paljonko Fruit of the Loom maksaa isommissa määrissä Marmalade Co:lla (EUR sis. ALV ja {ship} € toimitus, hinnat tarkistettu {date})","product":"Tuote","pcs":"kpl","each":"/ kpl","calc_h":"Määräalennuslaskuri","calc_p":"Valitse tuote ja määrä — kokonaishinta sisältää määräalennuksen (5 % alkaen 3 kpl, 10 % alkaen 5 kpl) ja {ship} € toimituksen.","qty":"Määrä","total":"Yhteensä","per_piece":"Kappalehinta","go":"Katso tuote Marmalade Co:lla",
+ "fi": {"caption":"Paljonko Fruit of the Loom maksaa paketteina Marmalade Co:lla (EUR sis. ALV; pakettihinnat sis. DHL-toimituksen noutopisteeseen: {ship} €, maksuton {free} € alkaen; hinnat tarkistettu {date})","product":"Tuote","pcs":"kpl","each":"/ kpl","calc_h":"Pakettihintalaskuri","calc_p":"Valitse tuote ja määrä — arvio yhdistää kaupan pakettihinnat (1, 3, 5 ja 10 kpl) ja lisää DHL-toimituksen noutopisteeseen ({ship} €, maksuton {free} € alkaen). Tarvitsetko yli 10? Marmalade Co. tekee myös henkilökohtaisia tarjouksia.","qty":"Määrä","total":"Arvioitu yhteensä","per_piece":"Kappalehinta","go":"Katso tuote Marmalade Co:lla",
   "names":{"t-shirt":"T-paita","v-neck":"V-aukkoinen t-paita","long-sleeve":"Pitkähihainen paita","tank-top":"Toppi","polo":"Pikeepaita","shorts":"Shortsit","sweatshirt":"Collegepaita","sweatpants":"Collegehousut","hoodie":"Huppari","zip-hoodie":"Vetoketjuhuppari"}},
- "sv": {"caption":"Vad Fruit of the Loom kostar i större antal hos Marmalade Co. (SEK inkl. moms och frakt: fri frakt till ombud från 399 kr, annars 49 kr; priser kontrollerade {date})","product":"Produkt","pcs":"st","each":"per st","calc_h":"Mängdpriskalkylator","calc_p":"Välj produkt och antal – totalen inkluderar mängdrabatten (5 % från 3 st, 10 % från 6 st, 15 % från 10 st) och frakt (fri frakt till ombud från 399 kr).","qty":"Antal","total":"Totalt","per_piece":"Per styck","go":"Se produkten hos Marmalade Co.",
+ "sv": {"caption":"Vad Fruit of the Loom kostar i flerpack hos Marmalade Co. (SEK inkl. moms; flerpackspriser inkl. frakt till PostNord-ombud: {ship} kr, fri frakt från {free} kr; priser kontrollerade {date})","product":"Produkt","pcs":"st","each":"per st","calc_h":"Flerpackskalkylator","calc_p":"Välj produkt och antal – uppskattningen kombinerar butikens flerpackspriser (1, 3, 5 och 10 st) och lägger till frakt till PostNord-ombud ({ship} kr, fri frakt från {free} kr). Behöver du fler än 10? Marmalade Co. tar också fram en personlig offert.","qty":"Antal","total":"Uppskattat totalt","per_piece":"Per styck","go":"Se produkten hos Marmalade Co.",
   "names":{"t-shirt":"T-shirt","v-neck":"V-ringad t-shirt","long-sleeve":"Långärmad t-shirt","tank-top":"Linne","polo":"Pikétröja","shorts":"Shorts","sweatshirt":"Sweatshirt (rundhals)","sweatpants":"Mjukisbyxor","hoodie":"Huvtröja","zip-hoodie":"Huvtröja med dragkedja"}},
 }
 _PRICES = {}
@@ -145,14 +152,23 @@ def load_prices(lang="en"):
     return _PRICES[fn]
 
 def ship_cost(P, subtotal):
+    """cheapest standard delivery: pickup point / ombud (free from free_shipping_from)"""
     if P.get("free_shipping_from") and subtotal >= P["free_shipping_from"]: return 0.0
-    return float(P.get("shipping", P.get("shipping_eur", 0)))
+    return float(P.get("shipping", 0))
 
-def unit_after_discount(P, qty, price):
-    pct = 0
-    for d in P["discounts"]:
-        if qty >= d["min_qty"]: pct = d["pct"]
-    return price * (1 - pct / 100)
+def pack_options(p):
+    """{pack size: pack price} as shown live on the product page (1 pc = list price)"""
+    packs = {1: float(p["price"])}
+    for k, v in (p.get("packs") or {}).items(): packs[int(k)] = float(v)
+    return packs
+
+def pack_total(p, qty):
+    """cheapest combination of the shop's packs for qty pieces (estimate for qty not equal to a pack size)"""
+    packs = pack_options(p); best = [0.0] + [float("inf")] * qty
+    for n in range(1, qty + 1):
+        for size, price in packs.items():
+            if size <= n and best[n - size] + price < best[n]: best[n] = best[n - size] + price
+    return best[qty]
 
 def fmt_eur(lang, v):
     s = f"{v:,.2f}"
@@ -170,39 +186,43 @@ def fmt_money(P, lang, v):
 def price_table_html(lang, ids=None):
     P = load_prices(lang)
     if not P: return ""
-    L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", P.get("shipping_eur", 0)))
+    L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", 0))
     prods = [p for p in P["products"] if not ids or p["id"] in ids]
     head = "".join(f"<th>{q} {L['pcs']}</th>" for q in P["quantities"])
     rows = []
     for p in prods:
         cells = []
+        packs = pack_options(p)
         for q in P["quantities"]:
-            sub = unit_after_discount(P, q, p["price"]) * q; total = sub + ship_cost(P, sub)
+            if q not in packs:
+                cells.append("<td>–</td>"); continue
+            sub = packs[q]; total = sub + ship_cost(P, sub)
             cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, total / q)} {L['each']}</small></td>")
         rows.append(f"<tr><td>{esc(L['names'].get(p['id'], p['id']))}</td>{''.join(cells)}</tr>")
-    cap = L["caption"].replace("{ship}", f"{ship:g}").replace("{date}", P.get("checked", ""))
+    cap = L["caption"].replace("{ship}", f"{ship:g}").replace("{free}", f"{float(P.get('free_shipping_from', 0)):g}").replace("{date}", P.get("checked", ""))
     return f'<table class="size price-table"><caption>{esc(cap)}</caption><thead><tr><th>{esc(L["product"])}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
 
 def calculator_html(lang, site):
     P = load_prices(lang)
     if not P: return ""
-    L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", P.get("shipping_eur", 0)))
-    opts = "".join(f'<option value="{p["price"]}" data-path="{esc(p["path"])}">{esc(L["names"].get(p["id"], p["id"]))} — {fmt_money(P, lang, p["price"])}</option>' for p in P["products"])
-    disc = json.dumps(P["discounts"]); base = shop_url(lang, "/__PATH__", "calculator", raw=True)
-    return f"""<div class="calc" data-ship="{ship}" data-free="{P.get('free_shipping_from', 0)}" data-cur="{P.get('currency', 'EUR')}" data-disc='{disc}' data-base="{esc(base)}" data-lang="{lang}">
-<h3>{esc(L['calc_h'])}</h3><p>{esc(L['calc_p'].replace('{ship}', f'{ship:g}'))}</p>
-<div class="calc-row"><label>{esc(L['product'])}<select class="calc-p">{opts}</select></label><label>{esc(L['qty'])}<input class="calc-q" type="number" min="1" max="10000" value="50"></label></div>
+    L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", 0)); free = float(P.get("free_shipping_from", 0))
+    opts = "".join(f'<option value="{p["price"]}" data-packs="{esc(json.dumps({str(k): v for k, v in pack_options(p).items()}))}" data-path="{esc(p["path"])}">{esc(L["names"].get(p["id"], p["id"]))} — {fmt_money(P, lang, p["price"])}</option>' for p in P["products"])
+    base = shop_url(lang, "/__PATH__", "calculator", raw=True)
+    return f"""<div class="calc" data-ship="{ship}" data-free="{free}" data-cur="{P.get('currency', 'EUR')}" data-base="{esc(base)}" data-lang="{lang}">
+<h3>{esc(L['calc_h'])}</h3><p>{esc(L['calc_p'].replace('{ship}', f'{ship:g}').replace('{free}', f'{free:g}'))}</p>
+<div class="calc-row"><label>{esc(L['product'])}<select class="calc-p">{opts}</select></label><label>{esc(L['qty'])}<input class="calc-q" type="number" min="1" max="10000" value="10"></label></div>
 <div class="calc-out"><div><span>{esc(L['total'])}</span><strong class="calc-t">–</strong></div><div><span>{esc(L['per_piece'])}</span><strong class="calc-u">–</strong></div></div>
 <a class="btn-red calc-go" href="{esc(shop_url(lang, '/collections/all', 'calculator'))}" rel="nofollow sponsored" target="_blank">{esc(L['go'])} →</a>
 </div>"""
 
 CALC_JS = """<script>
 document.querySelectorAll('.calc').forEach(function(c){
- var ship=parseFloat(c.dataset.ship),free=parseFloat(c.dataset.free||'0'),cur=c.dataset.cur||'EUR',disc=JSON.parse(c.dataset.disc),lang=c.dataset.lang,base=c.dataset.base;
+ var ship=parseFloat(c.dataset.ship),free=parseFloat(c.dataset.free||'0'),cur=c.dataset.cur||'EUR',lang=c.dataset.lang,base=c.dataset.base;
  var sel=c.querySelector('.calc-p'),q=c.querySelector('.calc-q'),t=c.querySelector('.calc-t'),u=c.querySelector('.calc-u'),go=c.querySelector('.calc-go');
  function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:0,maximumFractionDigits:2}).format(v);}
- function run(){var n=Math.max(1,parseInt(q.value||'1',10)),p=parseFloat(sel.value),pct=0;disc.forEach(function(d){if(n>=d.min_qty)pct=d.pct;});
-  var sub=p*(1-pct/100)*n,tot=sub+((free&&sub>=free)?0:ship);t.textContent=f(tot);u.textContent=f(tot/n);go.href=base.replace('/__PATH__',sel.options[sel.selectedIndex].dataset.path);}
+ function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
+ function run(){var n=Math.min(10000,Math.max(1,parseInt(q.value||'1',10))),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
+  var sub=packTotal(packs,n),tot=sub+((free&&sub>=free)?0:ship);t.textContent=f(tot);u.textContent=f(tot/n);go.href=base.replace('/__PATH__',o.dataset.path);}
  sel.addEventListener('change',run);q.addEventListener('input',run);run();});
 </script>"""
 
@@ -609,8 +629,8 @@ def build_index(site, languages, articles_by_key, all_sites, ctx):
          "about":{"@type":"Brand","name":"Fruit of the Loom","description":ix["brand_desc"]},
          "mainEntity":{"@type":"ItemList","name":ix["table_heading"],"numberOfItems":len(retailers),"itemListElement":items}},
         {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q["q"],"acceptedAnswer":{"@type":"Answer","text":strip_tags(X(q["a_html"]))}} for q in ix["faq"]]},
-        {"@context":"https://schema.org","@type":"WebSite","name":"fruitotl.com","url":f"{DOMAIN}/","inLanguage":lang,"description":ix["website_desc"],"publisher":{"@type":"Organization","name":"fruitotl.com","url":f"{DOMAIN}/"}},
-        {"@context":"https://schema.org","@type":"Organization","name":"fruitotl.com","url":f"{DOMAIN}/","logo":f"{DOMAIN}/favicon.png","image":f"{DOMAIN}/og-image.png","description":ix["org_desc"],"areaServed":{"@type":"Place","name":site["region_name"]},"knowsAbout":ix["knows_about"]},
+        {"@context":"https://schema.org","@type":"WebSite","name":"fruitotl.com","url":f"{DOMAIN}/","inLanguage":lang,"description":ix["website_desc"],"publisher":PUBLISHER},
+        dict(PUBLISHER, **{"@context":"https://schema.org","logo":f"{DOMAIN}/favicon.png","image":f"{DOMAIN}/og-image.png","description":ix["org_desc"],"areaServed":{"@type":"Place","name":site["region_name"]},"knowsAbout":ix["knows_about"]}),
     ]
     h = head(site, title=ix["title"], description=ix["description"], keywords=ix["keywords"], canonical=url, og_type="website", alternates=alts, schemas=schemas)
     b = [ "<body>\n", header_html(site, languages, target) ]
@@ -783,8 +803,8 @@ def build_article(site, languages, a, articles_by_key, all_sites, ctx):
     schemas = [
         {"@context":"https://schema.org","@type":"Article","headline":a["h1"],"description":a["description"],"url":url,"inLanguage":lang,
          "datePublished":a["date_published"],"dateModified":a["date_modified"],
-         "author":{"@type":"Organization","name":"fruitotl.com","url":f"{DOMAIN}/"},
-         "publisher":{"@type":"Organization","name":"fruitotl.com","logo":{"@type":"ImageObject","url":f"{DOMAIN}/favicon.png"}},
+         "author":PUBLISHER,
+         "publisher":dict(PUBLISHER, logo={"@type":"ImageObject","url":f"{DOMAIN}/favicon.png"}),
          "image":f"{DOMAIN}/og-image.png","mainEntityOfPage":url},
         {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":ui["breadcrumb_home"],"item":page_url(site)},

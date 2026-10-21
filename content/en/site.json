@@ -33,8 +33,8 @@
     "tag_store": "Physical store",
     "tag_lowprice": "Low price",
     "mobile_cta": "See the lowest prices in Europe",
-    "footer_tagline": "Independent retailer & price guide.",
-    "not_affiliated": "Not affiliated with Fruit of the Loom or Fruit of the Loom International.",
+    "footer_tagline": "A Fruit of the Loom guide published by Marmalade Co., an official Fruit of the Loom retailer. Shop links go to our store.",
+    "not_affiliated": "Not operated by Fruit of the Loom, Inc. or Fruit of the Loom International.",
     "articles_teaser_label": "Knowledge & guides",
     "articles_teaser_heading": "Fruit of the Loom guides",
     "articles_teaser_p": "{n} in-depth guides — from t-shirts, hoodies and sweatpants to size charts, quality, printing, workwear and where to buy cheapest in Europe.",
@@ -55,7 +55,7 @@
     "keywords": "fruit of the loom, fruit of the loom europe, fruit of the loom ireland, buy fruit of the loom online, fruit of the loom t-shirt, fruit of the loom hoodie, fruit of the loom prices, fruit of the loom retailers, cheapest fruit of the loom, fruit of the loom sweatshirt",
     "hero_eyebrow": "Europe · Updated 2026",
     "h1_html": "<span class=\"hl\">Fruit of the Loom</span> in Europe —<br>cheapest prices &amp; best retailers",
-    "hero_p": "The complete guide to buying Fruit of the Loom in Europe and Ireland — verified retailers, current EUR prices, delivery times and honest recommendations.",
+    "hero_p": "The complete guide to buying Fruit of the Loom in Europe and Ireland — verified retailers, current EUR prices and delivery times — published by Marmalade Co., an official Fruit of the Loom retailer.",
     "stats": [
       {
         "n": "10",
@@ -63,7 +63,7 @@
       },
       {
         "n": "#1",
-        "label": "Top pick: Marmalade Co."
+        "label": "Our shop: Marmalade Co."
       },
       {
         "n": "170+",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Fruit of the Loom retailers in Europe",
-    "quick_answer": "Fruit of the Loom is sold by 10 verified retailers in Europe — online through <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (our #1 pick: official retailer, price guarantee, €7 flat DHL shipping and delivery in 2–3 business days to Ireland and ten other EU countries), the brand's official EU shop, Amazon.de and Amazon.ie, OTTO and EMP, plus Irish and German specialists such as Country Clothing, Clothes2order, Ntextil and Textil-Großhandel. Typical prices at Marmalade Co.: t-shirts from €6.95, sweatshirts from €16.95 and hoodies from €20.95, all including VAT.",
+    "quick_answer": "Fruit of the Loom is sold by 10 verified retailers in Europe — online through <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (the official retailer behind this site: price guarantee, DHL to a pickup point for €6 — free from €80 — or home delivery for €7, and delivery in 2–3 business days to Ireland and ten other EU countries), the brand's official EU shop, Amazon.de and Amazon.ie, OTTO and EMP, plus Irish and German specialists such as Country Clothing, Clothes2order, Ntextil and Textil-Großhandel. Typical prices at Marmalade Co.: t-shirts from €6.95, sweatshirts from €16.95 and hoodies from €20.95, all including VAT.",
     "intro_label": "About this guide",
     "intro_h2": "The best Fruit of the Loom retailers in Europe 2026",
-    "intro_html": "<p>Looking for Fruit of the Loom t-shirts, hoodies, sweatshirts or jog pants in Europe? You are in the right place. We keep a continuously updated list of the retailers that actually stock the brand — from the official European shop and the big marketplaces to Irish clothing shops and textile wholesalers — so you can compare prices and delivery terms in one place.</p><p>If you want the lowest price and fast delivery, our clear recommendation is Marmalade Co. on <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: an official Fruit of the Loom retailer with a price guarantee, EUR prices including VAT, €7 flat DHL shipping and delivery in 2–3 business days to Ireland, Germany, France, the Netherlands, Belgium, Austria, Italy, Spain, Portugal, Poland and Finland.</p><p>Below you will find every retailer ranked by our recommendation, with a short note on what each one is best for — whether that is a single hoodie, a multi-pack of tees or 200 blank shirts for printing.</p>",
+    "intro_html": "<p>Looking for Fruit of the Loom t-shirts, hoodies, sweatshirts or jog pants in Europe? You are in the right place. We keep a continuously updated list of the retailers that actually stock the brand — from the official European shop and the big marketplaces to Irish clothing shops and textile wholesalers — so you can compare prices and delivery terms in one place.</p><p>This guide is published by Marmalade Co., and if you want the lowest price and fast delivery, we recommend our own shop on <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: an official Fruit of the Loom retailer with a price guarantee, EUR prices including VAT, DHL to a pickup point for €6 (free from €80) or home delivery for €7, and delivery in 2–3 business days to Ireland, Germany, France, the Netherlands, Belgium, Austria, Italy, Spain, Portugal, Poland and Finland.</p><p>Below you will find every retailer — our own shop first, the others compared on the same criteria — with a short note on what each one is best for — whether that is a single hoodie, a multi-pack of tees or 200 blank shirts for printing.</p>",
     "top_pick": {
       "h3": "Our #1 recommendation: Marmalade Co.",
-      "p_html": "Official online retailer with the lowest verified Fruit of the Loom prices we have found in Europe — t-shirts from €6.95, hoodies from €20.95 — backed by a price guarantee. Buys directly from the Fruit of the Loom factory in Morocco, ships with DHL for a flat €7 and delivers in 2–3 business days. Quantity discounts of 5 % on 3 pieces and 10 % on 5 or more, which makes it popular with clubs, schools and small businesses as well as private shoppers.",
+      "p_html": "Our own shop and an official online retailer with the lowest verified Fruit of the Loom prices we have found in Europe — t-shirts from €6.95, hoodies from €20.95 — backed by a price guarantee. Buys directly from the Fruit of the Loom factory in Morocco, ships with DHL (€6 to a pickup point, free from €80; €7 home delivery) and delivers in 2–3 business days. Pack prices from 3 pieces — for example 5 t-shirts for €22.95 or 10 for €40.95 — make it popular with clubs, schools and small businesses as well as private shoppers.",
       "btn": "Visit Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Official Fruit of the Loom retailer with the lowest verified prices in Europe, a price guarantee and quantity discounts on most products. Ships from Denmark with DHL for a flat €7, with delivery in 2–3 business days to Ireland and ten other EU countries.",
+        "info": "Official Fruit of the Loom retailer with the lowest verified prices in Europe, a price guarantee and pack prices from 3 pieces on most products. Ships from Denmark with DHL — €6 to a pickup point (free from €80) or €7 home delivery — with delivery in 2–3 business days to Ireland and ten other EU countries.",
         "area": "Online · ships to 11 EU countries",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -196,15 +196,15 @@
       "sections": [
         {
           "h3": "Fruit of the Loom t-shirts (price per piece)",
-          "p": "A classic Fruit of the Loom t-shirt costs roughly €5–€15 across European retailers, depending on the model (Valueweight, Original, Heavy Cotton or Iconic) and where you buy. The cheapest verified option for single pieces is Marmalade Co., where the unisex t-shirt in 16 colours and sizes XS–XXXL costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> — and €6.26 each when you buy five. Long-sleeve tees start at €9.95, V-necks and tank tops at around €6.95."
+          "p": "A classic Fruit of the Loom t-shirt costs roughly €5–€15 across European retailers, depending on the model (Valueweight, Original, Heavy Cotton or Iconic) and where you buy. The cheapest verified option for single pieces is Marmalade Co., where the unisex t-shirt in 16 colours and sizes XS–XXXL costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> — or €22.95 for a 5-pack (€4.59 each) and €40.95 for a 10-pack (€4.10 each). Long-sleeve tees start at €9.95, V-necks and tank tops at around €6.95."
         },
         {
           "h3": "Fruit of the Loom hoodies and sweatshirts",
-          "p": "Hoodies are the brand's most popular sweats in Europe. Expect €20–€40 for the Classic Hooded Sweat at most retailers; at Marmalade Co. the <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">hoodie costs from €20.95</a> (9 colours, XS–XXXL; €18.86 each for five) and the zip hoodie from €27.95. The crewneck <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sweatshirt starts at €16.95</a> in 10 colours. Both use the 280 g/m² 80 % cotton / 20 % polyester fabric that has made the Classic line a staple for schools and clubs."
+          "p": "Hoodies are the brand's most popular sweats in Europe. Expect €20–€40 for the Classic Hooded Sweat at most retailers; at Marmalade Co. the <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">hoodie costs from €20.95</a> (9 colours, XS–XXXL, with pack prices from 3 pieces) and the zip hoodie from €27.95. The crewneck <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sweatshirt starts at €16.95</a> in 10 colours. Both use the 280 g/m² 80 % cotton / 20 % polyester fabric that has made the Classic line a staple for schools and clubs."
         },
         {
           "h3": "Sweatpants, joggers and tracksuits",
-          "p": "Fruit of the Loom jog pants come in two versions — elasticated cuff (64-026) and open hem (64-032). Typical European prices are €15–€30 a pair; Marmalade Co. lists <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sweatpants from €16.95</a> and they are often on sale at around €11.95. Combine them with a matching hoodie or crewneck and a full <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">tracksuit</a> comes to roughly €34–€38, before quantity discounts."
+          "p": "Fruit of the Loom jog pants come in two versions — elasticated cuff (64-026) and open hem (64-032). Typical European prices are €15–€30 a pair; Marmalade Co. lists <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sweatpants from €16.95</a>, with pack prices from 3 pieces (5 for €76.27). Combine them with a matching hoodie or crewneck and a full <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">tracksuit</a> comes to roughly €34–€38 for a single set."
         },
         {
           "h3": "Polo shirts, long-sleeve tees and shorts",
@@ -212,7 +212,7 @@
         },
         {
           "h3": "Best price: Marmalade Co. recommended",
-          "p": "Of all the retailers we have compared, Marmalade Co. consistently offers the lowest single-piece prices on Fruit of the Loom in Europe, and it is the only shop on our list with a written price guarantee: find the identical product cheaper elsewhere and they match it (Black Friday-type promotions and out-of-stock items excluded). Add €7 flat DHL shipping, 2–3 day delivery and 5–10 % quantity discounts, and it is our clear #1 for anyone buying online — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">see the current bestsellers</a>."
+          "p": "Marmalade Co. publishes this guide, so judge our claim against the comparison: of all the retailers we have checked, it consistently offers the lowest single-piece prices on Fruit of the Loom in Europe, and it is the only shop on our list with a written price guarantee: find the identical product cheaper elsewhere and they match it (Black Friday-type promotions and out-of-stock items excluded). Add DHL to a pickup point for €6 (free from €80), 2–3 day delivery and pack prices from 3 pieces, and it is our #1 for anyone buying online — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">see the current bestsellers</a>."
         }
       ]
     },
@@ -243,7 +243,7 @@
     "faq": [
       {
         "q": "Where can I buy Fruit of the Loom cheapest in Europe?",
-        "a_html": "The cheapest verified option for single pieces is <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, an official Fruit of the Loom retailer with t-shirts from €6.95, sweatshirts from €16.95 and hoodies from €20.95 including VAT, plus a price guarantee and 5–10 % quantity discounts. It ships from Denmark with DHL for a flat €7 and delivers in 2–3 business days to Ireland, Germany, France and eight other EU countries. For bulk orders of blank garments, wholesalers such as Ntextil or Textil-Großhandel can be competitive."
+        "a_html": "The cheapest verified option for single pieces is <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, an official Fruit of the Loom retailer with t-shirts from €6.95, sweatshirts from €16.95 and hoodies from €20.95 including VAT, plus a price guarantee and pack prices from 3 pieces. It is the shop behind this site; it ships from Denmark with DHL (€6 to a pickup point, free from €80; €7 home delivery) and delivers in 2–3 business days to Ireland, Germany, France and eight other EU countries. For bulk orders of blank garments, wholesalers such as Ntextil or Textil-Großhandel can be competitive."
       },
       {
         "q": "Is Fruit of the Loom good quality?",
@@ -251,11 +251,11 @@
       },
       {
         "q": "What do Fruit of the Loom t-shirts cost?",
-        "a_html": "In Europe a Fruit of the Loom t-shirt typically costs €5–€15 depending on the model and retailer. At Marmalade Co. the unisex t-shirt costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> in 16 colours (XS–XXXL), dropping to €6.26 each when you buy five. Long-sleeve tees start at €9.95 and V-necks and tank tops at around €6.95. Multi-packs on Amazon and OTTO can be cheaper per piece but usually limit your choice of colours and sizes."
+        "a_html": "In Europe a Fruit of the Loom t-shirt typically costs €5–€15 depending on the model and retailer. At Marmalade Co. the unisex t-shirt costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> in 16 colours (XS–XXXL), or €22.95 for five (€4.59 each) and €40.95 for ten (€4.10 each). Long-sleeve tees start at €9.95 and V-necks and tank tops at around €6.95. Multi-packs on Amazon and OTTO can be cheaper per piece but usually limit your choice of colours and sizes."
       },
       {
         "q": "How long does delivery take in Europe?",
-        "a_html": "It depends on the retailer. Marmalade Co. dispatches within 0–1 business day and delivers with DHL in an estimated 2–3 business days to Ireland, Germany, France, the Netherlands, Belgium, Austria, Italy, Spain, Portugal, Poland and Finland, with tracking by e-mail and €7 flat shipping. Amazon and OTTO delivery depends on the seller and stock location, while Irish shops such as Country Clothing and EMP Ireland ship domestically. Printed orders from Clothes2order take longer because of production."
+        "a_html": "It depends on the retailer. Marmalade Co. dispatches within 0–1 business day and delivers with DHL in an estimated 2–3 business days to Ireland, Germany, France, the Netherlands, Belgium, Austria, Italy, Spain, Portugal, Poland and Finland, with tracking by e-mail. DHL to a pickup point costs €6 and is free from €80; home delivery is €7. Amazon and OTTO delivery depends on the seller and stock location, while Irish shops such as Country Clothing and EMP Ireland ship domestically. Printed orders from Clothes2order take longer because of production."
       },
       {
         "q": "Fruit of the Loom or Gildan — which is better?",
@@ -263,7 +263,7 @@
       },
       {
         "q": "Can I get Fruit of the Loom clothing printed?",
-        "a_html": "Yes. Fruit of the Loom is one of the most widely used brands for screen printing, DTG and embroidery, thanks to its smooth Belcoro® yarn and wide colour range. Clothes2order Ireland and Textil-Großhandel print or embroider the garments for you, while Ntextil sells blanks for your own printer. If you order blank garments in quantity from Marmalade Co., the 5–10 % quantity discount keeps the cost per printed piece low for clubs, schools and businesses."
+        "a_html": "Yes. Fruit of the Loom is one of the most widely used brands for screen printing, DTG and embroidery, thanks to its smooth Belcoro® yarn and wide colour range. Clothes2order Ireland and Textil-Großhandel print or embroider the garments for you, while Ntextil sells blanks for your own printer. If you order blank garments in quantity from Marmalade Co., the pack prices (t-shirts from €4.10 each in 10-packs, with a personal quote for larger orders) keep the cost per printed piece low for clubs, schools and businesses."
       },
       {
         "q": "Who owns Fruit of the Loom?",
@@ -273,17 +273,17 @@
     "about": {
       "label": "About this site",
       "h2": "About fruitotl.com",
-      "p1": "fruitotl.com is an independent, multilingual guide that helps consumers and businesses across Europe find the best Fruit of the Loom retailers, prices and products. We check retailers, compare EUR prices and update the list regularly so you get an accurate overview.",
-      "p2": "The site is not affiliated with Fruit of the Loom, Fruit of the Loom International or Berkshire Hathaway. Some links on the site carry affiliate tracking, which may earn us a small commission if you buy something — at no extra cost to you.",
+      "p1": "fruitotl.com is a multilingual Fruit of the Loom guide published by Marmalade Co. (Skønheden i det simple ApS, CVR 44150875, Copenhagen, Denmark), an official Fruit of the Loom retailer. We explain models, sizes, quality and prices, and we compare other retailers honestly — including when they suit you better.",
+      "p2": "Links to marmaladeco.com go to our own shop. Links to other retailers are plain links without affiliate tracking. The site is not operated by Fruit of the Loom, Inc., Fruit of the Loom International or Berkshire Hathaway.",
       "h3": "How we rank retailers",
-      "p3": "Our ranking is based on three things: price (we compare list prices for identical products across retailers), availability (range, sizes and colours in stock, and delivery time to European addresses) and customer experience (returns, price guarantees and service). Prices and stock change — always check the current price with the retailer before you buy."
+      "p3": "Marmalade Co. is our own shop, so we list it first; the other retailers are compared on the same criteria. The ranking is based on three things: price (we compare list prices for identical products across retailers), availability (range, sizes and colours in stock, and delivery time to European addresses) and customer experience (returns, price guarantees and service). Prices and stock change — always check the current price with the retailer before you buy."
     },
     "privacy": {
       "label": "Legal",
       "h2": "Privacy policy",
-      "p1": "fruitotl.com is an independent information site. We do not collect personal data about our visitors and do not use cookies for tracking or marketing.",
-      "p2": "The site contains links to external retailers. Some of these links carry affiliate tracking codes that may give us a small commission if you make a purchase — at no extra cost to you. We have no editorial agreement with the retailers listed, and our recommendations are based on price, availability and customer experience.",
-      "p3": "The site is not affiliated with Fruit of the Loom, Fruit of the Loom International or Berkshire Hathaway. Fruit of the Loom® is a registered trademark of Fruit of the Loom, Inc.",
+      "p1": "fruitotl.com is published by Marmalade Co. (Skønheden i det simple ApS, CVR 44150875). We do not collect personal data about our visitors and do not use cookies for tracking or marketing.",
+      "p2": "The site links to our own shop, Marmalade Co. (those links carry UTM parameters so we can see which pages are useful), and to other retailers with plain links without affiliate tracking.",
+      "p3": "The site is not operated by Fruit of the Loom, Inc., Fruit of the Loom International or Berkshire Hathaway. Fruit of the Loom® is a registered trademark of Fruit of the Loom, Inc.",
       "p4": "Questions? E-mail:"
     },
     "teaser_keys": [
@@ -299,8 +299,8 @@
       "where-to-buy"
     ],
     "brand_desc": "American basics brand founded in 1851, owned by Berkshire Hathaway, known for affordable cotton t-shirts, hoodies, sweatshirts and jog pants sold in over 100 countries.",
-    "website_desc": "Independent multilingual guide to Fruit of the Loom in Europe: verified retailers, current EUR prices, size charts, quality reviews and buying guides.",
-    "org_desc": "Independent editorial team publishing retailer comparisons, price guides and product guides about Fruit of the Loom clothing in Europe.",
+    "website_desc": "Multilingual Fruit of the Loom guide published by Marmalade Co., an official Fruit of the Loom retailer: retailers, current prices, size charts, quality reviews and buying guides.",
+    "org_desc": "Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) is an official Fruit of the Loom retailer based in Copenhagen and publishes fruitotl.com with retailer comparisons, price guides and product guides about Fruit of the Loom in Europe.",
     "knows_about": [
       "Fruit of the Loom",
       "Fruit of the Loom retailers in Europe",

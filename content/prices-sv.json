@@ -2,78 +2,112 @@
   "currency": "SEK",
   "shop": "https://marmalade.se",
   "shipping": 49,
-  "free_shipping_from": 399,
-  "discounts": [
-    {
-      "min_qty": 3,
-      "pct": 5
-    },
-    {
-      "min_qty": 6,
-      "pct": 10
-    },
-    {
-      "min_qty": 10,
-      "pct": 15
-    }
-  ],
+  "free_shipping_from": 599,
+  "home_delivery": 75,
+  "shipping_note": "shipping = pickup point/ombud (free from free_shipping_from); home_delivery never free. Checked on the shop's shipping policy 2026-10-21.",
   "quantities": [
     1,
-    10,
-    50,
-    100,
-    250
+    3,
+    5,
+    10
   ],
   "products": [
     {
       "id": "t-shirt",
       "path": "/products/fruit-of-the-loom-t-shirt",
-      "price": 69.0
+      "price": 69.0,
+      "packs": {
+        "3": 149.0,
+        "5": 229.0,
+        "10": 409.0
+      }
     },
     {
       "id": "v-neck",
       "path": "/products/fruit-of-the-loom-v-ringad-t-shirt",
-      "price": 69.0
+      "price": 69.0,
+      "packs": {
+        "3": 149.0,
+        "5": 229.0,
+        "10": 429.0
+      }
     },
     {
       "id": "long-sleeve",
       "path": "/products/fruit-of-the-loom-langarmad-t-shirt",
-      "price": 109.0
+      "price": 109.0,
+      "packs": {
+        "3": 239.0,
+        "5": 359.0,
+        "10": 639.0
+      }
     },
     {
       "id": "tank-top",
       "path": "/products/fruit-of-the-loom-tank-top-herr",
-      "price": 79.0
+      "price": 79.0,
+      "packs": {
+        "3": 169.0,
+        "5": 259.0,
+        "10": 459.0
+      }
     },
     {
       "id": "polo",
       "path": "/products/fruit-of-the-loom-original-poloshirt-herr",
-      "price": 119.0
+      "price": 119.0,
+      "packs": {
+        "3": 259.0,
+        "5": 389.0,
+        "10": 699.0
+      }
     },
     {
       "id": "shorts",
       "path": "/products/fruit-of-the-loom-shorts",
-      "price": 119.0
+      "price": 119.0,
+      "packs": {
+        "3": 279.0,
+        "5": 439.0,
+        "10": 819.0
+      }
     },
     {
       "id": "sweatshirt",
       "path": "/products/fruit-of-the-loom-crewneck-sweatshirt",
-      "price": 129.0
+      "price": 129.0,
+      "packs": {
+        "3": 349.0,
+        "5": 529.0
+      }
     },
     {
       "id": "sweatpants",
       "path": "/products/fruit-of-the-loom-sweatpants-med-elastik",
-      "price": 179.0
+      "price": 179.0,
+      "packs": {
+        "3": 369.0,
+        "5": 579.0,
+        "10": 1089.0
+      }
     },
     {
       "id": "hoodie",
       "path": "/products/fruit-of-the-loom-hoodie",
-      "price": 149.0
+      "price": 149.0,
+      "packs": {
+        "3": 419.0,
+        "5": 669.0
+      }
     },
     {
       "id": "zip-hoodie",
       "path": "/products/fruit-of-the-loom-zip-hoodie",
-      "price": 239.0
+      "price": 239.0,
+      "packs": {
+        "3": 599.0,
+        "5": 919.0
+      }
     }
   ],
   "checked": "2026-10-21"

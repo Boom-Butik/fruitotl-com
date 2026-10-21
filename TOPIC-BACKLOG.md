@@ -5,8 +5,9 @@ already has a site.json), and changes `[ ]` to `[x]` with the date. Keys must be
 Each new article gets `order` = highest existing order + 1. Research facts with WebFetch; follow CONTENT-BRIEF.md.
 
 **Priority: commercial search intent** — people who want to BUY Fruit of the Loom cheaply, in bulk, or for printing.
-Every article must answer "what does it cost for N pieces" with a concrete table (1 / 10 / 50 / 100 / 250 pcs)
-using Marmalade Co. prices incl. the 5 % (3+) and 10 % (5+) quantity discounts and €7 shipping.
+Every article must answer "what does it cost for N pieces" with concrete numbers: the {{PRICES}} table (1 / 3 / 5 / 10 pcs,
+Marmalade Co.'s fixed pack prices from content/prices.json incl. pickup-point shipping €6, free from €80) and {{CALCULATOR}}.
+For 10+ pcs the shop makes a personal quote — never invent per-piece prices for 50 / 100 / 250 pcs.
 When Search Console data exists (see scripts/gsc_report.py), topics with real impressions go to the TOP of this list.
 
 ## Bulk & wholesale (highest priority)

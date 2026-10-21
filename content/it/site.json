@@ -33,8 +33,8 @@
     "tag_store": "Negozio fisico",
     "tag_lowprice": "Prezzo basso",
     "mobile_cta": "Vedi i prezzi più bassi in Italia",
-    "footer_tagline": "Guida indipendente a rivenditori e prezzi.",
-    "not_affiliated": "Non affiliato a Fruit of the Loom né a Fruit of the Loom International.",
+    "footer_tagline": "Guida a Fruit of the Loom pubblicata da Marmalade Co., rivenditore ufficiale Fruit of the Loom. I link allo shop portano al nostro negozio.",
+    "not_affiliated": "Non gestito da Fruit of the Loom, Inc. né da Fruit of the Loom International.",
     "articles_teaser_label": "Guide e approfondimenti",
     "articles_teaser_heading": "Guide Fruit of the Loom",
     "articles_teaser_p": "{n} guide approfondite: t-shirt, felpe e pantaloni della tuta, tabelle taglie, qualità, stampa, abbigliamento da lavoro e dove comprare al prezzo più basso in Italia.",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Rivenditori Fruit of the Loom in Italia",
-    "quick_answer": "In Italia Fruit of the Loom si trova presso 10 rivenditori verificati: online da <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (la nostra scelta n. 1: rivenditore ufficiale, garanzia del prezzo più basso, spedizione DHL a 7 € fissi e consegna in Italia in 2–3 giorni lavorativi), nello shop ufficiale europeo del marchio, su Amazon.it, nei grossisti tessili Wordans, Needen, TopTex e Innovativewear e nelle stamperie online Vistaprint, Pixartprinting e Bros Print. Prezzi tipici da Marmalade Co.: t-shirt da 6,95 €, felpe girocollo da 16,95 € e felpe con cappuccio da 20,95 €, IVA inclusa.",
+    "quick_answer": "In Italia Fruit of the Loom si trova presso 10 rivenditori verificati: online da <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (la nostra scelta n. 1 e il negozio che pubblica questa guida: rivenditore ufficiale, garanzia del prezzo più basso, DHL in un punto di ritiro a 6 €, gratis da 80 €, e consegna in Italia in 2–3 giorni lavorativi), nello shop ufficiale europeo del marchio, su Amazon.it, nei grossisti tessili Wordans, Needen, TopTex e Innovativewear e nelle stamperie online Vistaprint, Pixartprinting e Bros Print. Prezzi tipici da Marmalade Co.: t-shirt da 6,95 €, felpe girocollo da 16,95 € e felpe con cappuccio da 20,95 €, IVA inclusa.",
     "intro_label": "Su questa guida",
     "intro_h2": "I migliori rivenditori Fruit of the Loom in Italia nel 2026",
-    "intro_html": "<p>Cerchi magliette, felpe con cappuccio, felpe girocollo o pantaloni della tuta Fruit of the Loom in Italia? Sei nel posto giusto. Manteniamo un elenco sempre aggiornato dei rivenditori che vendono davvero il marchio — dallo shop ufficiale europeo ad Amazon.it, dai grossisti tessili alle stamperie online — così puoi confrontare prezzi e condizioni di consegna in un'unica pagina.</p><p>Se vuoi il prezzo più basso e una consegna rapida, il nostro consiglio è chiaro: Marmalade Co. su <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>, rivenditore ufficiale Fruit of the Loom con garanzia del prezzo più basso, prezzi in euro IVA inclusa, spedizione DHL a 7 € fissi e consegna in Italia in 2–3 giorni lavorativi. Lo shop è in inglese, ma l'ordine è semplice e il tracking arriva via e-mail.</p><p>Qui sotto trovi tutti i rivenditori in ordine di raccomandazione, con una breve nota su ciò per cui ciascuno è più adatto: una singola felpa, un pacco di t-shirt o 200 magliette bianche da stampare.</p>",
+    "intro_html": "<p>Cerchi magliette, felpe con cappuccio, felpe girocollo o pantaloni della tuta Fruit of the Loom in Italia? Sei nel posto giusto. Manteniamo un elenco sempre aggiornato dei rivenditori che vendono davvero il marchio — dallo shop ufficiale europeo ad Amazon.it, dai grossisti tessili alle stamperie online — così puoi confrontare prezzi e condizioni di consegna in un'unica pagina.</p><p>Se vuoi il prezzo più basso e una consegna rapida, il nostro consiglio è chiaro — e lo diciamo apertamente, perché è il nostro negozio: Marmalade Co. su <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>, rivenditore ufficiale Fruit of the Loom con garanzia del prezzo più basso, prezzi in euro IVA inclusa, spedizione DHL in un punto di ritiro a 6 € (gratuita da 80 €) o a domicilio a 7 € e consegna in Italia in 2–3 giorni lavorativi. Lo shop è in inglese, ma l'ordine è semplice e il tracking arriva via e-mail.</p><p>Qui sotto trovi tutti i rivenditori in ordine di raccomandazione, con una breve nota su ciò per cui ciascuno è più adatto: una singola felpa, un pacco di t-shirt o 200 magliette bianche da stampare.</p>",
     "top_pick": {
       "h3": "La nostra raccomandazione n. 1: Marmalade Co.",
-      "p_html": "Rivenditore online ufficiale con i prezzi Fruit of the Loom più bassi che abbiamo verificato in Europa — t-shirt da 6,95 €, felpe con cappuccio da 20,95 € — e una garanzia del prezzo più basso. Acquista direttamente dalla fabbrica Fruit of the Loom in Marocco, spedisce con DHL a 7 € fissi e consegna in Italia in 2–3 giorni lavorativi. Sconti quantità del 5 % su 3 pezzi e del 10 % da 5 pezzi: per questo è apprezzato da associazioni sportive, scuole e piccole aziende oltre che dai privati.",
+      "p_html": "Il negozio che pubblica questa guida: rivenditore online ufficiale con i prezzi Fruit of the Loom più bassi che abbiamo verificato in Europa — t-shirt da 6,95 €, felpe con cappuccio da 20,95 € — e una garanzia del prezzo più basso. Acquista direttamente dalla fabbrica Fruit of the Loom in Marocco, spedisce con DHL in un punto di ritiro a 6 € (gratis da 80 €) o a domicilio a 7 € e consegna in Italia in 2–3 giorni lavorativi. Prezzi a pacchetto da 3 pezzi (3 t-shirt a 14,95 €, 10 t-shirt a 40,95 €): per questo è apprezzato da associazioni sportive, scuole e piccole aziende oltre che dai privati.",
       "btn": "Vai su Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Rivenditore ufficiale Fruit of the Loom con i prezzi più bassi verificati in Europa, garanzia del prezzo più basso e sconti quantità sulla maggior parte dei prodotti. Spedisce dalla Danimarca con DHL a 7 € fissi, con consegna in Italia in 2–3 giorni lavorativi e tracking via e-mail.",
+        "info": "Rivenditore ufficiale Fruit of the Loom con i prezzi più bassi verificati in Europa, garanzia del prezzo più basso e prezzi a pacchetto da 3 pezzi sulla maggior parte dei prodotti; è il negozio che pubblica fruitotl.com. Spedisce dalla Danimarca con DHL (punto di ritiro 6 €, gratis da 80 €; consegna a domicilio 7 €), con consegna in Italia in 2–3 giorni lavorativi e tracking via e-mail.",
         "area": "Online · spedisce in Italia",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -195,15 +195,15 @@
       "sections": [
         {
           "h3": "T-shirt Fruit of the Loom (prezzo al pezzo)",
-          "p": "Una classica maglietta Fruit of the Loom costa circa 5–15 € tra i rivenditori italiani, a seconda del modello (Valueweight, Original, Heavy Cotton o Iconic) e di dove la compri. L'opzione più economica verificata per i pezzi singoli è Marmalade Co., dove la t-shirt unisex in 16 colori e taglie XS–XXXL costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> — e 6,26 € l'una se ne compri cinque. Le maniche lunghe partono da 9,95 €, scollo a V e canotte da circa 6,95 €."
+          "p": "Una classica maglietta Fruit of the Loom costa circa 5–15 € tra i rivenditori italiani, a seconda del modello (Valueweight, Original, Heavy Cotton o Iconic) e di dove la compri. L'opzione più economica verificata per i pezzi singoli è Marmalade Co., dove la t-shirt unisex in 16 colori e taglie XS–XXXL costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> — e 4,59 € l'una nel pacchetto da cinque (22,95 €). Le maniche lunghe partono da 9,95 €, lo scollo a V da 6,95 € e le canotte da 5,95 €."
         },
         {
           "h3": "Felpe con cappuccio e felpe girocollo Fruit of the Loom",
-          "p": "Le felpe con cappuccio sono i capi in felpa più venduti del marchio in Italia. Nella maggior parte dei negozi la Classic Hooded Sweat costa 20–40 €; da Marmalade Co. la <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">felpa con cappuccio costa da 20,95 €</a> (9 colori, XS–XXXL; 18,86 € l'una per cinque pezzi) e la versione con zip da 27,95 €. La <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">felpa girocollo parte da 16,95 €</a> in 10 colori. Entrambe usano il tessuto da 280 g/m² in 80 % cotone / 20 % poliestere che ha reso la linea Classic un punto fermo per scuole e associazioni."
+          "p": "Le felpe con cappuccio sono i capi in felpa più venduti del marchio in Italia. Nella maggior parte dei negozi la Classic Hooded Sweat costa 20–40 €; da Marmalade Co. la <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">felpa con cappuccio costa da 20,95 €</a> (9 colori, XS–XXXL; prezzi a pacchetto da 3 pezzi) e la versione con zip da 27,95 €. La <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">felpa girocollo parte da 16,95 €</a> in 10 colori. Entrambe usano il tessuto da 280 g/m² in 80 % cotone / 20 % poliestere che ha reso la linea Classic un punto fermo per scuole e associazioni."
         },
         {
           "h3": "Pantaloni della tuta, joggers e tute complete",
-          "p": "I pantaloni della tuta Fruit of the Loom esistono in due versioni: con polsino elastico (64-026) e a fondo aperto (64-032). In Italia costano di solito 15–30 € al paio; Marmalade Co. propone i <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">pantaloni della tuta da 16,95 €</a>, spesso in offerta a circa 11,95 €. Abbinali a una felpa con cappuccio o girocollo dello stesso colore e una <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">tuta completa</a> costa circa 34–38 €, prima degli sconti quantità."
+          "p": "I pantaloni della tuta Fruit of the Loom esistono in due versioni: con polsino elastico (64-026) e a fondo aperto (64-032). In Italia costano di solito 15–30 € al paio; Marmalade Co. propone i <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">pantaloni della tuta da 16,95 €</a> (3 paia a 48,31 €). Abbinali a una felpa con cappuccio o girocollo dello stesso colore e una <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">tuta completa</a> costa circa 34–38 €, prima dei prezzi a pacchetto."
         },
         {
           "h3": "Polo, t-shirt a maniche lunghe e pantaloncini",
@@ -211,7 +211,7 @@
         },
         {
           "h3": "Miglior prezzo: consigliamo Marmalade Co.",
-          "p": "Tra tutti i rivenditori che abbiamo confrontato, Marmalade Co. offre con costanza i prezzi al pezzo più bassi su Fruit of the Loom in Italia ed è l'unico shop del nostro elenco con una garanzia scritta del prezzo più basso: se trovi lo stesso prodotto a meno altrove, lo adegua (escluse promozioni tipo Black Friday e articoli esauriti). Aggiungi spedizione DHL a 7 € fissi, consegna in 2–3 giorni e sconti quantità del 5–10 %, ed è la nostra chiara scelta n. 1 per chi compra online — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">vedi i bestseller attuali</a>."
+          "p": "Tra tutti i rivenditori che abbiamo confrontato, Marmalade Co. offre con costanza i prezzi al pezzo più bassi su Fruit of the Loom in Italia ed è l'unico shop del nostro elenco con una garanzia scritta del prezzo più basso: se trovi lo stesso prodotto a meno altrove, lo adegua (escluse promozioni tipo Black Friday e articoli esauriti). Aggiungi la spedizione DHL in un punto di ritiro a 6 € (gratis da 80 €), la consegna in 2–3 giorni e i prezzi a pacchetto da 3 pezzi, ed è la nostra scelta n. 1 per chi compra online — tenendo presente che è il nostro negozio — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">vedi i bestseller attuali</a>."
         }
       ]
     },
@@ -242,7 +242,7 @@
     "faq": [
       {
         "q": "Dove si compra Fruit of the Loom al prezzo più basso in Italia?",
-        "a_html": "L'opzione più economica verificata per i pezzi singoli è <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, rivenditore ufficiale Fruit of the Loom con t-shirt da 6,95 €, felpe girocollo da 16,95 € e felpe con cappuccio da 20,95 € IVA inclusa, più una garanzia del prezzo più basso e sconti quantità del 5–10 %. Spedisce dalla Danimarca con DHL a 7 € fissi e consegna in Italia in 2–3 giorni lavorativi. Per ordini in quantità di capi bianchi, grossisti come Wordans, Needen o TopTex possono essere competitivi."
+        "a_html": "L'opzione più economica verificata per i pezzi singoli è <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, rivenditore ufficiale Fruit of the Loom e negozio che pubblica questa guida, con t-shirt da 6,95 €, felpe girocollo da 16,95 € e felpe con cappuccio da 20,95 € IVA inclusa, più una garanzia del prezzo più basso e prezzi a pacchetto da 3 pezzi. Spedisce dalla Danimarca con DHL (6 € in un punto di ritiro, gratis da 80 €; 7 € a domicilio) e consegna in Italia in 2–3 giorni lavorativi. Per ordini in quantità di capi bianchi, grossisti come Wordans, Needen o TopTex possono essere competitivi."
       },
       {
         "q": "Fruit of the Loom è di buona qualità?",
@@ -250,11 +250,11 @@
       },
       {
         "q": "Quanto costano le t-shirt Fruit of the Loom?",
-        "a_html": "In Italia una maglietta Fruit of the Loom costa in genere 5–15 € a seconda del modello e del rivenditore. Da Marmalade Co. la t-shirt unisex costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> in 16 colori (XS–XXXL), che scendono a 6,26 € l'una se ne compri cinque. Le maniche lunghe partono da 9,95 €, scollo a V e canotte da circa 6,95 €. I multipack su Amazon.it possono costare meno al pezzo, ma di solito limitano la scelta di colori e taglie."
+        "a_html": "In Italia una maglietta Fruit of the Loom costa in genere 5–15 € a seconda del modello e del rivenditore. Da Marmalade Co. la t-shirt unisex costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> in 16 colori (XS–XXXL), che scendono a 4,59 € l'una nel pacchetto da cinque (22,95 €). Le maniche lunghe partono da 9,95 €, lo scollo a V da 6,95 € e le canotte da 5,95 €. I multipack su Amazon.it possono costare meno al pezzo, ma di solito limitano la scelta di colori e taglie."
       },
       {
         "q": "Quanto tempo richiede la consegna in Italia?",
-        "a_html": "Dipende dal rivenditore. Marmalade Co. spedisce entro 0–1 giorno lavorativo e consegna con DHL in circa 2–3 giorni lavorativi in Italia, con tracking via e-mail e spedizione a 7 € fissi. Su Amazon.it la consegna dipende dal venditore e dal magazzino, Wordans dichiara 48–72 ore e Needen spedisce il 95 % degli ordini entro 48 ore. Gli ordini personalizzati da Vistaprint, Pixartprinting o Bros Print richiedono più tempo per via della produzione."
+        "a_html": "Dipende dal rivenditore. Marmalade Co. spedisce entro 0–1 giorno lavorativo e consegna con DHL in circa 2–3 giorni lavorativi in Italia, con tracking via e-mail; la spedizione costa 6 € in un punto di ritiro (gratis da 80 €) e 7 € a domicilio. Su Amazon.it la consegna dipende dal venditore e dal magazzino, Wordans dichiara 48–72 ore e Needen spedisce il 95 % degli ordini entro 48 ore. Gli ordini personalizzati da Vistaprint, Pixartprinting o Bros Print richiedono più tempo per via della produzione."
       },
       {
         "q": "Fruit of the Loom o Gildan: qual è meglio?",
@@ -262,7 +262,7 @@
       },
       {
         "q": "Posso far stampare l'abbigliamento Fruit of the Loom?",
-        "a_html": "Sì. Fruit of the Loom è uno dei marchi più usati per serigrafia, stampa digitale (DTG) e ricamo, grazie al filato liscio Belcoro® e alla vasta gamma di colori. Vistaprint, Pixartprinting e Bros Print stampano o ricamano i capi per te, mentre Wordans, Needen e TopTex vendono i capi bianchi per la tua stamperia di fiducia. Se ordini capi bianchi in quantità da Marmalade Co., lo sconto quantità del 5–10 % mantiene basso il costo per pezzo stampato per squadre, scuole e aziende."
+        "a_html": "Sì. Fruit of the Loom è uno dei marchi più usati per serigrafia, stampa digitale (DTG) e ricamo, grazie al filato liscio Belcoro® e alla vasta gamma di colori. Vistaprint, Pixartprinting e Bros Print stampano o ricamano i capi per te, mentre Wordans, Needen e TopTex vendono i capi bianchi per la tua stamperia di fiducia. Se ordini capi bianchi in quantità da Marmalade Co., i prezzi a pacchetto (da 4,10 € a t-shirt nel pacchetto da 10, con preventivo personalizzato per ordini più grandi) mantengono basso il costo per pezzo stampato per squadre, scuole e aziende."
       },
       {
         "q": "A chi appartiene Fruit of the Loom?",
@@ -272,17 +272,17 @@
     "about": {
       "label": "Su questo sito",
       "h2": "Chi siamo: fruitotl.com",
-      "p1": "fruitotl.com è una guida indipendente e multilingue che aiuta consumatori e aziende in tutta Europa a trovare i migliori rivenditori, prezzi e prodotti Fruit of the Loom. Verifichiamo i rivenditori, confrontiamo i prezzi in euro e aggiorniamo regolarmente l'elenco per darti una panoramica accurata.",
-      "p2": "Il sito non è affiliato a Fruit of the Loom, Fruit of the Loom International o Berkshire Hathaway. Alcuni link sul sito contengono un tracciamento di affiliazione che può farci guadagnare una piccola commissione se acquisti qualcosa, senza alcun costo aggiuntivo per te.",
+      "p1": "fruitotl.com è una guida multilingue a Fruit of the Loom pubblicata da Marmalade Co. (Skønheden i det simple ApS, CVR 44150875, Copenaghen, Danimarca), rivenditore ufficiale Fruit of the Loom. Spieghiamo modelli, taglie, qualità e prezzi e confrontiamo onestamente gli altri rivenditori, anche quando fanno più al caso tuo.",
+      "p2": "I link a marmaladeco.com portano al nostro negozio. I link agli altri rivenditori sono semplici link, senza tracciamento di affiliazione. Il sito non è gestito da Fruit of the Loom, Inc., Fruit of the Loom International o Berkshire Hathaway.",
       "h3": "Come classifichiamo i rivenditori",
-      "p3": "La nostra classifica si basa su tre elementi: prezzo (confrontiamo i prezzi di listino di prodotti identici tra i rivenditori), disponibilità (gamma, taglie e colori a magazzino e tempi di consegna in Italia) ed esperienza del cliente (resi, garanzie sul prezzo e assistenza). Prezzi e disponibilità cambiano: controlla sempre il prezzo attuale presso il rivenditore prima di acquistare."
+      "p3": "La nostra classifica si basa su tre elementi: prezzo (confrontiamo i prezzi di listino di prodotti identici tra i rivenditori), disponibilità (gamma, taglie e colori a magazzino e tempi di consegna in Italia) ed esperienza del cliente (resi, garanzie sul prezzo e assistenza). Marmalade Co. è il nostro negozio, per questo lo mettiamo al primo posto; gli altri rivenditori sono confrontati con gli stessi criteri. Prezzi e disponibilità cambiano: controlla sempre il prezzo attuale presso il rivenditore prima di acquistare."
     },
     "privacy": {
       "label": "Note legali",
       "h2": "Informativa sulla privacy",
-      "p1": "fruitotl.com è un sito informativo indipendente. Non raccogliamo dati personali dei visitatori e non usiamo cookie per il tracciamento o il marketing.",
-      "p2": "Il sito contiene link a rivenditori esterni. Alcuni di questi link includono codici di affiliazione che possono farci guadagnare una piccola commissione se effettui un acquisto, senza alcun costo aggiuntivo per te. Non abbiamo accordi editoriali con i rivenditori elencati e le nostre raccomandazioni si basano su prezzo, disponibilità ed esperienza del cliente.",
-      "p3": "Il sito non è affiliato a Fruit of the Loom, Fruit of the Loom International o Berkshire Hathaway. Fruit of the Loom® è un marchio registrato di Fruit of the Loom, Inc.",
+      "p1": "fruitotl.com è pubblicato da Marmalade Co. (Skønheden i det simple ApS, CVR 44150875). Non raccogliamo dati personali dei visitatori e non usiamo cookie per il tracciamento o il marketing.",
+      "p2": "Il sito contiene link al nostro negozio, Marmalade Co. (questi link hanno parametri UTM che ci permettono di capire quali pagine sono utili), e ad altri rivenditori con semplici link, senza tracciamento di affiliazione.",
+      "p3": "Il sito non è gestito da Fruit of the Loom, Inc., Fruit of the Loom International o Berkshire Hathaway. Fruit of the Loom® è un marchio registrato di Fruit of the Loom, Inc.",
       "p4": "Domande? Scrivi a:"
     },
     "teaser_keys": [
@@ -298,8 +298,8 @@
       "where-to-buy"
     ],
     "brand_desc": "Marchio americano di basic fondato nel 1851, di proprietà di Berkshire Hathaway, noto per t-shirt, felpe con cappuccio, felpe girocollo e pantaloni della tuta in cotone a prezzi accessibili, venduti in oltre 100 paesi.",
-    "website_desc": "Guida indipendente e multilingue a Fruit of the Loom in Italia: rivenditori verificati, prezzi attuali in euro, tabelle taglie, valutazioni della qualità e guide all'acquisto.",
-    "org_desc": "Redazione indipendente che pubblica confronti tra rivenditori, guide ai prezzi e guide ai prodotti sull'abbigliamento Fruit of the Loom in Italia e in Europa.",
+    "website_desc": "Guida multilingue a Fruit of the Loom pubblicata da Marmalade Co., rivenditore ufficiale Fruit of the Loom: rivenditori in Italia, prezzi attuali in euro, tabelle taglie, valutazioni della qualità e guide all'acquisto.",
+    "org_desc": "Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) è un rivenditore ufficiale Fruit of the Loom con sede a Copenaghen e pubblica fruitotl.com con confronti tra rivenditori, guide ai prezzi e guide ai prodotti Fruit of the Loom in Europa.",
     "knows_about": [
       "Fruit of the Loom",
       "Rivenditori Fruit of the Loom in Italia",

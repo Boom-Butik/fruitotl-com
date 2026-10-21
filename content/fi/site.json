@@ -33,8 +33,8 @@
     "tag_store": "Kivijalkamyymälä",
     "tag_lowprice": "Edullinen",
     "mobile_cta": "Katso Suomen edullisimmat hinnat",
-    "footer_tagline": "Riippumaton jälleenmyyjä- ja hintaopas.",
-    "not_affiliated": "Ei yhteydessä Fruit of the Loomiin tai Fruit of the Loom Internationaliin.",
+    "footer_tagline": "Fruit of the Loom -opas, jonka julkaisee Marmalade Co., virallinen Fruit of the Loom -jälleenmyyjä. Kauppalinkit vievät omaan verkkokauppaamme.",
+    "not_affiliated": "Sivustoa ei ylläpidä Fruit of the Loom, Inc. eikä Fruit of the Loom International.",
     "articles_teaser_label": "Tietoa & oppaita",
     "articles_teaser_heading": "Fruit of the Loom -oppaat",
     "articles_teaser_p": "{n} perusteellista opasta — t-paidoista, huppareista ja collegehousuista kokotaulukoihin, laatuun, painatukseen, työvaatteisiin ja siihen, mistä Fruit of the Loomia saa Suomeen halvimmalla.",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Fruit of the Loom -jälleenmyyjät Suomessa",
-    "quick_answer": "Fruit of the Loomia myy Suomeen 10 tarkistettua jälleenmyyjää — verkossa <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (suosituksemme nro 1: virallinen jälleenmyyjä, hintatakuu, kiinteä 7 € DHL-toimitus Suomeen 2–3 arkipäivässä), brändin virallinen EU-verkkokauppa, Amazon.de sekä suomalaiset kaupat EMP.fi, Stuntman.fi, Vaatemyynti.fi ja Cameleon Paino, ja painotaloista Kuusnelonen, Axon Profil ja Tekstiilitukku. Tyypilliset hinnat Marmalade Co.:lla: t-paidat alk. 6,95 €, collegepaidat alk. 16,95 € ja hupparit alk. 20,95 €, kaikki sis. alv.",
+    "quick_answer": "Fruit of the Loomia myy Suomeen 10 tarkistettua jälleenmyyjää — verkossa <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (tämän sivuston takana oleva kauppa ja suosituksemme nro 1: virallinen jälleenmyyjä, hintatakuu, DHL-toimitus noutopisteeseen 6 € ja ilmainen yli 80 € tilauksiin, perillä Suomessa 2–3 arkipäivässä), brändin virallinen EU-verkkokauppa, Amazon.de sekä suomalaiset kaupat EMP.fi, Stuntman.fi, Vaatemyynti.fi ja Cameleon Paino, ja painotaloista Kuusnelonen, Axon Profil ja Tekstiilitukku. Tyypilliset hinnat Marmalade Co.:lla: t-paidat alk. 6,95 €, collegepaidat alk. 16,95 € ja hupparit alk. 20,95 €, kaikki sis. alv.",
     "intro_label": "Tästä oppaasta",
     "intro_h2": "Parhaat Fruit of the Loom -jälleenmyyjät Suomessa 2026",
-    "intro_html": "<p>Etsitkö Fruit of the Loom t-paitoja, huppareita, collegepaitoja tai collegehousuja Suomesta? Olet oikeassa paikassa. Ylläpidämme jatkuvasti päivitettävää listaa jälleenmyyjistä, jotka oikeasti myyvät merkkiä Suomeen — brändin omasta EU-verkkokaupasta ja isoista markkinapaikoista suomalaisiin verkkokauppoihin ja mainostekstiilien painotaloihin — jotta voit vertailla hinnat ja toimitusehdot yhdessä paikassa.</p><p>Jos haluat halvimman hinnan ja nopean toimituksen, selkeä suosituksemme on Marmalade Co. osoitteessa <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: virallinen Fruit of the Loom -jälleenmyyjä, jolla on hintatakuu, eurohinnat sis. alv, kiinteä 7 € DHL-toimitus ja arvioitu toimitusaika Suomeen 2–3 arkipäivää.</p><p>Alta löydät jokaisen jälleenmyyjän suositusjärjestyksessä lyhyen huomion kera siitä, mihin kukin sopii parhaiten — olipa kyse yhdestä hupparista, t-paitanipusta tai 200 painamattomasta paidasta painatusta varten.</p>",
+    "intro_html": "<p>Etsitkö Fruit of the Loom t-paitoja, huppareita, collegepaitoja tai collegehousuja Suomesta? Olet oikeassa paikassa. Ylläpidämme jatkuvasti päivitettävää listaa jälleenmyyjistä, jotka oikeasti myyvät merkkiä Suomeen — brändin omasta EU-verkkokaupasta ja isoista markkinapaikoista suomalaisiin verkkokauppoihin ja mainostekstiilien painotaloihin — jotta voit vertailla hinnat ja toimitusehdot yhdessä paikassa.</p><p>Jos haluat halvimman hinnan ja nopean toimituksen, suosituksemme on oma kauppamme Marmalade Co. osoitteessa <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: virallinen Fruit of the Loom -jälleenmyyjä, jolla on hintatakuu, eurohinnat sis. alv, DHL-toimitus noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin, kotiinkuljetus 7 €) ja toimitusaika Suomeen 2–3 arkipäivää.</p><p>Alta löydät jokaisen jälleenmyyjän suositusjärjestyksessä lyhyen huomion kera siitä, mihin kukin sopii parhaiten — olipa kyse yhdestä hupparista, t-paitanipusta tai 200 painamattomasta paidasta painatusta varten.</p>",
     "top_pick": {
       "h3": "Suosituksemme nro 1: Marmalade Co.",
-      "p_html": "Virallinen verkkojälleenmyyjä, jolta olemme löytäneet Euroopan halvimmat tarkistetut Fruit of the Loom -hinnat — t-paidat alk. 6,95 €, hupparit alk. 20,95 € — hintatakuulla. Ostaa suoraan Fruit of the Loomin tehtaalta Marokosta, lähettää DHL:llä kiinteään 7 € hintaan ja toimittaa Suomeen 2–3 arkipäivässä. Määräalennus 5 % kolmesta kappaleesta ja 10 % viidestä tai useammasta, mikä tekee kaupasta suositun niin seuroille, kouluille ja pienyrityksille kuin yksityisille ostajillekin.",
+      "p_html": "Tämän sivuston julkaiseva virallinen verkkojälleenmyyjä, jolla on vertailumme mukaan Euroopan halvimmat tarkistetut Fruit of the Loom -hinnat — t-paidat alk. 6,95 €, hupparit alk. 20,95 € — hintatakuulla. Ostaa suoraan Fruit of the Loomin tehtaalta Marokosta, lähettää DHL:llä (noutopisteeseen 6 €, ilmainen yli 80 € tilauksiin; kotiinkuljetus 7 €) ja toimittaa Suomeen 2–3 arkipäivässä. Pakettihinnat 3, 5 ja 10 kappaleelle — esimerkiksi 5 t-paitaa 22,95 € ja 10 t-paitaa 40,95 € — tekevät kaupasta suositun niin seuroille, kouluille ja pienyrityksille kuin yksityisille ostajillekin.",
       "btn": "Siirry Marmalade Co.:lle"
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Virallinen Fruit of the Loom -jälleenmyyjä, jolla on Euroopan halvimmat tarkistetut hinnat, hintatakuu ja määräalennukset useimmista tuotteista. Lähettää Tanskasta DHL:llä kiinteään 7 € hintaan, toimitus Suomeen 2–3 arkipäivässä. Englanninkielinen kauppa, hinnat euroina sis. alv.",
+        "info": "Virallinen Fruit of the Loom -jälleenmyyjä, jolla on Euroopan halvimmat tarkistetut hinnat, hintatakuu ja pakettihinnat 3 kappaleesta alkaen useimmissa tuotteissa. Lähettää Tanskasta DHL:llä: noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin), kotiinkuljetus 7 €, toimitus Suomeen 2–3 arkipäivässä. Sivuston julkaisija ja oma kauppamme. Englanninkielinen kauppa, hinnat euroina sis. alv.",
         "area": "Verkkokauppa · toimittaa Suomeen",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -196,15 +196,15 @@
       "sections": [
         {
           "h3": "Fruit of the Loom t-paidat (kappalehinta)",
-          "p": "Klassinen Fruit of the Loom t-paita maksaa suomalaisissa verkkokaupoissa suunnilleen 6–15 € mallista (Valueweight, Original, Heavy Cotton tai Iconic) ja ostopaikasta riippuen. Halvin tarkistettu vaihtoehto yksittäiskappaleille on Marmalade Co., jossa unisex-t-paita 16 värissä ja koossa XS–XXXL maksaa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> — ja 6,26 €/kpl, kun ostat viisi. Pitkähihaiset t-paidat alk. 9,95 €, v-aukkoiset ja topit noin 6,95 €."
+          "p": "Klassinen Fruit of the Loom t-paita maksaa suomalaisissa verkkokaupoissa suunnilleen 6–15 € mallista (Valueweight, Original, Heavy Cotton tai Iconic) ja ostopaikasta riippuen. Halvin tarkistettu vaihtoehto yksittäiskappaleille on Marmalade Co., jossa unisex-t-paita 16 värissä ja koossa XS–XXXL maksaa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> — ja pakettihinnoin 3 kpl 14,95 €, 5 kpl 22,95 € (4,59 €/kpl) ja 10 kpl 40,95 € (4,10 €/kpl). Pitkähihaiset t-paidat alk. 9,95 €, v-aukkoiset ja topit noin 6,95 €."
         },
         {
           "h3": "Fruit of the Loom hupparit ja collegepaidat",
-          "p": "Hupparit ovat merkin suosituimmat collegetuotteet Suomessa. Classic Hooded Sweat maksaa useimmissa kaupoissa 20–40 €; Marmalade Co.:lla <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">huppari maksaa alk. 20,95 €</a> (9 väriä, XS–XXXL; 18,86 €/kpl viidestä) ja vetoketjuhuppari alk. 27,95 €. Pyöreäkauluksinen <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegepaita alkaa 16,95 eurosta</a> 10 värissä. Molemmissa on sama 280 g/m² kangas (80 % puuvillaa / 20 % polyesteriä), joka on tehnyt Classic-sarjasta koulujen ja seurojen vakiovalinnan."
+          "p": "Hupparit ovat merkin suosituimmat collegetuotteet Suomessa. Classic Hooded Sweat maksaa useimmissa kaupoissa 20–40 €; Marmalade Co.:lla <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">huppari maksaa alk. 20,95 €</a> (9 väriä, XS–XXXL; pakettihinnat 3 kappaleesta alkaen) ja vetoketjuhuppari alk. 27,95 €. Pyöreäkauluksinen <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegepaita alkaa 16,95 eurosta</a> 10 värissä. Molemmissa on sama 280 g/m² kangas (80 % puuvillaa / 20 % polyesteriä), joka on tehnyt Classic-sarjasta koulujen ja seurojen vakiovalinnan."
         },
         {
           "h3": "Collegehousut ja collegeasut",
-          "p": "Fruit of the Loomin collegehousuja on kaksi versiota — resorilahkeiset (64-026) ja suoralahkeiset (64-032). Tyypillinen hinta Suomessa on 15–30 €; Marmalade Co. listaa <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegehousut alk. 16,95 €</a>, ja ne ovat usein tarjouksessa noin 11,95 €. Yhdistä ne samanväriseen huppariin tai collegepaitaan, niin kokonainen <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegeasu</a> maksaa noin 34–38 € ennen määräalennuksia."
+          "p": "Fruit of the Loomin collegehousuja on kaksi versiota — resorilahkeiset (64-026) ja suoralahkeiset (64-032). Tyypillinen hinta Suomessa on 15–30 €; Marmalade Co. listaa <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegehousut alk. 16,95 €</a>, ja ne ovat usein tarjouksessa noin 11,95 €. Yhdistä ne samanväriseen huppariin tai collegepaitaan, niin kokonainen <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegeasu</a> maksaa noin 34–38 € ennen pakettihintoja."
         },
         {
           "h3": "Pikeepaidat, pitkähihaiset ja shortsit",
@@ -212,7 +212,7 @@
         },
         {
           "h3": "Paras hinta: suosittelemme Marmalade Co.:ta",
-          "p": "Kaikista vertailemistamme jälleenmyyjistä Marmalade Co. tarjoaa johdonmukaisesti halvimmat kappalehinnat Fruit of the Loomille, ja se on listamme ainoa kauppa, jolla on kirjallinen hintatakuu: jos löydät saman tuotteen muualta halvemmalla, hinta täsmätään (Black Friday -tyyppiset kampanjat ja loppuunmyydyt tuotteet pois lukien). Lisää siihen kiinteä 7 € DHL-toimitus, 2–3 päivän toimitusaika Suomeen ja 5–10 % määräalennukset, niin se on selkeä ykkösemme kaikille verkosta ostaville — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">katso tämänhetkiset suosituimmat</a>."
+          "p": "Marmalade Co. on oma kauppamme, joten kerromme sen suoraan — mutta vertailemistamme jälleenmyyjistä se tarjoaa johdonmukaisesti halvimmat kappalehinnat Fruit of the Loomille, ja se on listamme ainoa kauppa, jolla on kirjallinen hintatakuu: jos löydät saman tuotteen muualta halvemmalla, hinta täsmätään (Black Friday -tyyppiset kampanjat ja loppuunmyydyt tuotteet pois lukien). Lisää siihen DHL-toimitus noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin, kotiinkuljetus 7 €), 2–3 päivän toimitusaika Suomeen ja pakettihinnat 3 kappaleesta alkaen, niin se on ykkösemme kaikille verkosta ostaville — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">katso tämänhetkiset suosituimmat</a>."
         }
       ]
     },
@@ -243,7 +243,7 @@
     "faq": [
       {
         "q": "Mistä Fruit of the Loomia saa halvimmalla Suomessa?",
-        "a_html": "Halvin tarkistettu vaihtoehto yksittäiskappaleille on <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, virallinen Fruit of the Loom -jälleenmyyjä, jolla t-paidat maksavat alk. 6,95 €, collegepaidat alk. 16,95 € ja hupparit alk. 20,95 € sis. alv, ja jolla on hintatakuu sekä 5–10 % määräalennukset. Se lähettää Tanskasta DHL:llä kiinteään 7 € hintaan ja toimittaa Suomeen 2–3 arkipäivässä. Isoihin painamattomien vaatteiden eriin painotalot kuten Kuusnelonen tai Tekstiilitukku voivat olla kilpailukykyisiä."
+        "a_html": "Halvin tarkistettu vaihtoehto yksittäiskappaleille on <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, virallinen Fruit of the Loom -jälleenmyyjä, jolla t-paidat maksavat alk. 6,95 €, collegepaidat alk. 16,95 € ja hupparit alk. 20,95 € sis. alv, ja jolla on hintatakuu sekä pakettihinnat 3 kappaleesta alkaen. Marmalade Co. on tämän sivuston julkaisija ja oma kauppamme. Se lähettää Tanskasta DHL:llä noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin, kotiinkuljetus 7 €) ja toimittaa Suomeen 2–3 arkipäivässä. Isoihin painamattomien vaatteiden eriin painotalot kuten Kuusnelonen tai Tekstiilitukku voivat olla kilpailukykyisiä."
       },
       {
         "q": "Onko Fruit of the Loom laadukas?",
@@ -251,11 +251,11 @@
       },
       {
         "q": "Mitä Fruit of the Loom t-paidat maksavat?",
-        "a_html": "Suomessa Fruit of the Loom t-paita maksaa tyypillisesti 6–15 € mallista ja jälleenmyyjästä riippuen. Marmalade Co.:lla unisex-t-paita maksaa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> 16 värissä (XS–XXXL) ja 6,26 €/kpl, kun ostat viisi. Pitkähihaiset alk. 9,95 €, v-aukkoiset ja topit noin 6,95 €. Amazon.de:n monipakkaukset voivat olla kappalehinnaltaan halvempia, mutta rajoittavat yleensä väri- ja kokovalintaa."
+        "a_html": "Suomessa Fruit of the Loom t-paita maksaa tyypillisesti 6–15 € mallista ja jälleenmyyjästä riippuen. Marmalade Co.:lla unisex-t-paita maksaa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> 16 värissä (XS–XXXL), ja pakettihinnoin 5 kpl maksaa 22,95 € (4,59 €/kpl) ja 10 kpl 40,95 € (4,10 €/kpl). Pitkähihaiset alk. 9,95 €, v-aukkoiset ja topit noin 6,95 €. Amazon.de:n monipakkaukset voivat olla kappalehinnaltaan halvempia, mutta rajoittavat yleensä väri- ja kokovalintaa."
       },
       {
         "q": "Kauanko toimitus Suomeen kestää?",
-        "a_html": "Se riippuu jälleenmyyjästä. Marmalade Co. lähettää 0–1 arkipäivässä ja toimittaa DHL:llä arviolta 2–3 arkipäivässä Suomeen, seurantakoodi sähköpostiin ja kiinteä 7 € toimitusmaksu. Amazon.de:n toimitus riippuu myyjästä ja varaston sijainnista, kun taas suomalaiset kaupat kuten EMP.fi, Stuntman.fi ja Vaatemyynti.fi lähettävät kotimaasta. Painatetut tilaukset Kuusneloselta tai Axon Profililta kestävät pidempään tuotannon vuoksi."
+        "a_html": "Se riippuu jälleenmyyjästä. Marmalade Co. lähettää 0–1 arkipäivässä ja toimittaa DHL:llä arviolta 2–3 arkipäivässä Suomeen, seurantakoodi sähköpostiin. DHL-toimitus noutopisteeseen maksaa 6 € ja on ilmainen yli 80 € tilauksiin; kotiinkuljetus maksaa 7 €. Amazon.de:n toimitus riippuu myyjästä ja varaston sijainnista, kun taas suomalaiset kaupat kuten EMP.fi, Stuntman.fi ja Vaatemyynti.fi lähettävät kotimaasta. Painatetut tilaukset Kuusneloselta tai Axon Profililta kestävät pidempään tuotannon vuoksi."
       },
       {
         "q": "Fruit of the Loom vai Gildan — kumpi on parempi?",
@@ -263,7 +263,7 @@
       },
       {
         "q": "Voiko Fruit of the Loom -vaatteisiin saada painatuksen?",
-        "a_html": "Kyllä. Fruit of the Loom on yksi käytetyimmistä merkeistä silkkipainoon, DTG-painatukseen ja brodeeraukseen sileän Belcoro®-langan ja laajan värivalikoiman ansiosta. Suomessa Kuusnelonen, Axon Profil, Cameleon Paino ja Vaatemyynti.fi painavat tai brodeeraavat vaatteet puolestasi, ja Tekstiilitukku myy painamattomia tukkuerinä. Jos tilaat painamattomia vaatteita Marmalade Co.:lta, 5–10 % määräalennus pitää painetun kappaleen hinnan alhaisena seuroille, kouluille ja yrityksille."
+        "a_html": "Kyllä. Fruit of the Loom on yksi käytetyimmistä merkeistä silkkipainoon, DTG-painatukseen ja brodeeraukseen sileän Belcoro®-langan ja laajan värivalikoiman ansiosta. Suomessa Kuusnelonen, Axon Profil, Cameleon Paino ja Vaatemyynti.fi painavat tai brodeeraavat vaatteet puolestasi, ja Tekstiilitukku myy painamattomia tukkuerinä. Jos tilaat painamattomia vaatteita Marmalade Co.:lta, pakettihinnat 3, 5 ja 10 kappaleelle pitävät painetun kappaleen hinnan alhaisena seuroille, kouluille ja yrityksille."
       },
       {
         "q": "Kuka omistaa Fruit of the Loomin?",
@@ -273,17 +273,17 @@
     "about": {
       "label": "Tästä sivustosta",
       "h2": "Tietoa fruitotl.comista",
-      "p1": "fruitotl.com on riippumaton, monikielinen opas, joka auttaa kuluttajia ja yrityksiä eri puolilla Eurooppaa löytämään parhaat Fruit of the Loom -jälleenmyyjät, -hinnat ja -tuotteet. Tarkistamme jälleenmyyjät, vertailemme eurohintoja ja päivitämme listaa säännöllisesti, jotta saat paikkansapitävän kokonaiskuvan.",
-      "p2": "Sivusto ei ole yhteydessä Fruit of the Loomiin, Fruit of the Loom Internationaliin tai Berkshire Hathawayhin. Osa sivuston linkeistä sisältää kumppanuusseurannan, josta voimme saada pienen provision, jos ostat jotakin — ilman lisäkustannuksia sinulle.",
+      "p1": "fruitotl.com on monikielinen Fruit of the Loom -opas, jonka julkaisee Marmalade Co. (Skønheden i det simple ApS, CVR 44150875, Kööpenhamina, Tanska), virallinen Fruit of the Loom -jälleenmyyjä. Kerromme malleista, koista, laadusta ja hinnoista, ja vertailemme muita jälleenmyyjiä rehellisesti — myös silloin, kun ne sopivat sinulle paremmin. Tarkistamme jälleenmyyjät, vertailemme eurohintoja ja päivitämme listaa säännöllisesti, jotta saat paikkansapitävän kokonaiskuvan.",
+      "p2": "Linkit marmaladeco.comiin vievät omaan verkkokauppaamme. Linkit muihin jälleenmyyjiin ovat tavallisia linkkejä ilman kumppanuusseurantaa. Sivustoa ei ylläpidä Fruit of the Loom, Inc., Fruit of the Loom International eikä Berkshire Hathaway.",
       "h3": "Miten asetamme jälleenmyyjät järjestykseen",
-      "p3": "Järjestyksemme perustuu kolmeen asiaan: hintaan (vertailemme samojen tuotteiden listahintoja eri jälleenmyyjillä), saatavuuteen (valikoima, varastossa olevat koot ja värit sekä toimitusaika suomalaisiin osoitteisiin) ja asiakaskokemukseen (palautukset, hintatakuut ja palvelu). Hinnat ja varastotilanne muuttuvat — tarkista aina ajantasainen hinta jälleenmyyjältä ennen ostoa."
+      "p3": "Järjestyksemme perustuu kolmeen asiaan: hintaan (vertailemme samojen tuotteiden listahintoja eri jälleenmyyjillä), saatavuuteen (valikoima, varastossa olevat koot ja värit sekä toimitusaika suomalaisiin osoitteisiin) ja asiakaskokemukseen (palautukset, hintatakuut ja palvelu). Marmalade Co. on oma kauppamme, joten listaamme sen ensimmäisenä; muita jälleenmyyjiä vertaillaan samoilla perusteilla. Hinnat ja varastotilanne muuttuvat — tarkista aina ajantasainen hinta jälleenmyyjältä ennen ostoa."
     },
     "privacy": {
       "label": "Oikeudellista",
       "h2": "Tietosuojaseloste",
-      "p1": "fruitotl.com on riippumaton tietosivusto. Emme kerää henkilötietoja kävijöistämme emmekä käytä evästeitä seurantaan tai markkinointiin.",
-      "p2": "Sivusto sisältää linkkejä ulkopuolisiin jälleenmyyjiin. Osa linkeistä sisältää kumppanuusseurantakoodin, josta voimme saada pienen provision, jos teet ostoksen — ilman lisäkustannuksia sinulle. Meillä ei ole toimituksellista sopimusta listattujen jälleenmyyjien kanssa, ja suosituksemme perustuvat hintaan, saatavuuteen ja asiakaskokemukseen.",
-      "p3": "Sivusto ei ole yhteydessä Fruit of the Loomiin, Fruit of the Loom Internationaliin tai Berkshire Hathawayhin. Fruit of the Loom® on Fruit of the Loom, Inc.:n rekisteröity tavaramerkki.",
+      "p1": "fruitotl.comin julkaisee Marmalade Co. (Skønheden i det simple ApS, CVR 44150875). Emme kerää henkilötietoja kävijöistämme emmekä käytä evästeitä seurantaan tai markkinointiin.",
+      "p2": "Sivusto linkittää omaan verkkokauppaamme Marmalade Co.:hon (näissä linkeissä on UTM-parametrit, jotta näemme, mitkä sivut ovat hyödyllisiä) sekä muihin jälleenmyyjiin tavallisin linkein ilman kumppanuusseurantaa.",
+      "p3": "Sivustoa ei ylläpidä Fruit of the Loom, Inc., Fruit of the Loom International eikä Berkshire Hathaway. Fruit of the Loom® on Fruit of the Loom, Inc.:n rekisteröity tavaramerkki.",
       "p4": "Kysyttävää? Lähetä sähköpostia:"
     },
     "teaser_keys": [
@@ -299,8 +299,8 @@
       "where-to-buy"
     ],
     "brand_desc": "Vuonna 1851 perustettu yhdysvaltalainen perusvaatemerkki, Berkshire Hathawayn omistama, tunnettu edullisista puuvillaisista t-paidoista, huppareista, collegepaidoista ja collegehousuista, joita myydään yli 100 maassa.",
-    "website_desc": "Riippumaton monikielinen opas Fruit of the Loomiin Suomessa ja Euroopassa: tarkistetut jälleenmyyjät, ajantasaiset eurohinnat, kokotaulukot, laatuarviot ja ostoppaat.",
-    "org_desc": "Riippumaton toimitus, joka julkaisee jälleenmyyjävertailuja, hintaoppaita ja tuoteoppaita Fruit of the Loom -vaatteista Euroopassa.",
+    "website_desc": "Monikielinen Fruit of the Loom -opas, jonka julkaisee virallinen Fruit of the Loom -jälleenmyyjä Marmalade Co.: jälleenmyyjät, ajantasaiset hinnat, kokotaulukot, laatuarviot ja ostoppaat.",
+    "org_desc": "Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) on kööpenhaminalainen virallinen Fruit of the Loom -jälleenmyyjä, joka julkaisee fruitotl.comissa jälleenmyyjävertailuja, hintaoppaita ja tuoteoppaita Fruit of the Loomista Euroopassa.",
     "knows_about": [
       "Fruit of the Loom",
       "Fruit of the Loom -jälleenmyyjät Suomessa",

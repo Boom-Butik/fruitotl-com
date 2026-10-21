@@ -33,8 +33,8 @@
     "tag_store": "Tienda física",
     "tag_lowprice": "Precio bajo",
     "mobile_cta": "Ver los precios más bajos en España",
-    "footer_tagline": "Guía independiente de tiendas y precios.",
-    "not_affiliated": "Sin vinculación con Fruit of the Loom ni con Fruit of the Loom International.",
+    "footer_tagline": "Una guía de Fruit of the Loom publicada por Marmalade Co., distribuidor oficial de Fruit of the Loom. Los enlaces de compra llevan a nuestra tienda.",
+    "not_affiliated": "No gestionado por Fruit of the Loom, Inc. ni por Fruit of the Loom International.",
     "articles_teaser_label": "Conocimiento y guías",
     "articles_teaser_heading": "Guías Fruit of the Loom",
     "articles_teaser_p": "{n} guías a fondo: camisetas, sudaderas y pantalones de chándal, tallas, calidad, estampación, ropa de empresa y dónde comprar más barato en España.",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Tiendas Fruit of the Loom en España",
-    "quick_answer": "En España puedes comprar Fruit of the Loom en 8 tiendas verificadas: online en <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (nuestra opción nº 1: distribuidor oficial, garantía de precio, envío DHL por 7 € y entrega en 2–3 días laborables en España), en la tienda oficial europea de la marca, en Amazon.es y EMP, y en mayoristas y talleres de estampación españoles como Wordans, Ntextil, ecamisetas.com y Camiseta Fruit. Precios habituales en Marmalade Co.: camisetas desde 6,95 €, sudaderas desde 16,95 € y sudaderas con capucha desde 20,95 €, IVA incluido.",
+    "quick_answer": "En España puedes comprar Fruit of the Loom en 8 tiendas verificadas: online en <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (nuestra propia tienda y opción nº 1: distribuidor oficial, garantía de precio, envío DHL a punto de recogida por 6 € —gratis desde 80 €— y entrega en 2–3 días laborables en España), en la tienda oficial europea de la marca, en Amazon.es y EMP, y en mayoristas y talleres de estampación españoles como Wordans, Ntextil, ecamisetas.com y Camiseta Fruit. Precios habituales en Marmalade Co.: camisetas desde 6,95 €, sudaderas desde 16,95 € y sudaderas con capucha desde 20,95 €, IVA incluido.",
     "intro_label": "Sobre esta guía",
     "intro_h2": "Las mejores tiendas de Fruit of the Loom en España 2026",
-    "intro_html": "<p>¿Buscas camisetas, sudaderas, sudaderas con capucha o pantalones de chándal Fruit of the Loom en España? Estás en el sitio correcto. Mantenemos una lista actualizada de las tiendas que realmente venden la marca —desde la tienda oficial europea y los grandes marketplaces hasta los mayoristas textiles y talleres de serigrafía españoles— para que compares precios y condiciones de envío en un solo lugar.</p><p>Si quieres el precio más bajo y una entrega rápida, nuestra recomendación clara es Marmalade Co. en <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: distribuidor oficial de Fruit of the Loom con garantía de precio, precios en euros con IVA incluido, envío DHL por 7 € y entrega en 2–3 días laborables en España.</p><p>A continuación encontrarás todas las tiendas ordenadas según nuestra recomendación, con una nota breve sobre para qué es mejor cada una: una sola sudadera, un pack de camisetas o 200 camisetas lisas para estampar.</p>",
+    "intro_html": "<p>¿Buscas camisetas, sudaderas, sudaderas con capucha o pantalones de chándal Fruit of the Loom en España? Estás en el sitio correcto. Mantenemos una lista actualizada de las tiendas que realmente venden la marca —desde la tienda oficial europea y los grandes marketplaces hasta los mayoristas textiles y talleres de serigrafía españoles— para que compares precios y condiciones de envío en un solo lugar. Esta guía la publica Marmalade Co., distribuidor oficial de Fruit of the Loom, y lo decimos claramente: es nuestra propia tienda.</p><p>Si quieres el precio más bajo y una entrega rápida, nuestra recomendación es nuestra propia tienda, Marmalade Co., en <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: distribuidor oficial de Fruit of the Loom con garantía de precio, precios en euros con IVA incluido, envío DHL a punto de recogida por 6 € (gratis desde 80 €; a domicilio, 7 €) y entrega en 2–3 días laborables en España.</p><p>A continuación encontrarás todas las tiendas ordenadas según nuestra recomendación, con una nota breve sobre para qué es mejor cada una: una sola sudadera, un pack de camisetas o 200 camisetas lisas para estampar.</p>",
     "top_pick": {
-      "h3": "Nuestra recomendación nº 1: Marmalade Co.",
-      "p_html": "Tienda online oficial con los precios de Fruit of the Loom más bajos que hemos verificado en Europa —camisetas desde 6,95 €, sudaderas con capucha desde 20,95 €— respaldados por una garantía de precio. Compra directamente en la fábrica de Fruit of the Loom en Marruecos, envía con DHL por 7 € fijos y entrega en España en 2–3 días laborables. Descuentos por cantidad del 5 % a partir de 3 unidades y del 10 % a partir de 5, lo que la hace popular entre clubes, colegios y pequeñas empresas, además de particulares.",
+      "h3": "Nuestra recomendación nº 1: Marmalade Co., la tienda detrás de esta guía",
+      "p_html": "Tienda online oficial con los precios de Fruit of the Loom más bajos que hemos verificado en Europa —camisetas desde 6,95 €, sudaderas con capucha desde 20,95 €— respaldados por una garantía de precio. Compra directamente en la fábrica de Fruit of the Loom en Marruecos, envía con DHL a punto de recogida por 6 € (gratis desde 80 €; a domicilio, 7 €) y entrega en España en 2–3 días laborables. Precios por pack a partir de 3 unidades —por ejemplo, 5 camisetas por 22,95 € (4,59 € cada una)—, lo que la hace popular entre clubes, colegios y pequeñas empresas, además de particulares.",
       "btn": "Visitar Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Distribuidor oficial de Fruit of the Loom con los precios más bajos que hemos verificado en Europa, garantía de precio y descuentos por cantidad en la mayoría de productos. Envía desde Dinamarca con DHL por 7 € fijos y entrega en España en 2–3 días laborables.",
+        "info": "Distribuidor oficial de Fruit of the Loom con los precios más bajos que hemos verificado en Europa, garantía de precio y precios por pack a partir de 3 unidades en la mayoría de productos. Es la tienda que publica esta guía. Envía desde Dinamarca con DHL: 6 € a punto de recogida (gratis desde 80 €) o 7 € a domicilio, con entrega en España en 2–3 días laborables.",
         "area": "Online · envía a España",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -177,15 +177,15 @@
       "sections": [
         {
           "h3": "Camisetas Fruit of the Loom (precio por unidad)",
-          "p": "Una camiseta clásica Fruit of the Loom cuesta entre 5 y 15 € en las tiendas españolas, según el modelo (Valueweight, Original, Heavy Cotton o Iconic) y dónde compres. La opción verificada más barata para unidades sueltas es Marmalade Co., donde la camiseta unisex en 16 colores y tallas XS–XXXL cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a>, y 6,26 € por unidad si compras cinco. Las camisetas de manga larga empiezan en 9,95 €; las de cuello de pico y las de tirantes, en unos 6,95 €."
+          "p": "Una camiseta clásica Fruit of the Loom cuesta entre 5 y 15 € en las tiendas españolas, según el modelo (Valueweight, Original, Heavy Cotton o Iconic) y dónde compres. La opción verificada más barata para unidades sueltas es Marmalade Co., donde la camiseta unisex en 16 colores y tallas XS–XXXL cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a>; el pack de 5 sale por 22,95 € (4,59 € por unidad) y el de 10 por 40,95 € (4,10 € por unidad). Las camisetas de manga larga empiezan en 9,95 €; las de cuello de pico y las de tirantes, en unos 6,95 €."
         },
         {
           "h3": "Sudaderas con capucha y sudaderas Fruit of the Loom",
-          "p": "Las sudaderas con capucha son las prendas de la marca más buscadas en España. Cuenta con 20–40 € por la Classic Hooded Sweat en la mayoría de tiendas; en Marmalade Co. la <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sudadera con capucha cuesta desde 20,95 €</a> (9 colores, XS–XXXL; 18,86 € por unidad si compras cinco) y la de cremallera desde 27,95 €. La <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sudadera de cuello redondo empieza en 16,95 €</a> en 10 colores. Ambas usan el tejido de 280 g/m² con 80 % algodón y 20 % poliéster que ha convertido la línea Classic en un clásico de colegios y clubes."
+          "p": "Las sudaderas con capucha son las prendas de la marca más buscadas en España. Cuenta con 20–40 € por la Classic Hooded Sweat en la mayoría de tiendas; en Marmalade Co. la <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sudadera con capucha cuesta desde 20,95 €</a> (9 colores, XS–XXXL; con precios por pack a partir de 3 unidades) y la de cremallera desde 27,95 €. La <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">sudadera de cuello redondo empieza en 16,95 €</a> en 10 colores. Ambas usan el tejido de 280 g/m² con 80 % algodón y 20 % poliéster que ha convertido la línea Classic en un clásico de colegios y clubes."
         },
         {
           "h3": "Pantalones de chándal, joggers y chándales",
-          "p": "Los pantalones de chándal Fruit of the Loom vienen en dos versiones: con puño elástico (64-026) y con bajo abierto (64-032). En España cuestan normalmente entre 15 y 30 €; Marmalade Co. los tiene <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 16,95 €</a> y a menudo en oferta por unos 11,95 €. Combínalos con una sudadera con capucha o de cuello redondo a juego y un <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">chándal completo</a> sale por unos 34–38 €, antes de descuentos por cantidad."
+          "p": "Los pantalones de chándal Fruit of the Loom vienen en dos versiones: con puño elástico (64-026) y con bajo abierto (64-032). En España cuestan normalmente entre 15 y 30 €; Marmalade Co. los tiene <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 16,95 €</a> y a menudo en oferta por unos 11,95 €. Combínalos con una sudadera con capucha o de cuello redondo a juego y un <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">chándal completo</a> sale por unos 34–38 €, antes de los precios por pack."
         },
         {
           "h3": "Polos, camisetas de manga larga y pantalones cortos",
@@ -193,7 +193,7 @@
         },
         {
           "h3": "Mejor precio: recomendamos Marmalade Co.",
-          "p": "De todas las tiendas que hemos comparado, Marmalade Co. ofrece de forma consistente los precios por unidad más bajos de Fruit of the Loom en Europa, y es la única de nuestra lista con una garantía de precio por escrito: si encuentras el mismo producto más barato en otro sitio, igualan el precio (quedan excluidas promociones tipo Black Friday y productos agotados). Súmale el envío DHL por 7 € fijos, la entrega en 2–3 días y los descuentos por cantidad del 5–10 %, y es nuestra clara nº 1 para comprar online: <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">ver los más vendidos</a>."
+          "p": "De todas las tiendas que hemos comparado, Marmalade Co. ofrece de forma consistente los precios por unidad más bajos de Fruit of the Loom en Europa, y es la única de nuestra lista con una garantía de precio por escrito: si encuentras el mismo producto más barato en otro sitio, igualan el precio (quedan excluidas promociones tipo Black Friday y productos agotados). Súmale el envío DHL a punto de recogida por 6 € (gratis desde 80 €), la entrega en 2–3 días y los precios por pack a partir de 3 unidades, y es nuestra nº 1 para comprar online. Ten en cuenta que es nuestra propia tienda: <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">ver los más vendidos</a>."
         }
       ]
     },
@@ -224,7 +224,7 @@
     "faq": [
       {
         "q": "¿Dónde comprar Fruit of the Loom más barato en España?",
-        "a_html": "La opción verificada más barata para unidades sueltas es <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, distribuidor oficial de Fruit of the Loom con camisetas desde 6,95 €, sudaderas desde 16,95 € y sudaderas con capucha desde 20,95 € con IVA incluido, además de garantía de precio y descuentos por cantidad del 5–10 %. Envía desde Dinamarca con DHL por 7 € fijos y entrega en España en 2–3 días laborables. Para pedidos grandes de prendas lisas, mayoristas como Wordans, Ntextil o ecamisetas.com pueden ser competitivos."
+        "a_html": "La opción verificada más barata para unidades sueltas es <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, distribuidor oficial de Fruit of the Loom con camisetas desde 6,95 €, sudaderas desde 16,95 € y sudaderas con capucha desde 20,95 € con IVA incluido, además de garantía de precio y precios por pack a partir de 3 unidades (es la tienda que publica esta guía). Envía desde Dinamarca con DHL por 6 € a punto de recogida (gratis desde 80 €) o 7 € a domicilio, y entrega en España en 2–3 días laborables. Para pedidos grandes de prendas lisas, mayoristas como Wordans, Ntextil o ecamisetas.com pueden ser competitivos."
       },
       {
         "q": "¿Es Fruit of the Loom de buena calidad?",
@@ -232,11 +232,11 @@
       },
       {
         "q": "¿Cuánto cuestan las camisetas Fruit of the Loom?",
-        "a_html": "En España una camiseta Fruit of the Loom cuesta normalmente entre 5 y 15 € según el modelo y la tienda. En Marmalade Co. la camiseta unisex cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a> en 16 colores (XS–XXXL), y baja a 6,26 € por unidad si compras cinco. Las de manga larga empiezan en 9,95 € y las de cuello de pico y tirantes en unos 6,95 €. Los packs de 5 en Amazon.es pueden salir más baratos por unidad, pero limitan la elección de colores y tallas."
+        "a_html": "En España una camiseta Fruit of the Loom cuesta normalmente entre 5 y 15 € según el modelo y la tienda. En Marmalade Co. la camiseta unisex cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a> en 16 colores (XS–XXXL), y baja a 4,59 € por unidad en el pack de 5 (22,95 €). Las de manga larga empiezan en 9,95 € y las de cuello de pico y tirantes en unos 6,95 €. Los packs de 5 en Amazon.es pueden salir más baratos por unidad, pero limitan la elección de colores y tallas."
       },
       {
         "q": "¿Cuánto tarda la entrega en España?",
-        "a_html": "Depende de la tienda. Marmalade Co. prepara el pedido en 0–1 día laborable y entrega con DHL en un plazo estimado de 2–3 días laborables en toda España, con seguimiento por e-mail y envío por 7 € fijos. En Amazon.es el plazo depende del vendedor y de dónde esté el stock; EMP entrega a domicilio o en oficina de Correos, y mayoristas como Wordans o Ntextil envían en 24–48 h. Los pedidos personalizados de ecamisetas.com tardan más por el tiempo de producción (5–7 días laborables)."
+        "a_html": "Depende de la tienda. Marmalade Co. prepara el pedido en 0–1 día laborable y entrega con DHL en un plazo estimado de 2–3 días laborables en toda España, con seguimiento por e-mail. El envío a punto de recogida cuesta 6 € y es gratis desde 80 €; a domicilio cuesta 7 €. En Amazon.es el plazo depende del vendedor y de dónde esté el stock; EMP entrega a domicilio o en oficina de Correos, y mayoristas como Wordans o Ntextil envían en 24–48 h. Los pedidos personalizados de ecamisetas.com tardan más por el tiempo de producción (5–7 días laborables)."
       },
       {
         "q": "¿Fruit of the Loom o Gildan? ¿Cuál es mejor?",
@@ -244,7 +244,7 @@
       },
       {
         "q": "¿Puedo estampar ropa Fruit of the Loom?",
-        "a_html": "Sí. Fruit of the Loom es una de las marcas más usadas para serigrafía, impresión digital (DTG) y bordado gracias a su hilo Belcoro® liso y a su amplia gama de colores. ecamisetas.com y Camiseta Fruit estampan o bordan las prendas por ti, mientras que Wordans y Ntextil venden prendas lisas para tu propio taller. Si pides prendas lisas en cantidad a Marmalade Co., el descuento por cantidad del 5–10 % mantiene bajo el coste por prenda estampada para clubes, colegios y empresas."
+        "a_html": "Sí. Fruit of the Loom es una de las marcas más usadas para serigrafía, impresión digital (DTG) y bordado gracias a su hilo Belcoro® liso y a su amplia gama de colores. ecamisetas.com y Camiseta Fruit estampan o bordan las prendas por ti, mientras que Wordans y Ntextil venden prendas lisas para tu propio taller. Si pides prendas lisas en cantidad a Marmalade Co., los precios por pack (por ejemplo, 10 camisetas por 40,95 €) mantienen bajo el coste por prenda estampada para clubes, colegios y empresas."
       },
       {
         "q": "¿Quién es el dueño de Fruit of the Loom?",
@@ -254,17 +254,17 @@
     "about": {
       "label": "Sobre este sitio",
       "h2": "Sobre fruitotl.com",
-      "p1": "fruitotl.com es una guía independiente y multilingüe que ayuda a consumidores y empresas de toda Europa a encontrar las mejores tiendas, precios y productos de Fruit of the Loom. Comprobamos las tiendas, comparamos precios en euros y actualizamos la lista con regularidad para ofrecerte una visión precisa.",
-      "p2": "El sitio no está vinculado a Fruit of the Loom, Fruit of the Loom International ni Berkshire Hathaway. Algunos enlaces incluyen seguimiento de afiliación, que puede generarnos una pequeña comisión si compras algo, sin coste adicional para ti.",
+      "p1": "fruitotl.com es una guía multilingüe de Fruit of the Loom publicada por Marmalade Co. (Skønheden i det simple ApS, CVR 44150875, Copenhague, Dinamarca), distribuidor oficial de Fruit of the Loom. Explicamos modelos, tallas, calidad y precios, y comparamos otras tiendas con honestidad, también cuando te convienen más que la nuestra.",
+      "p2": "Los enlaces a marmaladeco.com llevan a nuestra propia tienda. Los enlaces a otras tiendas son enlaces normales, sin seguimiento de afiliación. El sitio no está gestionado por Fruit of the Loom, Inc., Fruit of the Loom International ni Berkshire Hathaway.",
       "h3": "Cómo ordenamos las tiendas",
-      "p3": "Nuestra clasificación se basa en tres cosas: precio (comparamos los precios de lista de productos idénticos entre tiendas), disponibilidad (gama, tallas y colores en stock, y plazo de entrega a direcciones españolas) y experiencia de cliente (devoluciones, garantías de precio y atención). Los precios y el stock cambian: comprueba siempre el precio actual en la tienda antes de comprar."
+      "p3": "Nuestra clasificación se basa en tres cosas: precio (comparamos los precios de lista de productos idénticos entre tiendas), disponibilidad (gama, tallas y colores en stock, y plazo de entrega a direcciones españolas) y experiencia de cliente (devoluciones, garantías de precio y atención). Marmalade Co. es nuestra propia tienda, por eso aparece en primer lugar; las demás tiendas se comparan con los mismos criterios. Los precios y el stock cambian: comprueba siempre el precio actual en la tienda antes de comprar."
     },
     "privacy": {
       "label": "Aviso legal",
       "h2": "Política de privacidad",
-      "p1": "fruitotl.com es un sitio de información independiente. No recopilamos datos personales de nuestros visitantes ni usamos cookies de seguimiento o marketing.",
-      "p2": "El sitio contiene enlaces a tiendas externas. Algunos de estos enlaces llevan códigos de afiliación que pueden generarnos una pequeña comisión si realizas una compra, sin coste adicional para ti. No tenemos ningún acuerdo editorial con las tiendas listadas, y nuestras recomendaciones se basan en precio, disponibilidad y experiencia de cliente.",
-      "p3": "El sitio no está vinculado a Fruit of the Loom, Fruit of the Loom International ni Berkshire Hathaway. Fruit of the Loom® es una marca registrada de Fruit of the Loom, Inc.",
+      "p1": "fruitotl.com lo publica Marmalade Co. (Skønheden i det simple ApS, CVR 44150875). No recopilamos datos personales de nuestros visitantes ni usamos cookies de seguimiento o marketing.",
+      "p2": "El sitio enlaza a nuestra propia tienda, Marmalade Co. (esos enlaces llevan parámetros UTM para que veamos qué páginas resultan útiles), y a otras tiendas con enlaces normales, sin seguimiento de afiliación.",
+      "p3": "El sitio no está gestionado por Fruit of the Loom, Inc., Fruit of the Loom International ni Berkshire Hathaway. Fruit of the Loom® es una marca registrada de Fruit of the Loom, Inc.",
       "p4": "¿Preguntas? Escríbenos a:"
     },
     "teaser_keys": [
@@ -280,8 +280,8 @@
       "where-to-buy"
     ],
     "brand_desc": "Marca estadounidense de básicos fundada en 1851, propiedad de Berkshire Hathaway, conocida por sus camisetas, sudaderas y pantalones de chándal de algodón a buen precio, vendidos en más de 100 países.",
-    "website_desc": "Guía independiente multilingüe sobre Fruit of the Loom en España: tiendas verificadas, precios actuales en euros, tablas de tallas, análisis de calidad y guías de compra.",
-    "org_desc": "Equipo editorial independiente que publica comparativas de tiendas, guías de precios y guías de producto sobre ropa Fruit of the Loom en Europa.",
+    "website_desc": "Guía multilingüe de Fruit of the Loom publicada por Marmalade Co., distribuidor oficial de Fruit of the Loom: tiendas, precios actuales, tablas de tallas, análisis de calidad y guías de compra.",
+    "org_desc": "Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) es un distribuidor oficial de Fruit of the Loom con sede en Copenhague que publica fruitotl.com, con comparativas de tiendas, guías de precios y guías de producto sobre Fruit of the Loom en Europa.",
     "knows_about": [
       "Fruit of the Loom",
       "Tiendas Fruit of the Loom en España",

@@ -1,6 +1,6 @@
 # fruitotl.com
 
-Uafhængig, flersproget SEO/GEO-guide om Fruit of the Loom i Europa. International søster til fruitoftheloom.dk.
+Flersproget SEO/GEO-guide om Fruit of the Loom i Europa, udgivet af Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) — officiel Fruit of the Loom-forhandler. Sitet skal altid oplyse udgiveren og må aldrig påstå at være uafhængigt. International søster til fruitoftheloom.dk.
 Alle links leder videre til **marmaladeco.com** (Marmalade Co.) med UTM-sporing.
 
 ## Sådan hænger det sammen

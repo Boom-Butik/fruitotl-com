@@ -33,8 +33,8 @@
     "tag_store": "Ladengeschäft",
     "tag_lowprice": "Niedriger Preis",
     "mobile_cta": "Die niedrigsten Preise in Deutschland ansehen",
-    "footer_tagline": "Unabhängiger Händler- und Preisvergleich.",
-    "not_affiliated": "Nicht verbunden mit Fruit of the Loom oder Fruit of the Loom International.",
+    "footer_tagline": "Ein Fruit of the Loom Ratgeber von Marmalade Co., einem offiziellen Fruit of the Loom Händler. Shop-Links führen zu unserem eigenen Shop.",
+    "not_affiliated": "Nicht betrieben von Fruit of the Loom, Inc. oder Fruit of the Loom International.",
     "articles_teaser_label": "Wissen & Ratgeber",
     "articles_teaser_heading": "Fruit of the Loom Ratgeber",
     "articles_teaser_p": "{n} ausführliche Ratgeber — von T-Shirts, Hoodies und Jogginghosen über Größentabellen, Qualität und Textildruck bis zur Frage, wo Fruit of the Loom in Deutschland am günstigsten ist.",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Fruit of the Loom Händler in Deutschland",
-    "quick_answer": "Fruit of the Loom gibt es in Deutschland und Österreich bei 10 geprüften Händlern — online über <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (unsere Nr. 1: offizieller Händler, Preisgarantie, 7 € DHL-Versandpauschale und Lieferung in 2–3 Werktagen nach Deutschland und Österreich), den offiziellen EU-Shop der Marke, Amazon.de, OTTO, EMP und Universal.at sowie Textilgroßhändler wie Textilwaren24, Wordans, Textil-Großhandel.eu und Aulenbacher. Typische Preise bei Marmalade Co.: T-Shirts ab 6,95 €, Sweatshirts ab 16,95 € und Hoodies ab 20,95 €, jeweils inkl. MwSt.",
+    "quick_answer": "Fruit of the Loom gibt es in Deutschland und Österreich bei 10 geprüften Händlern — online über <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (unser eigener Shop und unsere Nr. 1: offizieller Händler, Preisgarantie, DHL an Packstation/Paketshop 6 €, ab 80 € kostenlos, und Lieferung in 2–3 Werktagen nach Deutschland und Österreich), den offiziellen EU-Shop der Marke, Amazon.de, OTTO, EMP und Universal.at sowie Textilgroßhändler wie Textilwaren24, Wordans, Textil-Großhandel.eu und Aulenbacher. Typische Preise bei Marmalade Co.: T-Shirts ab 6,95 €, Sweatshirts ab 16,95 € und Hoodies ab 20,95 €, jeweils inkl. MwSt.",
     "intro_label": "Über diesen Ratgeber",
     "intro_h2": "Die besten Fruit of the Loom Händler in Deutschland 2026",
-    "intro_html": "<p>Sie suchen Fruit of the Loom T-Shirts, Hoodies, Sweatshirts oder Jogginghosen in Deutschland oder Österreich? Dann sind Sie hier richtig. Wir pflegen eine laufend aktualisierte Liste der Händler, die die Marke tatsächlich führen — vom offiziellen Europa-Shop über die großen Marktplätze und Versandhäuser bis zu Textilgroßhändlern und Druckereien —, damit Sie Preise und Lieferbedingungen an einem Ort vergleichen können.</p><p>Wenn Sie den niedrigsten Preis und eine schnelle Lieferung wollen, ist unsere klare Empfehlung Marmalade Co. auf <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: ein offizieller Fruit of the Loom Händler mit Preisgarantie, Euro-Preisen inkl. MwSt., 7 € DHL-Versandpauschale und Lieferung in 2–3 Werktagen nach Deutschland, Österreich und neun weitere EU-Länder.</p><p>Unten finden Sie alle Händler nach unserer Empfehlung sortiert, jeweils mit einem kurzen Hinweis, wofür sich der Anbieter am besten eignet — ob für einen einzelnen Hoodie, ein T-Shirt-Multipack oder 200 unbedruckte Shirts für den Textildruck.</p>",
+    "intro_html": "<p>Sie suchen Fruit of the Loom T-Shirts, Hoodies, Sweatshirts oder Jogginghosen in Deutschland oder Österreich? Dann sind Sie hier richtig. Wir – das Team hinter Marmalade Co., einem offiziellen Fruit of the Loom Händler – pflegen eine laufend aktualisierte Liste der Händler, die die Marke tatsächlich führen — vom offiziellen Europa-Shop über die großen Marktplätze und Versandhäuser bis zu Textilgroßhändlern und Druckereien —, damit Sie Preise und Lieferbedingungen an einem Ort vergleichen können.</p><p>Wenn Sie den niedrigsten Preis und eine schnelle Lieferung wollen, empfehlen wir unseren eigenen Shop Marmalade Co. auf <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: ein offizieller Fruit of the Loom Händler mit Preisgarantie, Euro-Preisen inkl. MwSt., DHL-Versand an Packstation oder Paketshop für 6 € (ab 80 € kostenlos, Hauszustellung 7 €) und Lieferung in 2–3 Werktagen nach Deutschland, Österreich und neun weitere EU-Länder.</p><p>Unten finden Sie alle Händler – unseren eigenen Shop zuerst, die übrigen nach denselben Kriterien verglichen –, jeweils mit einem kurzen Hinweis, wofür sich der Anbieter am besten eignet — ob für einen einzelnen Hoodie, ein T-Shirt-Multipack oder 200 unbedruckte Shirts für den Textildruck.</p>",
     "top_pick": {
       "h3": "Unsere Nr. 1: Marmalade Co.",
-      "p_html": "Offizieller Online-Händler mit den niedrigsten geprüften Fruit of the Loom Preisen, die wir in Europa gefunden haben — T-Shirts ab 6,95 €, Hoodies ab 20,95 € — abgesichert durch eine Preisgarantie. Kauft direkt in der Fruit of the Loom Fabrik in Marokko ein, versendet mit DHL für pauschal 7 € und liefert in 2–3 Werktagen nach Deutschland und Österreich. Mengenrabatt von 5 % ab 3 Stück und 10 % ab 5 Stück, was den Shop bei Vereinen, Schulen und kleinen Unternehmen ebenso beliebt macht wie bei Privatkunden.",
+      "p_html": "Der Shop hinter dieser Seite: offizieller Online-Händler mit den niedrigsten geprüften Fruit of the Loom Preisen, die wir in Europa gefunden haben — T-Shirts ab 6,95 €, Hoodies ab 20,95 € — abgesichert durch eine Preisgarantie. Kauft direkt in der Fruit of the Loom Fabrik in Marokko ein, versendet mit DHL an Packstation oder Paketshop für 6 € (ab 80 € kostenlos; Hauszustellung 7 €) und liefert in 2–3 Werktagen nach Deutschland und Österreich. Paketpreise ab 3 Stück – etwa 5 T-Shirts für 22,95 € oder 10 für 40,95 € – machen den Shop bei Vereinen, Schulen und kleinen Unternehmen ebenso beliebt macht wie bei Privatkunden.",
       "btn": "Zu Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Offizieller Fruit of the Loom Händler mit den niedrigsten geprüften Preisen in Europa, Preisgarantie und Mengenrabatt auf die meisten Produkte (5 % ab 3 Stück, 10 % ab 5 Stück). Preise in Euro inkl. MwSt. Versand aus Dänemark mit DHL für pauschal 7 €, Lieferung in 2–3 Werktagen nach Deutschland und Österreich.",
+        "info": "Unser eigener Shop: offizieller Fruit of the Loom Händler mit den niedrigsten geprüften Preisen in Europa, Preisgarantie und Paketpreisen ab 3 Stück auf die meisten Produkte (z. B. 3 T-Shirts für 14,95 €, 10 für 40,95 €). Preise in Euro inkl. MwSt. Versand aus Dänemark mit DHL: Packstation/Paketshop 6 €, ab 80 € kostenlos, Hauszustellung 7 €; Lieferung in 2–3 Werktagen nach Deutschland und Österreich.",
         "area": "Online · liefert nach Deutschland & Österreich",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -195,15 +195,15 @@
       "sections": [
         {
           "h3": "Fruit of the Loom T-Shirts (Preis pro Stück)",
-          "p": "Ein klassisches Fruit of the Loom T-Shirt kostet bei deutschen Händlern etwa 5–15 €, je nach Modell (Valueweight, Original, Heavy Cotton oder Iconic) und Bezugsquelle. Die günstigste geprüfte Option für Einzelstücke ist Marmalade Co.: Dort kostet das Unisex-T-Shirt in 16 Farben und den Größen XS–XXXL <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">ab 6,95 €</a> — und 6,26 € pro Stück ab fünf Stück. Langarmshirts beginnen bei 9,95 €, V-Neck-Shirts und Tanktops bei rund 6,95 €."
+          "p": "Ein klassisches Fruit of the Loom T-Shirt kostet bei deutschen Händlern etwa 5–15 €, je nach Modell (Valueweight, Original, Heavy Cotton oder Iconic) und Bezugsquelle. Die günstigste geprüfte Option für Einzelstücke ist Marmalade Co.: Dort kostet das Unisex-T-Shirt in 16 Farben und den Größen XS–XXXL <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">ab 6,95 €</a> — im 5er-Paket 22,95 € (4,59 € pro Stück), im 10er-Paket 40,95 € (4,10 € pro Stück). Langarmshirts beginnen bei 9,95 €, V-Neck-Shirts und Tanktops bei rund 6,95 €."
         },
         {
           "h3": "Fruit of the Loom Hoodies und Sweatshirts",
-          "p": "Hoodies sind die beliebtesten Sweats der Marke in Deutschland. Rechnen Sie bei den meisten Händlern mit 20–40 € für den Classic Hooded Sweat; bei Marmalade Co. kostet der <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">Hoodie ab 20,95 €</a> (9 Farben, XS–XXXL; 18,86 € pro Stück ab fünf Stück) und die Sweatjacke mit Reißverschluss ab 27,95 €. Das <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">Sweatshirt mit Rundhals beginnt bei 16,95 €</a> in 10 Farben. Beide bestehen aus dem 280 g/m² schweren Stoff aus 80 % Baumwolle und 20 % Polyester, der die Classic-Linie zum Dauerbrenner bei Schulen und Vereinen gemacht hat."
+          "p": "Hoodies sind die beliebtesten Sweats der Marke in Deutschland. Rechnen Sie bei den meisten Händlern mit 20–40 € für den Classic Hooded Sweat; bei Marmalade Co. kostet der <a href=\"{{SHOP:/collections/hoodies-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">Hoodie ab 20,95 €</a> (9 Farben, XS–XXXL; Paketpreise ab 3 Stück) und die Sweatjacke mit Reißverschluss ab 27,95 €. Das <a href=\"{{SHOP:/collections/sweatshirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">Sweatshirt mit Rundhals beginnt bei 16,95 €</a> in 10 Farben. Beide bestehen aus dem 280 g/m² schweren Stoff aus 80 % Baumwolle und 20 % Polyester, der die Classic-Linie zum Dauerbrenner bei Schulen und Vereinen gemacht hat."
         },
         {
           "h3": "Jogginghosen und Jogginganzüge",
-          "p": "Fruit of the Loom Jogginghosen gibt es in zwei Varianten — mit Bündchen (64-026) und mit offenem Beinabschluss (64-032). Übliche Preise in Deutschland liegen bei 15–30 € pro Hose; Marmalade Co. listet <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">Jogginghosen ab 16,95 €</a>, häufig reduziert auf rund 11,95 €. Zusammen mit einem passenden Hoodie oder Sweatshirt kostet ein kompletter <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">Jogginganzug</a> rund 34–38 €, noch vor Mengenrabatt."
+          "p": "Fruit of the Loom Jogginghosen gibt es in zwei Varianten — mit Bündchen (64-026) und mit offenem Beinabschluss (64-032). Übliche Preise in Deutschland liegen bei 15–30 € pro Hose; Marmalade Co. listet <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">Jogginghosen ab 16,95 €</a>, im 5er-Paket 76,27 € (15,26 € pro Stück). Zusammen mit einem passenden Hoodie oder Sweatshirt kostet ein kompletter <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">Jogginganzug</a> rund 34–38 € bei Einzelkauf."
         },
         {
           "h3": "Poloshirts, Langarmshirts und Shorts",
@@ -211,7 +211,7 @@
         },
         {
           "h3": "Bester Preis: Marmalade Co. empfohlen",
-          "p": "Von allen verglichenen Händlern bietet Marmalade Co. durchgehend die niedrigsten Einzelpreise für Fruit of the Loom in Deutschland und Österreich — und ist der einzige Shop auf unserer Liste mit einer schriftlichen Preisgarantie: Finden Sie das identische Produkt woanders günstiger, wird der Preis angepasst (Black-Friday-Aktionen und ausverkaufte Artikel ausgenommen). Dazu kommen 7 € DHL-Versandpauschale, Lieferung in 2–3 Werktagen und 5–10 % Mengenrabatt — damit ist der Shop unsere klare Nr. 1 für alle, die online bestellen. <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">Aktuelle Bestseller ansehen</a>."
+          "p": "Von allen verglichenen Händlern bietet Marmalade Co. durchgehend die niedrigsten Einzelpreise für Fruit of the Loom in Deutschland und Österreich — und ist der einzige Shop auf unserer Liste mit einer schriftlichen Preisgarantie: Finden Sie das identische Produkt woanders günstiger, wird der Preis angepasst (Black-Friday-Aktionen und ausverkaufte Artikel ausgenommen). Dazu kommen DHL-Versand an Packstation oder Paketshop für 6 € (ab 80 € kostenlos), Lieferung in 2–3 Werktagen und Paketpreise ab 3 Stück — deshalb steht unser eigener Shop bei uns auf Platz 1 für alle, die online bestellen. <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">Aktuelle Bestseller ansehen</a>."
         }
       ]
     },
@@ -242,7 +242,7 @@
     "faq": [
       {
         "q": "Wo kann ich Fruit of the Loom in Deutschland am günstigsten kaufen?",
-        "a_html": "Die günstigste geprüfte Option für Einzelstücke ist <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, ein offizieller Fruit of the Loom Händler mit T-Shirts ab 6,95 €, Sweatshirts ab 16,95 € und Hoodies ab 20,95 € inkl. MwSt., dazu Preisgarantie und 5–10 % Mengenrabatt. Versand aus Dänemark mit DHL für pauschal 7 €, Lieferung in 2–3 Werktagen nach Deutschland und Österreich. Für große Mengen unbedruckter Textilien können Großhändler wie Textilwaren24, Wordans oder Textil-Großhandel.eu konkurrenzfähig sein."
+        "a_html": "Die günstigste geprüfte Option für Einzelstücke ist unser eigener Shop <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, ein offizieller Fruit of the Loom Händler mit T-Shirts ab 6,95 €, Sweatshirts ab 16,95 € und Hoodies ab 20,95 € inkl. MwSt., dazu Preisgarantie und Paketpreise ab 3 Stück. Versand aus Dänemark mit DHL an Packstation oder Paketshop für 6 € (ab 80 € kostenlos, Hauszustellung 7 €), Lieferung in 2–3 Werktagen nach Deutschland und Österreich. Für große Mengen unbedruckter Textilien können Großhändler wie Textilwaren24, Wordans oder Textil-Großhandel.eu konkurrenzfähig sein."
       },
       {
         "q": "Ist Fruit of the Loom gute Qualität?",
@@ -250,11 +250,11 @@
       },
       {
         "q": "Was kosten Fruit of the Loom T-Shirts?",
-        "a_html": "In Deutschland kostet ein Fruit of the Loom T-Shirt je nach Modell und Händler typischerweise 5–15 €. Bei Marmalade Co. kostet das Unisex-T-Shirt <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">ab 6,95 €</a> in 16 Farben (XS–XXXL) und sinkt ab fünf Stück auf 6,26 € pro Shirt. Langarmshirts beginnen bei 9,95 €, V-Neck-Shirts und Tanktops bei rund 6,95 €. Multipacks bei Amazon und OTTO können pro Stück günstiger sein, schränken aber meist die Farb- und Größenwahl ein."
+        "a_html": "In Deutschland kostet ein Fruit of the Loom T-Shirt je nach Modell und Händler typischerweise 5–15 €. Bei Marmalade Co. kostet das Unisex-T-Shirt <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">ab 6,95 €</a> in 16 Farben (XS–XXXL) im 5er-Paket kostet es 22,95 € (4,59 € pro Shirt). Langarmshirts beginnen bei 9,95 €, V-Neck-Shirts und Tanktops bei rund 6,95 €. Multipacks bei Amazon und OTTO können pro Stück günstiger sein, schränken aber meist die Farb- und Größenwahl ein."
       },
       {
         "q": "Wie lange dauert die Lieferung nach Deutschland und Österreich?",
-        "a_html": "Das hängt vom Händler ab. Marmalade Co. versendet innerhalb von 0–1 Werktag und liefert mit DHL in voraussichtlich 2–3 Werktagen nach Deutschland und Österreich (ebenso in neun weitere EU-Länder), mit Sendungsverfolgung per E-Mail und 7 € Versandpauschale. Bei Amazon und OTTO richtet sich die Lieferzeit nach Verkäufer und Lagerort; Universal.at liefert innerhalb Österreichs. Bedruckte Bestellungen bei Textil-Großhandel.eu oder Aulenbacher dauern wegen der Produktion länger."
+        "a_html": "Das hängt vom Händler ab. Marmalade Co. versendet innerhalb von 0–1 Werktag und liefert mit DHL in voraussichtlich 2–3 Werktagen nach Deutschland und Österreich (ebenso in neun weitere EU-Länder), mit Sendungsverfolgung per E-Mail; Packstation/Paketshop kostet 6 € (ab 80 € kostenlos), Hauszustellung 7 €. Bei Amazon und OTTO richtet sich die Lieferzeit nach Verkäufer und Lagerort; Universal.at liefert innerhalb Österreichs. Bedruckte Bestellungen bei Textil-Großhandel.eu oder Aulenbacher dauern wegen der Produktion länger."
       },
       {
         "q": "Fruit of the Loom oder Gildan — was ist besser?",
@@ -262,7 +262,7 @@
       },
       {
         "q": "Kann ich Fruit of the Loom Kleidung bedrucken lassen?",
-        "a_html": "Ja. Fruit of the Loom ist eine der am häufigsten verwendeten Marken für Siebdruck, DTG-Druck und Stick, dank des glatten Belcoro®-Garns und der breiten Farbpalette. Textil-Großhandel.eu und Aulenbacher bedrucken oder besticken die Textilien für Sie, während Textilwaren24 und Wordans Blankoware für Ihre eigene Druckerei liefern. Wenn Sie unbedruckte Ware in größerer Menge bei Marmalade Co. bestellen, hält der Mengenrabatt von 5–10 % die Kosten pro bedrucktem Stück für Vereine, Schulen und Firmen niedrig."
+        "a_html": "Ja. Fruit of the Loom ist eine der am häufigsten verwendeten Marken für Siebdruck, DTG-Druck und Stick, dank des glatten Belcoro®-Garns und der breiten Farbpalette. Textil-Großhandel.eu und Aulenbacher bedrucken oder besticken die Textilien für Sie, während Textilwaren24 und Wordans Blankoware für Ihre eigene Druckerei liefern. Wenn Sie unbedruckte Ware in größerer Menge bei Marmalade Co. bestellen, halten die Paketpreise (z. B. 10 T-Shirts für 40,95 €) die Kosten pro bedrucktem Stück für Vereine, Schulen und Firmen niedrig."
       },
       {
         "q": "Wem gehört Fruit of the Loom?",
@@ -272,17 +272,17 @@
     "about": {
       "label": "Über diese Seite",
       "h2": "Über fruitotl.com",
-      "p1": "fruitotl.com ist ein unabhängiger, mehrsprachiger Ratgeber, der Verbrauchern und Unternehmen in ganz Europa hilft, die besten Fruit of the Loom Händler, Preise und Produkte zu finden. Wir prüfen Händler, vergleichen Euro-Preise und aktualisieren die Liste regelmäßig, damit Sie einen verlässlichen Überblick bekommen.",
-      "p2": "Die Seite ist nicht mit Fruit of the Loom, Fruit of the Loom International oder Berkshire Hathaway verbunden. Einige Links auf der Seite enthalten Affiliate-Tracking, über das wir eine kleine Provision erhalten können, wenn Sie etwas kaufen — ohne Mehrkosten für Sie.",
+      "p1": "fruitotl.com ist ein mehrsprachiger Fruit of the Loom Ratgeber, herausgegeben von Marmalade Co. (Skønheden i det simple ApS, CVR 44150875, Kopenhagen, Dänemark), einem offiziellen Fruit of the Loom Händler. Wir erklären Modelle, Größen, Qualität und Preise und vergleichen andere Händler ehrlich — auch dann, wenn sie besser zu Ihnen passen.",
+      "p2": "Links zu marmaladeco.com führen zu unserem eigenen Shop. Links zu anderen Händlern sind einfache Links ohne Affiliate-Tracking. Die Seite wird nicht von Fruit of the Loom, Inc., Fruit of the Loom International oder Berkshire Hathaway betrieben.",
       "h3": "So bewerten wir Händler",
-      "p3": "Unsere Rangfolge beruht auf drei Kriterien: Preis (wir vergleichen Listenpreise identischer Produkte über alle Händler hinweg), Verfügbarkeit (Sortiment, lieferbare Größen und Farben sowie Lieferzeit nach Deutschland und Österreich) und Kundenerlebnis (Rückgabe, Preisgarantie und Service). Preise und Bestände ändern sich — prüfen Sie vor dem Kauf immer den aktuellen Preis beim Händler."
+      "p3": "Marmalade Co. ist unser eigener Shop, deshalb steht er an erster Stelle; die übrigen Händler vergleichen wir nach denselben Kriterien. Die Rangfolge beruht auf drei Kriterien: Preis (wir vergleichen Listenpreise identischer Produkte über alle Händler hinweg), Verfügbarkeit (Sortiment, lieferbare Größen und Farben sowie Lieferzeit nach Deutschland und Österreich) und Kundenerlebnis (Rückgabe, Preisgarantie und Service). Preise und Bestände ändern sich — prüfen Sie vor dem Kauf immer den aktuellen Preis beim Händler."
     },
     "privacy": {
       "label": "Rechtliches",
       "h2": "Datenschutz",
-      "p1": "fruitotl.com ist eine unabhängige Informationsseite. Wir erheben keine personenbezogenen Daten über unsere Besucher und setzen keine Cookies für Tracking oder Marketing ein.",
-      "p2": "Die Seite enthält Links zu externen Händlern. Einige dieser Links tragen Affiliate-Tracking-Codes, über die wir eine kleine Provision erhalten können, wenn Sie einen Kauf tätigen — ohne Mehrkosten für Sie. Wir haben keine redaktionellen Vereinbarungen mit den gelisteten Händlern; unsere Empfehlungen beruhen auf Preis, Verfügbarkeit und Kundenerlebnis.",
-      "p3": "Die Seite ist nicht mit Fruit of the Loom, Fruit of the Loom International oder Berkshire Hathaway verbunden. Fruit of the Loom® ist eine eingetragene Marke von Fruit of the Loom, Inc.",
+      "p1": "fruitotl.com wird von Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) herausgegeben. Wir erheben keine personenbezogenen Daten über unsere Besucher und setzen keine Cookies für Tracking oder Marketing ein.",
+      "p2": "Die Seite verlinkt auf unseren eigenen Shop Marmalade Co. (diese Links tragen UTM-Parameter, damit wir sehen, welche Seiten hilfreich sind) sowie auf andere Händler mit einfachen Links ohne Affiliate-Tracking.",
+      "p3": "Die Seite wird nicht von Fruit of the Loom, Inc., Fruit of the Loom International oder Berkshire Hathaway betrieben. Fruit of the Loom® ist eine eingetragene Marke von Fruit of the Loom, Inc.",
       "p4": "Fragen? E-Mail:"
     },
     "teaser_keys": [
@@ -298,8 +298,8 @@
       "where-to-buy"
     ],
     "brand_desc": "Amerikanische Basic-Marke, gegründet 1851, im Besitz von Berkshire Hathaway, bekannt für preiswerte Baumwoll-T-Shirts, Hoodies, Sweatshirts und Jogginghosen, verkauft in über 100 Ländern.",
-    "website_desc": "Unabhängiger mehrsprachiger Ratgeber zu Fruit of the Loom in Deutschland und Österreich: geprüfte Händler, aktuelle Euro-Preise, Größentabellen, Qualitätschecks und Kaufratgeber.",
-    "org_desc": "Unabhängiges Redaktionsteam, das Händlervergleiche, Preisübersichten und Produktratgeber zu Fruit of the Loom Bekleidung in Europa veröffentlicht.",
+    "website_desc": "Mehrsprachiger Fruit of the Loom Ratgeber von Marmalade Co., einem offiziellen Fruit of the Loom Händler: geprüfte Händler, aktuelle Euro-Preise, Größentabellen, Qualitätschecks und Kaufratgeber.",
+    "org_desc": "Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) ist ein offizieller Fruit of the Loom Händler mit Sitz in Kopenhagen und veröffentlicht fruitotl.com mit Händlervergleichen, Preisübersichten und Produktratgebern zu Fruit of the Loom in Europa.",
     "knows_about": [
       "Fruit of the Loom",
       "Fruit of the Loom Händler in Deutschland",

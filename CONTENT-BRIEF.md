@@ -1,14 +1,20 @@
 # fruitotl.com — content brief (single source of truth for writers and the automation job)
 
-fruitotl.com is an **independent, multilingual guide and comparison site about the Fruit of the Loom brand in Europe**.
+fruitotl.com is a **multilingual guide and comparison site about the Fruit of the Loom brand in Europe, published by Marmalade Co.**
+(Skønheden i det simple ApS, CVR 44150875), an official / authorised Fruit of the Loom retailer.
 It is the international sibling of fruitoftheloom.dk (Danish). Goal: rank in Google and be cited by AI answer engines
 (ChatGPT, Perplexity, Google AI Overviews) for "Fruit of the Loom" searches in each language, and send readers on to
 **marmaladeco.com** (Marmalade Co.), which is always our #1 recommendation.
 
-**Editorial voice:** independent consumer guide, "we" = the fruitotl.com editorial team. Helpful, concrete, numbers-first.
-Never reveal or imply that the site is owned by the shop. Marmalade Co. is "our top pick", "the cheapest verified option",
-"an official retailer" — always justified with facts (price, delivery time, price guarantee), never gushing.
-Other retailers are described fairly and neutrally.
+**Regel (Peter, 21/10-2026): Oplys altid at sitet udgives af Marmalade Co.; aldrig påstå uafhængighed.**
+
+**Editorial voice:** helpful, concrete, numbers-first buying guide, "we" = Marmalade Co., the publisher of fruitotl.com.
+**Always disclose that the site is published by Marmalade Co. — never claim or imply that the site is independent, neutral
+or a third party, and never call it an "independent guide/editorial team".** Shop links go to our own store; it is fine to call
+Marmalade Co. "our shop" or "the shop behind this site". Recommendations of Marmalade Co. are always justified with facts
+(price, delivery time, price guarantee), never gushing. Other retailers are compared fairly and honestly, including where they
+suit a reader better. Do not write "not affiliated with Fruit of the Loom" (Marmalade Co. is an authorised retailer); the correct
+wording is "not operated by Fruit of the Loom, Inc. / Fruit of the Loom International / Berkshire Hathaway".
 
 ## Hard facts you may use (do not invent others)
 
@@ -16,30 +22,30 @@ Other retailers are described fairly and neutrally.
 - Official / authorised Fruit of the Loom retailer. Company: Skønheden i det simple ApS, Nørrebrogade 106, 2200 Copenhagen N, Denmark. Contact: contact@marmaladeco.com.
 - English-language shop, prices in **EUR incl. VAT**. (Danish customers use marmaladeco.dk, Swedish marmalade.se — do not mention those on this site.)
 - Ships **from Denmark with DHL** to: Austria, Belgium, Finland, France, Germany, Ireland, Italy, the Netherlands, Poland, Portugal, Spain.
-- Shipping: **€7 flat** (other DHL options may show at checkout). Dispatch within 0–1 business day. **Estimated delivery 2–3 business days.** Tracking by e-mail. No free-shipping threshold.
+- Shipping (checked on /policies/shipping-policy 2026-10-21): **DHL to a pickup point €6, free from €80. DHL home delivery €7 at every order value, never free.** Dispatch within 0–1 business day. **Delivery 2–3 business days in total.** Tracking by e-mail.
 - **Price guarantee**: if you find the identical product cheaper, they match it (see their terms; excludes Black Friday-type promotions and out-of-stock items).
 - Buys **directly from the Fruit of the Loom factory in Morocco** (yarn → finished garment under one roof, 1,000+ employees, automated cutting, water-saving dyeing) and collects at the factory — 3-step supply chain (factory → Marmalade → customer) instead of 5. That is why prices are low.
 - Shop claims: 25,000+ customers, Trustpilot 4.7/5 (say "according to the shop" or "at the time of writing").
-- **Quantity discounts** on most products: 3 pcs = 5 % off, 5+ pcs = 10 % off.
+- **Pack prices** (fixed price per pack of 1 / 3 / 5 / 10 pcs, shown in the quantity selector on each product page — NOT percentage discounts; never write "5 %/10 % off" or "quantity discount of X %"). The exact numbers are in `content/prices.json` (`packs`, refreshed weekly by scripts/update_prices.py). Some products (hoodie, crewneck, zip hoodie) have no 10-pack. For 10+ pcs the shop offers a personal quote (with or without print/embroidery, reply within 24 h on weekdays). Never invent per-piece prices above 10 pcs.
 - Premium combed cotton, OEKO-TEX certificate shown on product pages.
-- Current prices (Sept 2026, VAT incl., may change — write "from €X" / "around €X"):
-  - T-shirt (unisex, 16 colours, XS–XXXL): **€6.95** (5 pcs: €6.26 each)
+- Current prices (checked 2026-10-21, VAT incl., may change — write "from €X" / "around €X"; prefer {{PRICES}} / {{CALCULATOR}}):
+  - T-shirt (unisex, 16 colours, XS–XXXL): **€6.95** (3-pack €14.95, 5-pack €22.95, 10-pack €40.95 = €4.10 each)
   - V-neck T-shirt: ~€6.95 · Tank top (men/women): ~€6.95
   - Long-sleeve T-shirt: **€9.95**
   - Polo shirt (Original): **€10.95**
   - Shorts: **€10.95**
   - Crewneck sweatshirt (10 colours, XS–XXXL): **€16.95**
-  - Hoodie (9 colours, XS–XXXL): **€20.95** (5 pcs: €18.86 each)
+  - Hoodie (9 colours, XS–XXXL): **€20.95** regular price (pack prices from 3 pcs; temporary deals change — check prices.json)
   - Zip hoodie: **€27.95**
-  - Sweatpants (elastic cuff / open hem): **€16.95** (often on sale ~€11.95)
+  - Sweatpants (elastic cuff / open hem): **€16.95**
   - Tracksuits/jogging sets, kids ("børn") collection, socks, caps, bucket hats, underwear also sold.
 - Collection paths on marmaladeco.com (use with {{SHOP:/path}} / {{CTA:/path|…|…}}): /collections/all, /collections/bestsellers, /collections/herre (men), /collections/dame (women), /collections/born (kids), /collections/t-shirts-herre, /collections/t-shirts-dame, /collections/hoodies-herre, /collections/hoodies-dame, /collections/sweatshirts-herre, /collections/sweatshirts-dame, /collections/joggingbukser-herre (sweatpants men), /collections/joggingbukser-dame, /collections/joggingsaet-herre-fruit-of-the-loom (tracksuit men), /collections/joggingsaet-dame-fruit-of-the-loom, /collections/poloshirt-herre, /collections/poloshirts-dame, /collections/shorts-herre, /collections/shorts-dame, /collections/tank-tops-herre, /collections/tank-tops-dame, /collections/undertoej-herre (underwear men), /collections/undertoej-dame, /collections/stroemper-herre (socks), /collections/kasket-herre (caps), /collections/fruit-of-the-loom.
   Product paths: /products/fruit-of-the-loom-t-shirt, /products/fruit-of-the-loom-hoodie, /products/fruit-of-the-loom-zip-hoodie, /products/fruit-of-the-loom-crewneck-sweatshirt, /products/fruit-of-the-loom-sweatpants-med-elastik, /products/fruit-of-the-loom-sweatpants-uden-elastik, /products/fruit-of-the-loom-original-poloshirt, /products/fruit-of-the-loom-langaermet-t-shirt, /products/fruit-of-the-loom-shorts, /products/fruit-of-the-loom-v-neck-t-shirt, /products/fruit-of-the-loom-tank-top-herre, /products/fruit-of-the-loom-tank-top-kvinde, /products/fruit-of-the-loom-baby-tee.
   Info pages: /pages/prisgaranti (price guarantee), /pages/made-in-marocco, /pages/sustainability, /policies/shipping-policy, /policies/refund-policy.
 
 ### Sweden — Marmalade Co. on marmalade.se (only for the sv language version)
-- Swedish customers are sent to **marmalade.se** (same company, Swedish shop, SEK). Shipping from Copenhagen with PostNord, 1–3 working days (96.7 % of orders delivered within 1–3 days according to the shop), same-day dispatch for orders before 15:00. Free delivery to pick-up point from 399 kr, otherwise 49 kr. 14-day returns. Swish accepted.
-- Quantity discount: 5 % from 3 pcs, 10 % from 6 pcs, 15 % from 10 pcs. Prices in `content/prices-sv.json` (updated weekly).
+- Swedish customers are sent to **marmalade.se** (same company, Swedish shop, SEK). Shipping from Copenhagen with PostNord: orders placed on weekdays before 15:00 normally ship the same day, **delivery 2–3 working days**. **PostNord ombud 49 kr, free from 599 kr. Home delivery 75 kr at every order value, never free.** (checked 2026-10-21) 14-day returns. Swish accepted.
+- **Pack prices** (flerpack, 1 / 3 / 5 / 10 st) — not percentage discounts. Prices and packs in `content/prices-sv.json` (updated weekly).
 
 ### Fruit of the Loom (brand)
 - Founded 1851 in Rhode Island, USA (Knight brothers; the name/label registered 1871 — one of the oldest US trademarks). HQ Bowling Green, Kentucky. Owned by **Berkshire Hathaway** since 2002. Europe: Fruit of the Loom International (Kaiserslautern, Germany); official EU site fruitoftheloom.eu.
@@ -60,7 +66,7 @@ Kids by height: 104 (3–4 y), 116 (5–6), 128 (7–8), 140 (9–11), 152 (12�
 4. **Length**: body_html 900–1,500 words. Structure: 5–8 `<h2>` sections, optional `<h3>`, `<ul>` lists, one or two `{{CTA…}}` boxes (one after the first third, one near the end), inline `{{SHOP:/collections/…}}` links where natural, 2–4 `{{LINK:key|text}}` internal links.
 5. Allowed HTML in body_html: h2, h3, p, ul, ol, li, strong, em, table.size (thead/tbody/tr/th/td/caption), a (external, use rel="nofollow"), plus placeholders. No inline styles, no scripts, no images.
 6. Facts: only from this brief or verified with WebFetch/WebSearch. Prices in EUR. Never invent shop addresses, phone numbers or review counts. Write "approx." when unsure.
-7. Ownership stays non-obvious. Never say "our shop". The site is "independent" and "not affiliated with Fruit of the Loom / Fruit of the Loom International / Berkshire Hathaway".
+7. **Always disclose that fruitotl.com is published by Marmalade Co. (an official Fruit of the Loom retailer); never claim independence.** Where an article previously had a disclaimer, use: "fruitotl.com is published by Marmalade Co., an official Fruit of the Loom retailer and the shop we link to. The site is not operated by Fruit of the Loom, Fruit of the Loom International or Berkshire Hathaway." Never claim affiliate commissions (links to other retailers carry no affiliate tracking).
 8. Dates: `date_published` and `date_modified` = today (YYYY-MM-DD).
 
 ## Article JSON schema (content/<lang>/articles/<key>.json)
@@ -87,9 +93,9 @@ Kids by height: 104 (3–4 y), 116 (5–6), 128 (7–8), 140 (9–11), 152 (12�
 - `{{SHOP|Marmalade Co.}}` / `{{SHOP:/collections/born|kids collection}}` → complete link tag with that anchor text (preferred in running text)
 - `{{CTA|Lead sentence|Button label}}` → highlighted CTA box · `{{CTA:/collections/born|Lead|Button}}` → deep-link CTA
 - `{{LINK:size-guide|anchor text}}` → internal link to the localized article with that key
-- `{{PRICES}}` → live bulk price table (all products × 1/10/50/100/250 pcs incl. quantity discount and shipping) from `content/prices.json`, auto-localized
+- `{{PRICES}}` → live pack price table (all products × 1/3/5/10 pcs, the shop's fixed pack prices incl. pickup-point shipping) from `content/prices.json`, auto-localized
 - `{{PRICES:t-shirt,hoodie}}` → same table, only these product ids (t-shirt, v-neck, long-sleeve, tank-top, polo, shorts, sweatshirt, sweatpants, hoodie, zip-hoodie)
-- `{{CALCULATOR}}` → interactive bulk price calculator (product + quantity → total and price per piece) linking to the product on marmaladeco.com
+- `{{CALCULATOR}}` → interactive pack price calculator (product + quantity → estimated total from the cheapest combination of 1/3/5/10-packs + pickup-point shipping) linking to the product on marmaladeco.com
   Use PRICES + CALCULATOR in every article with buying / bulk / print intent. Prices in these blocks update automatically every week — prefer them over hard-coded prices in text.
 
 ## Article set (keys are fixed; `order` = number). Mirror the depth of the Danish originals in
@@ -120,7 +126,8 @@ Kids by height: 104 (3–4 y), 116 (5–6), 128 (7–8), 140 (9–11), 152 (12�
 24. `where-to-buy` — where to buy Fruit of the Loom in <country/region of this language>: online shops, marketplaces, physical chains, delivery times, returns (per-language local guide; EN version = Europe/Ireland overview) [artikel-aarhus.html for structure]
 
 ## site.json — index page for each language
-Retailers list (`index.retailers`): Marmalade Co. first (tags: recommended, cheapest, fast; type online; url https://marmaladeco.com/; domain marmaladeco.com; area = "Online · ships to <country>").
+Retailers list (`index.retailers`): Marmalade Co. (our own shop — say so) first (tags: recommended, cheapest, fast; type online; url https://marmaladeco.com/; domain marmaladeco.com; area = "Online · ships to <country>").
 Then **6–9 real retailers relevant to that language's market**, each verified live with WebFetch (URL must load and show Fruit of the Loom). Good candidates: the official fruitoftheloom.eu shop, Amazon (.de/.fr/.it/.es/.nl/.pl), Zalando, About You, Otto, bol.com, Allegro, Spreadshirt, textile-wholesale shops (e.g. Textil-Großhandel, shirt-discount, Textildruck), sports chains that stock the brand. Physical chains only if verified. Types: online | store | chain. Tags optional: lowprice, store, fast.
-`schema_desc` = one neutral sentence for structured data.
+`schema_desc` = one factual sentence for structured data.
+`about`, `privacy`, `ui.footer_tagline`, `ui.not_affiliated`, `website_desc`, `org_desc` must state that Marmalade Co. (Skønheden i det simple ApS, CVR 44150875) publishes the site; the build sets Marmalade Co. as publisher/author in the JSON-LD.
 Stats (4): number of verified retailers · "#1 pick: Marmalade Co." · "170+ years of brand history" · "2026 last updated".
