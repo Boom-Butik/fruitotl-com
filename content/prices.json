@@ -17,8 +17,8 @@
       "price": 6.95,
       "packs": {
         "3": 14.95,
-        "5": 22.95,
-        "10": 40.95
+        "5": 15.0,
+        "10": 30.0
       }
     },
     {
@@ -36,9 +36,9 @@
       "path": "/products/fruit-of-the-loom-langaermet-t-shirt",
       "price": 9.95,
       "packs": {
-        "3": 28.36,
-        "5": 44.77,
-        "10": 89.55
+        "3": 21.95,
+        "5": 32.95,
+        "10": 57.95
       }
     },
     {
@@ -46,9 +46,9 @@
       "path": "/products/fruit-of-the-loom-tank-top-herre",
       "price": 5.95,
       "packs": {
-        "3": 16.96,
-        "5": 26.77,
-        "10": 53.55
+        "3": 12.95,
+        "5": 19.95,
+        "10": 34.95
       }
     },
     {
@@ -74,10 +74,11 @@
     {
       "id": "sweatshirt",
       "path": "/products/fruit-of-the-loom-crewneck-sweatshirt",
-      "price": 11.95,
+      "price": 16.95,
       "packs": {
-        "3": 31.95,
-        "5": 48.95
+        "3": 36.95,
+        "5": 55.95,
+        "10": 98.95
       }
     },
     {
@@ -85,29 +86,31 @@
       "path": "/products/fruit-of-the-loom-sweatpants-med-elastik",
       "price": 16.95,
       "packs": {
-        "3": 48.31,
-        "5": 76.27,
-        "10": 152.55
+        "3": 31.95,
+        "5": 49.95,
+        "10": 94.95
       }
     },
     {
       "id": "hoodie",
       "path": "/products/fruit-of-the-loom-hoodie",
-      "price": 13.95,
+      "price": 20.95,
       "packs": {
-        "3": 38.95,
-        "5": 62.95
+        "3": 44.95,
+        "5": 68.95,
+        "10": 121.95
       }
     },
     {
       "id": "zip-hoodie",
       "path": "/products/fruit-of-the-loom-zip-hoodie",
-      "price": 21.95,
+      "price": 27.95,
       "packs": {
-        "3": 54.95,
-        "5": 83.95
+        "3": 60.95,
+        "5": 90.95,
+        "10": 162.95
       }
     }
   ],
-  "checked": "2026-10-21"
+  "checked": "2026-12-08"
 }

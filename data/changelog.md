@@ -41,3 +41,10 @@
 - Oversættelser: alle 10 sprog komplette (29 artikler + forside) før ny artikel.
 - Ny artikel: `custom-hoodies-cheap` (billige hoodies med tryk: blank + tryk vs. print on demand vs. DIY) på alle 10 sprog; trykpriser genbrugt fra price-per-100, print on demand-pris tjekket på printful.com/de (fra 24 €); sv med SEK/PostNord.
 - Friskhed: date_modified bumpet på hoodies, vs-gildan, size-guide, bulk-tshirts.
+
+## 2026-12-08
+- Search Console (28 d til 6/12): 3 klik, 213 visninger. Ingen CTR- eller near-win-muligheder i rapporten.
+- Tyske, hollandske og franske sider sender nu læserne til marmaladeco.de / .nl / .be (languages.json "shop"); alle 26 brugte butiksadresser svarer 200 på de tre domæner.
+- Priser opdateret (december-priser, fx 5 t-shirts €15 / 175 SEK). Tabeller og beregner følger automatisk.
+- Åbent: gamle priser står stadig hårdkodet i brødteksten (fx €22,95/€40,95 i ca. 100 filer). Kræver inline-pris-pladsholder i build.py eller manuel gennemgang.
+- Friskhed: 4 artikler bumpet. Ingen ny artikel i denne kørsel.

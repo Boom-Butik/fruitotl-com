@@ -15,7 +15,8 @@
   "og_locale": "de_DE",
   "language_name": "Deutsch",
   "region_name": "Deutschland",
-  "geo_region": "DE"
+  "geo_region": "DE",
+  "shop": "https://marmaladeco.de"
  },
  {
   "lang": "nl",
@@ -24,7 +25,8 @@
   "og_locale": "nl_NL",
   "language_name": "Nederlands",
   "region_name": "Nederland",
-  "geo_region": "NL"
+  "geo_region": "NL",
+  "shop": "https://marmaladeco.nl"
  },
  {
   "lang": "fr",
@@ -33,7 +35,8 @@
   "og_locale": "fr_FR",
   "language_name": "Français",
   "region_name": "France",
-  "geo_region": "FR"
+  "geo_region": "FR",
+  "shop": "https://marmaladeco.be"
  },
  {
   "lang": "es",
