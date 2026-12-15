@@ -105,7 +105,7 @@
     {
       "id": "zip-hoodie",
       "path": "/products/fruit-of-the-loom-zip-hoodie",
-      "price": 299.0,
+      "price": 306.0,
       "packs": {
         "3": 649.0,
         "5": 979.0,
@@ -113,5 +113,5 @@
       }
     }
   ],
-  "checked": "2026-12-08"
+  "checked": "2026-12-15"
 }

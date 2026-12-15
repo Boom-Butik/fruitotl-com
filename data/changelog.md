@@ -48,3 +48,9 @@
 - Priser opdateret (december-priser, fx 5 t-shirts €15 / 175 SEK). Tabeller og beregner følger automatisk.
 - Åbent: gamle priser står stadig hårdkodet i brødteksten (fx €22,95/€40,95 i ca. 100 filer). Kræver inline-pris-pladsholder i build.py eller manuel gennemgang.
 - Friskhed: 4 artikler bumpet. Ingen ny artikel i denne kørsel.
+
+## 2026-12-15
+- Search Console (15/11-13/12): 6 klik, 446 visninger. Ingen CTR- eller near-win-muligheder i rapporten.
+- Priser: marmalade.se zip-hoodie 299 -> 306 kr; hårdkodede "299 kr" for zip-hoodien rettet i 12 svenske filer (15 steder).
+- Friskhed: cheap-hoodies, quality, polo-shirts, history (40 filer).
+- Ingen oversættelseshuller. Ny artikel (screen-print-vs-dtg) udskudt: backlog-emnet kræver stykpriser ved 50/250 stk., som ikke findes i briefen.

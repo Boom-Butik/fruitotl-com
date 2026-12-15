@@ -1,6 +1,6 @@
-# Search Console opportunities — sc-domain:fruitotl.com (2026-11-08 → 2026-12-06)
+# Search Console opportunities — sc-domain:fruitotl.com (2026-11-15 → 2026-12-13)
 
-Total: 3 clicks, 213 impressions
+Total: 6 clicks, 446 impressions
 
 ## 1. CTR fixes (rewrite title + description)
 
