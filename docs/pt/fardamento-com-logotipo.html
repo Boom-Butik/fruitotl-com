@@ -418,7 +418,9 @@ document.querySelectorAll('.calc').forEach(function(c){
  function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:0,maximumFractionDigits:2}).format(v);}
  function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
  function run(){var n=Math.min(10000,Math.max(1,parseInt(q.value||'1',10))),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
-  var sub=packTotal(packs,n),tot=sub+((free&&sub>=free)?0:ship);t.textContent=f(tot);u.textContent=f(tot/n);go.href=base.replace('/__PATH__',o.dataset.path);}
+  var cents=Math.round(packTotal(packs,n)*100);
+  if(!free || cents<Math.round(free*100)) cents+=Math.round(ship*100);
+  t.textContent=f(cents/100);u.textContent=f(Math.round(cents/n)/100);go.href=base.replace('/__PATH__',o.dataset.path);}
  sel.addEventListener('change',run);q.addEventListener('input',run);run();});
 </script></body>
 </html>

@@ -406,7 +406,7 @@ table.size tr:nth-child(even) td { background:#fbfbfa; }
   <p>Sí. En Marmalade Co. los packs suman todas las tallas y colores del mismo producto. Así, 20 camisetas Valueweight en cinco tallas y dos colores se pueden pedir como dos packs de 10, y como el pedido supera los 80 €, el envío a punto de recogida en España es gratis, con entrega en 2–3 días laborables.</p>
   <div class="related"><h3>Guías relacionadas</h3><ul>
       <li><a href="camisetas-al-por-mayor-para-estampar">Camisetas al por mayor para estampar: precios y tallas 2026</a></li>
-      <li><a href="camisetas-lisas-para-estampar">Camisetas lisas para estampar: las mejores y dónde comprarlas baratas</a></li>
+      <li><a href="camisetas-lisas-para-estampar">Camisetas lisas para estampar – cómo elegir y calcular el coste</a></li>
       <li><a href="precio-100-camisetas-fruit-of-the-loom">¿Cuánto cuestan 100 camisetas? Lisas o estampadas, partida por partida</a></li>
       <li><a href="fruit-of-the-loom-para-estampar">Fruit of the Loom para estampar: mejores modelos y técnicas</a></li>
     </ul></div>
@@ -426,7 +426,9 @@ document.querySelectorAll('.calc').forEach(function(c){
  function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:0,maximumFractionDigits:2}).format(v);}
  function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
  function run(){var n=Math.min(10000,Math.max(1,parseInt(q.value||'1',10))),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
-  var sub=packTotal(packs,n),tot=sub+((free&&sub>=free)?0:ship);t.textContent=f(tot);u.textContent=f(tot/n);go.href=base.replace('/__PATH__',o.dataset.path);}
+  var cents=Math.round(packTotal(packs,n)*100);
+  if(!free || cents<Math.round(free*100)) cents+=Math.round(ship*100);
+  t.textContent=f(cents/100);u.textContent=f(Math.round(cents/n)/100);go.href=base.replace('/__PATH__',o.dataset.path);}
  sel.addEventListener('change',run);q.addEventListener('input',run);run();});
 </script></body>
 </html>

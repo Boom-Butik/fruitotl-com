@@ -209,7 +209,17 @@ def calculator_html(lang, site):
     P = load_prices(lang)
     if not P: return ""
     L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", 0)); free = float(P.get("free_shipping_from", 0))
-    opts = "".join(f'<option value="{p["price"]}" data-packs="{esc(json.dumps({str(k): v for k, v in pack_options(p).items()}))}" data-path="{esc(p["path"])}">{esc(L["names"].get(p["id"], p["id"]))} — {fmt_money(P, lang, p["price"])}</option>' for p in P["products"])
+    hoodie_page = CURRENT_PAGE[0] in {"team-hoodies", "cheap-hoodies", "bulk-hoodies", "custom-hoodies-cheap"}
+    default = "hoodie" if hoodie_page else "t-shirt"
+    if not any(p["id"] == default for p in P["products"]):
+        raise ValueError(f"{lang}: calculator is missing {default}")
+    opts = ""
+    for p in P["products"]:
+        selected = " selected" if hoodie_page and p["id"] == default else ""
+        opts += (f'<option{selected} value="{p["price"]}" '
+                 f'data-packs="{esc(json.dumps({str(k): v for k, v in pack_options(p).items()}))}" '
+                 f'data-path="{esc(p["path"])}">{esc(L["names"].get(p["id"], p["id"]))} — '
+                 f'{fmt_money(P, lang, p["price"])}</option>')
     base = shop_url(lang, "/__PATH__", "calculator", raw=True)
     return f"""<div class="calc" data-ship="{ship}" data-free="{free}" data-cur="{P.get('currency', 'EUR')}" data-base="{esc(base)}" data-lang="{lang}">
 <h3>{esc(L['calc_h'])}</h3><p>{esc(L['calc_p'].replace('{ship}', f'{ship:g}').replace('{free}', f'{free:g}'))}</p>
@@ -225,7 +235,9 @@ document.querySelectorAll('.calc').forEach(function(c){
  function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:0,maximumFractionDigits:2}).format(v);}
  function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
  function run(){var n=Math.min(10000,Math.max(1,parseInt(q.value||'1',10))),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
-  var sub=packTotal(packs,n),tot=sub+((free&&sub>=free)?0:ship);t.textContent=f(tot);u.textContent=f(tot/n);go.href=base.replace('/__PATH__',o.dataset.path);}
+  var cents=Math.round(packTotal(packs,n)*100);
+  if(!free || cents<Math.round(free*100)) cents+=Math.round(ship*100);
+  t.textContent=f(cents/100);u.textContent=f(Math.round(cents/n)/100);go.href=base.replace('/__PATH__',o.dataset.path);}
  sel.addEventListener('change',run);q.addEventListener('input',run);run();});
 </script>"""
 
