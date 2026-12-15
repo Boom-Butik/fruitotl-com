@@ -883,6 +883,15 @@ def validate(site, articles, ctx):
         if not re.fullmatch(r"[a-z0-9-]+", a.get("slug","")): ctx["errors"].append(f"[{lang}] slug '{a.get('slug')}' must be ascii lowercase/hyphens")
         for d in ("date_published","date_modified"):
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(a.get(d,""))): ctx["errors"].append(f"[{lang}] {a.get('key')}: bad {d}")
+        if a.get("key") == "size-guide":
+            # Kids' height 98-104 can coincide with an old adult range.
+            copy = json.dumps(a, ensure_ascii=False)
+            old = r"(?<![0-9.,])(?:84-88|95-100|101-106|107-112|113-118|119-124|125-130|131-136|91-97|105-111|112-118|119-125|126-132)(?![0-9.,]\d)"
+            normalized = re.sub(r"\s*[–−-]\s*", "-", copy)
+            if re.search(r"<td>104</td>\s*<td>96[.,]5", normalized):
+                ctx["errors"].append(f"[{lang}] size-guide: adult chest range in child height table")
+            if re.search(old, normalized):
+                ctx["errors"].append(f"[{lang}] size-guide: obsolete adult chest range")
         if len(a.get("body_html","")) < 2500: ctx["warnings"].append(f"[{lang}] {a.get('key')}: body_html is short ({len(a.get('body_html',''))} chars)")
         if len(a.get("title","")) > 70: ctx["warnings"].append(f"[{lang}] {a.get('key')}: title > 70 chars")
         if len(a.get("description","")) > 165: ctx["warnings"].append(f"[{lang}] {a.get('key')}: description > 165 chars")

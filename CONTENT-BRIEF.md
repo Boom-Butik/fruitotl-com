@@ -28,17 +28,7 @@ wording is "not operated by Fruit of the Loom, Inc. / Fruit of the Loom Internat
 - Shop claims: 25,000+ customers, Trustpilot 4.7/5 (say "according to the shop" or "at the time of writing").
 - **Pack prices** (fixed price per pack of 1 / 3 / 5 / 10 pcs, shown in the quantity selector on each product page — NOT percentage discounts; never write "5 %/10 % off" or "quantity discount of X %"). The exact numbers are in `content/prices.json` (`packs`, refreshed weekly by scripts/update_prices.py). Some products (hoodie, crewneck, zip hoodie) have no 10-pack. For 10+ pcs the shop offers a personal quote (with or without print/embroidery, reply within 24 h on weekdays). Never invent per-piece prices above 10 pcs.
 - Premium combed cotton, OEKO-TEX certificate shown on product pages.
-- Current prices (checked 2026-10-21, VAT incl., may change — write "from €X" / "around €X"; prefer {{PRICES}} / {{CALCULATOR}}):
-  - T-shirt (unisex, 16 colours, XS–XXXL): **€6.95** (3-pack €14.95, 5-pack €22.95, 10-pack €40.95 = €4.10 each)
-  - V-neck T-shirt: ~€6.95 · Tank top (men/women): ~€6.95
-  - Long-sleeve T-shirt: **€9.95**
-  - Polo shirt (Original): **€10.95**
-  - Shorts: **€10.95**
-  - Crewneck sweatshirt (10 colours, XS–XXXL): **€16.95**
-  - Hoodie (9 colours, XS–XXXL): **€20.95** regular price (pack prices from 3 pcs; temporary deals change — check prices.json)
-  - Zip hoodie: **€27.95**
-  - Sweatpants (elastic cuff / open hem): **€16.95**
-  - Tracksuits/jogging sets, kids ("børn") collection, socks, caps, bucket hats, underwear also sold.
+- Use the local product page to verify the selected colour, size, price and pack before publication. Use the current local price file and {{PRICES}} or {{CALCULATOR}} for pack totals. Do not copy pack prices from older examples or apply V-neck prices to crew-neck T-shirts.
 - Collection paths on marmaladeco.com (use with {{SHOP:/path}} / {{CTA:/path|…|…}}): /collections/all, /collections/bestsellers, /collections/herre (men), /collections/dame (women), /collections/born (kids), /collections/t-shirts-herre, /collections/t-shirts-dame, /collections/hoodies-herre, /collections/hoodies-dame, /collections/sweatshirts-herre, /collections/sweatshirts-dame, /collections/joggingbukser-herre (sweatpants men), /collections/joggingbukser-dame, /collections/joggingsaet-herre-fruit-of-the-loom (tracksuit men), /collections/joggingsaet-dame-fruit-of-the-loom, /collections/poloshirt-herre, /collections/poloshirts-dame, /collections/shorts-herre, /collections/shorts-dame, /collections/tank-tops-herre, /collections/tank-tops-dame, /collections/undertoej-herre (underwear men), /collections/undertoej-dame, /collections/stroemper-herre (socks), /collections/kasket-herre (caps), /collections/fruit-of-the-loom.
   Product paths: /products/fruit-of-the-loom-t-shirt, /products/fruit-of-the-loom-hoodie, /products/fruit-of-the-loom-zip-hoodie, /products/fruit-of-the-loom-crewneck-sweatshirt, /products/fruit-of-the-loom-sweatpants-med-elastik, /products/fruit-of-the-loom-sweatpants-uden-elastik, /products/fruit-of-the-loom-original-poloshirt, /products/fruit-of-the-loom-langaermet-t-shirt, /products/fruit-of-the-loom-shorts, /products/fruit-of-the-loom-v-neck-t-shirt, /products/fruit-of-the-loom-tank-top-herre, /products/fruit-of-the-loom-tank-top-kvinde, /products/fruit-of-the-loom-baby-tee.
   Info pages: /pages/prisgaranti (price guarantee), /pages/made-in-marocco, /pages/sustainability, /policies/shipping-policy, /policies/refund-policy.
@@ -55,8 +45,10 @@ wording is "not operated by Fruit of the Loom, Inc. / Fruit of the Loom Internat
 - Shrinkage: 100 % cotton can shrink a few % on a hot first wash; wash 30–40 °C, avoid hot tumble drying.
 - Competitors for comparison articles: Gildan (Heavy Cotton 5000, Softstyle 64000), B&C, Stanley/Stella (organic, pricier), Russell, Hanes, Sol's, Champion, Uniqlo/H&M basics.
 
-### Sizes (adult, chest in cm, Fruit of the Loom EU size chart — approx.)
-S 89–94 · M 95–100 · L 101–106 · XL 107–112 · 2XL 113–118 · 3XL 119–124 · (XS 84–88, 4XL 125–130, 5XL 131–136).
+### Adult men's and unisex chest sizes in cm
+
+Use the [manufacturer's EU chart](https://www.fruitoftheloom.eu/size-guide?language=en_GB) for body measurements. S 89–94 · M 96.5–101.5 · L 104–109 · XL 112–117 · 2XL 119.5–124.5 · 3XL 127–132 · 4XL 134.5–139.5 · 5XL 142–147. No men's XS chest range is given. Check availability per style and colour. A roomier sweatshirt cut does not change the body measurement. Use model-specific sources for flat garment dimensions.
+
 Kids by height: 104 (3–4 y), 116 (5–6), 128 (7–8), 140 (9–11), 152 (12–13), 164 (14–15).
 
 ## Rules for every article
