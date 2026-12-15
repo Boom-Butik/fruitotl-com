@@ -18,6 +18,7 @@ Placeholders allowed inside any *_html / body_html / a_html / p_html string:
     {{LINK:article-key|Anchor text}}    -> internal link to the localized article with that key
 """
 import json, os, re, sys, html, shutil, datetime
+from decimal import Decimal, ROUND_HALF_UP
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content")
@@ -197,7 +198,9 @@ def price_table_html(lang, ids=None):
             if q not in packs:
                 cells.append("<td>–</td>"); continue
             sub = packs[q]; total = sub + ship_cost(P, sub)
-            cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, total / q)} {L['each']}</small></td>")
+            # Round half cents like the interactive calculator, without binary float ties.
+            unit = (Decimal(str(total)) / q).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, unit)} {L['each']}</small></td>")
         rows.append(f"<tr><td>{esc(L['names'].get(p['id'], p['id']))}</td>{''.join(cells)}</tr>")
     cap = L["caption"].replace("{ship}", f"{ship:g}").replace("{free}", f"{float(P.get('free_shipping_from', 0)):g}").replace("{date}", P.get("checked", ""))
     return f'<table class="size price-table"><caption>{esc(cap)}</caption><thead><tr><th>{esc(L["product"])}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
