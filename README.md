@@ -41,7 +41,7 @@ Custom domain: `fruitotl.com` (`docs/CNAME` skrives automatisk af build.py).
 ## Ny artikel
 
 1. Skriv `content/en/articles/<key>.json` efter skemaet i CONTENT-BRIEF.md.
-2. Lav samme `key` i alle andre sprog (lokaliseret `slug`, ikke ord-for-ord oversættelse).
+2. Lav samme `key` på andre sprog, når der er dokumenteret lokalt søgebehov (lokaliseret `slug`, ikke ord-for-ord oversættelse).
 3. `python3 build.py` → commit → push.
 
 Artikler uden oversættelse i et sprog udelades bare fra det sprogs hreflang/sitemap — sitet bygger stadig.
@@ -49,8 +49,8 @@ Artikler uden oversættelse i et sprog udelades bare fra det sprogs hreflang/sit
 ## Automatik
 
 Planlagt opgave `fruitotl-weekly` (Claude scheduled task, hver tirsdag kl. 10:08, kører når Claude-appen er åben):
-1. udfylder manglende oversættelser (maks 8 filer pr. kørsel),
-2. når alle sprog er komplette: skriver én ny artikel fra `TOPIC-BACKLOG.md` på alle sprog,
+1. udfylder kun manglende oversættelser med dokumenteret lokalt søgebehov (maks 8 filer pr. kørsel),
+2. skriver højst én ny artikel fra `TOPIC-BACKLOG.md`, hvis den opfylder reglen øverst i filen, på højst to sprog ad gangen,
 3. viser de fire ældste artikler til gennemgang, bygger, validerer, pusher og tjekker det live site ved ændringer,
 4. sender en kort dansk rapport.
 
