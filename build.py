@@ -209,13 +209,20 @@ def calculator_html(lang, site):
     P = load_prices(lang)
     if not P: return ""
     L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", 0)); free = float(P.get("free_shipping_from", 0))
-    hoodie_page = CURRENT_PAGE[0] in {"team-hoodies", "cheap-hoodies", "bulk-hoodies", "custom-hoodies-cheap"}
-    default = "hoodie" if hoodie_page else "t-shirt"
+    page = CURRENT_PAGE[0]
+    if page in {"hoodies", "team-hoodies", "cheap-hoodies", "bulk-hoodies", "custom-hoodies-cheap"}:
+        default = "hoodie"
+    elif page == "polo-shirts":
+        default = "polo"
+    elif page == "sweatpants":
+        default = "sweatpants"
+    else:
+        default = "t-shirt"
     if not any(p["id"] == default for p in P["products"]):
         raise ValueError(f"{lang}: calculator is missing {default}")
     opts = ""
     for p in P["products"]:
-        selected = " selected" if hoodie_page and p["id"] == default else ""
+        selected = " selected" if default != "t-shirt" and p["id"] == default else ""
         opts += (f'<option{selected} value="{p["price"]}" '
                  f'data-packs="{esc(json.dumps({str(k): v for k, v in pack_options(p).items()}))}" '
                  f'data-path="{esc(p["path"])}">{esc(L["names"].get(p["id"], p["id"]))} — '
