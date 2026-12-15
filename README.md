@@ -11,7 +11,7 @@ content/<lang>/site.json        forside + alle UI-tekster for ét sprog
 content/<lang>/articles/*.json  én artikel pr. fil (samme "key" på tværs af sprog)
 assets/                         logo, favicon, og-billeder (kopieres til docs/)
 build.py                        genererer hele sitet til docs/ (GitHub Pages)
-scripts/bump_dates.py           freshness: sæt date_modified = i dag på udvalgte artikler
+scripts/bump_dates.py           viser artikler til gennemgang uden at ændre datoer
 scripts/make_og.py              genererer og-image-<lang>.png
 scripts/update_prices.py        henter aktuelle priser fra marmaladeco.com til content/prices.json
 scripts/indexnow.py             giver Bing/ChatGPT-søgning besked om ændrede sider
@@ -51,7 +51,9 @@ Artikler uden oversættelse i et sprog udelades bare fra det sprogs hreflang/sit
 Planlagt opgave `fruitotl-weekly` (Claude scheduled task, hver tirsdag kl. 10:08, kører når Claude-appen er åben):
 1. udfylder manglende oversættelser (maks 8 filer pr. kørsel),
 2. når alle sprog er komplette: skriver én ny artikel fra `TOPIC-BACKLOG.md` på alle sprog,
-3. bumper `date_modified` på de 4 ældste artikler, bygger, validerer, pusher og tjekker det live site,
+3. viser de fire ældste artikler til gennemgang, bygger, validerer, pusher og tjekker det live site ved ændringer,
 4. sender en kort dansk rapport.
+
+Bevar udgivelsesdatoen. Ret kun `date_modified` i de sprogversioner, der har fået en reel indholdsændring. En gennemgang alene ændrer ingen datoer.
 
 Nye emner: tilføj en linje i `TOPIC-BACKLOG.md`.
