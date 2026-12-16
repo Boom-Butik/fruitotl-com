@@ -201,6 +201,19 @@ def fmt_money(P, lang, v):
         return (s[:-3] if s.endswith(",00") else s) + " kr"
     return fmt_eur(lang, v)
 
+XXXL_NOTE = {
+    "en": "Single items in XXXL: {items}, before delivery. Pack prices are the same in every size.",
+    "de": "Einzeln in XXXL: {items}, ohne Versand. Der Paketpreis ist in allen Größen gleich.",
+    "nl": "Per stuk in XXXL: {items}, zonder verzending. De pakketprijs is in alle maten gelijk.",
+    "fr": "À l'unité en XXXL : {items}, hors livraison. Le prix par lot est le même dans toutes les tailles.",
+    "es": "Por unidad en XXXL: {items}, sin envío. El precio por pack es el mismo en todas las tallas.",
+    "it": "Pezzo singolo in XXXL: {items}, consegna esclusa. Il prezzo a pacchetto è uguale in tutte le taglie.",
+    "pl": "Pojedyncze sztuki w XXXL: {items}, bez dostawy. Cena pakietu jest taka sama we wszystkich rozmiarach.",
+    "pt": "À unidade em XXXL: {items}, sem entrega. O preço por pack é igual em todos os tamanhos.",
+    "fi": "Yksittäin XXXL-koossa: {items}, ilman toimitusta. Pakettihinta on sama kaikissa kooissa.",
+    "sv": "Styckvis i XXXL: {items}, före frakt. Flerpackspriset är detsamma i alla storlekar."
+}
+
 def price_table_html(lang, ids=None):
     P = load_prices(lang)
     if not P: return ""
@@ -220,6 +233,10 @@ def price_table_html(lang, ids=None):
             cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, unit)} {L['each']}</small></td>")
         rows.append(f"<tr><td>{esc(L['names'].get(p['id'], p['id']))}</td>{''.join(cells)}</tr>")
     cap = L["caption"].replace("{ship}", f"{ship:g}").replace("{free}", f"{float(P.get('free_shipping_from', 0)):g}").replace("{date}", P.get("checked", ""))
+    big = [p for p in prods if p.get("price_xxxl")]  # only single items cost more in XXXL
+    if big:
+        items = ", ".join(f"{L['names'].get(p['id'], p['id'])} {fmt_money(P, lang, p['price_xxxl'])}" for p in big)
+        cap += " " + XXXL_NOTE[lang].replace("{items}", items)
     return f'<table class="size price-table"><caption>{esc(cap)}</caption><thead><tr><th>{esc(L["product"])}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
 
 def calculator_html(lang, site):

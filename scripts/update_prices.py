@@ -30,6 +30,29 @@ def _money(s):
     else: s = s.replace(",", "").replace(" ", "")                              # 1,089.00 -> 1089.00
     return float(s)
 
+def xxxl_price(page):
+    """single-item price in XXXL/3XL, which can be higher than the from-price"""
+    out = []
+
+    def walk(x):
+        if isinstance(x, dict):
+            if x.get("size") in ("XXXL", "3XL"):
+                for o in x["offers"] if isinstance(x.get("offers"), list) else [x.get("offers") or {}]:
+                    if o.get("price") not in (None, ""):
+                        out.append(float(o["price"]))
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page, re.S):
+        try:
+            walk(json.loads(m.group(1)))
+        except Exception:
+            continue
+    return min(out) if out else None
+
+
 def fetch(shop, path, cur):
     page = _opener.open(urllib.request.Request(shop + path, headers=UA), timeout=25).read().decode("utf-8", "ignore")
     prices = []
@@ -50,18 +73,22 @@ def fetch(shop, path, cur):
         if m and int(m.group(1)) > 1:
             try: packs[m.group(1)] = round(_money(m.group(2)), 2)
             except ValueError: pass
-    return (min(prices) if prices else None), packs
+    return (min(prices) if prices else None), packs, xxxl_price(page)
 
 for P in sorted(glob.glob(os.path.join(ROOT, "content", "prices*.json"))):
     data = json.load(open(P))
     shop, cur = data.get("shop", "https://marmaladeco.com"), data.get("currency", "EUR")
     changes, failed = [], []
     for pr in data["products"]:
-        try: new, packs = fetch(shop, pr["path"], cur)
-        except Exception: new, packs = None, {}
+        try: new, packs, big = fetch(shop, pr["path"], cur)
+        except Exception: new, packs, big = None, {}, None
         if new is None: failed.append(pr["id"]); continue
         if abs(new - pr["price"]) > 0.001: changes.append(f"{pr['id']}: {pr['price']} -> {new}")
         pr["price"] = round(new, 2)
+        old = pr.get("price_xxxl")
+        if big and big > new + 0.001: pr["price_xxxl"] = round(big, 2)
+        elif big: pr.pop("price_xxxl", None)  # unknown XXXL price keeps the old one
+        if old != pr.get("price_xxxl"): changes.append(f"{pr['id']} XXXL: {old} -> {pr.get('price_xxxl')}")
         if packs:
             if packs != pr.get("packs"): changes.append(f"{pr['id']} packs: {pr.get('packs')} -> {packs}")
             pr["packs"] = dict(sorted(packs.items(), key=lambda kv: int(kv[0])))
