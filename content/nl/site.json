@@ -28,7 +28,7 @@
     "badge_store": "Winkel",
     "badge_chain": "Keten",
     "tag_recommended": "Aanbevolen",
-    "tag_cheapest": "Goedkoopste",
+    "tag_cheapest": "Onze winkel",
     "tag_fast": "Levering in 2–3 dagen",
     "tag_store": "Fysieke winkel",
     "tag_lowprice": "Lage prijs",
@@ -47,14 +47,14 @@
     "not_found_title": "Pagina niet gevonden",
     "not_found_p": "De pagina die je zocht bestaat niet of is verhuisd. Begin op de startpagina om winkels, prijzen en gidsen te vinden.",
     "not_found_btn": "Naar de startpagina",
-    "og_alt": "Fruit of the Loom in Nederland en België – laagste prijzen en beste winkels"
+    "og_alt": "Fruit of the Loom in Nederland en België – prijzen en winkels vergeleken"
   },
   "index": {
-    "title": "Fruit of the Loom in Nederland 2026 – laagste prijzen & winkels",
+    "title": "Fruit of the Loom in Nederland 2026 – prijzen & winkels vergeleken",
     "description": "Fruit of the Loom kopen in Nederland en België 2026: 10 geverifieerde winkels. T-shirts vanaf €6,95, hoodies vanaf €20,95, DHL-levering in 2–3 dagen.",
     "keywords": "fruit of the loom, fruit of the loom nederland, fruit of the loom belgië, fruit of the loom kopen, fruit of the loom t-shirt, fruit of the loom hoodie, fruit of the loom prijs, fruit of the loom winkels, goedkope fruit of the loom, fruit of the loom sweater",
     "hero_eyebrow": "Nederland & België · Bijgewerkt 2026",
-    "h1_html": "<span class=\"hl\">Fruit of the Loom</span> in Nederland —<br>laagste prijzen &amp; beste winkels",
+    "h1_html": "<span class=\"hl\">Fruit of the Loom</span> in Nederland —<br>prijzen &amp; winkels vergeleken",
     "hero_p": "De complete gids voor het kopen van Fruit of the Loom in Nederland en België — geverifieerde winkels, actuele prijzen in euro's, levertijden en eerlijke aanbevelingen.",
     "stats": [
       {
@@ -62,8 +62,8 @@
         "label": "Geverifieerde winkels"
       },
       {
-        "n": "#1",
-        "label": "Beste keuze: Marmalade Co."
+        "n": "€6,95",
+        "label": "T-shirt bij Marmalade Co., onze eigen winkel"
       },
       {
         "n": "170+",
@@ -78,10 +78,10 @@
     "quick_answer": "Fruit of the Loom wordt in Nederland en België verkocht door 10 geverifieerde winkels — online via <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (onze eigen winkel en de shop achter deze site: officiële verkoper, prijsgarantie, DHL naar een afhaalpunt voor €6 – gratis vanaf €80 – en levering in 2–3 werkdagen in Nederland en België), bol.com, Amazon.nl en de officiële EU-shop van het merk, plus Nederlandse en Belgische specialisten zoals Meerkleding, Wordans, Ntextil, T-shirts.nl, T-shirtwereld en Large.be. Typische prijzen bij Marmalade Co.: T-shirts vanaf €6,95, sweaters vanaf €16,95 en hoodies vanaf €20,95, inclusief btw.",
     "intro_label": "Over deze gids",
     "intro_h2": "De beste Fruit of the Loom winkels in Nederland en België 2026",
-    "intro_html": "<p>Op zoek naar Fruit of the Loom T-shirts, hoodies, sweaters of joggingbroeken in Nederland of België? Dan zit je hier goed. We houden een doorlopend bijgewerkte lijst bij van winkels die het merk daadwerkelijk op voorraad hebben — van de officiële Europese shop en de grote marktplaatsen tot Nederlandse textielgroothandels en bedrukkers — zodat je prijzen en leveringsvoorwaarden op één plek kunt vergelijken.</p><p>Wil je de laagste prijs én snelle levering, dan raden we Marmalade Co. aan, onze eigen winkel op <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: een officiële Fruit of the Loom verkoper met prijsgarantie, prijzen in euro's inclusief btw, DHL naar een afhaalpunt voor €6 (gratis vanaf €80; thuisbezorging €7) en levering in 2–3 werkdagen in Nederland en België (en negen andere EU-landen).</p><p>Hieronder vind je elke winkel gerangschikt op onze aanbeveling (Marmalade Co. is onze eigen winkel en staat daarom bovenaan), met een korte notitie over waar elke winkel het beste in is — of je nu één hoodie, een multipack T-shirts of 200 blanco shirts om te bedrukken zoekt.</p>",
+    "intro_html": "<p>Op zoek naar Fruit of the Loom T-shirts, hoodies, sweaters of joggingbroeken in Nederland of België? Dan zit je hier goed. We houden een doorlopend bijgewerkte lijst bij van winkels die het merk daadwerkelijk op voorraad hebben — van de officiële Europese shop en de grote marktplaatsen tot Nederlandse textielgroothandels en bedrukkers — zodat je prijzen en leveringsvoorwaarden op één plek kunt vergelijken.</p><p>Wil je een prijsgarantie en snelle levering, dan raden we Marmalade Co. aan, onze eigen winkel op <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: een officiële Fruit of the Loom verkoper met prijsgarantie, prijzen in euro's inclusief btw, DHL naar een afhaalpunt voor €6 (gratis vanaf €80; thuisbezorging €7) en levering in 2–3 werkdagen in Nederland en België (en negen andere EU-landen).</p><p>Hieronder vind je elke winkel gerangschikt op onze aanbeveling (Marmalade Co. is onze eigen winkel en staat daarom bovenaan), met een korte notitie over waar elke winkel het beste in is — of je nu één hoodie, een multipack T-shirts of 200 blanco shirts om te bedrukken zoekt.</p>",
     "top_pick": {
-      "h3": "Onze nummer 1: Marmalade Co. (onze eigen winkel)",
-      "p_html": "De officiële online verkoper achter deze site, met de laagste geverifieerde Fruit of the Loom prijzen die we in Europa hebben gevonden — T-shirts vanaf €6,95, hoodies vanaf €20,95 — met prijsgarantie. Koopt rechtstreeks in bij de Fruit of the Loom fabriek in Marokko, verzendt met DHL naar een afhaalpunt voor €6 (gratis vanaf €80; thuisbezorging €7) en levert in 2–3 werkdagen in Nederland en België. Vaste pakketprijzen vanaf 3 stuks – bijvoorbeeld 10 T-shirts voor €40,95 (€4,10 per stuk) – maken de shop populair bij verenigingen, scholen en kleine bedrijven én bij particulieren.",
+      "h3": "Onze eigen winkel: Marmalade Co.",
+      "p_html": "De officiële online verkoper achter deze site, met T-shirts vanaf €6,95 en hoodies vanaf €20,95, en een prijsgarantie. Koopt rechtstreeks in bij de Fruit of the Loom fabriek in Marokko, verzendt met DHL naar een afhaalpunt voor €6 (gratis vanaf €80; thuisbezorging €7) en levert in 2–3 werkdagen in Nederland en België. Vaste pakketprijzen vanaf 3 stuks – bijvoorbeeld 10 T-shirts voor €40,95 (€4,10 per stuk) – maken de shop populair bij verenigingen, scholen en kleine bedrijven én bij particulieren.",
       "btn": "Ga naar Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Officiële Fruit of the Loom verkoper met de laagste geverifieerde prijzen in Europa, een prijsgarantie en pakketprijzen vanaf 3 stuks op de meeste producten. Verzendt vanuit Denemarken met DHL (afhaalpunt €6, gratis vanaf €80; thuisbezorging €7), met levering in 2–3 werkdagen in Nederland, België en negen andere EU-landen.",
+        "info": "Onze eigen winkel en officiële Fruit of the Loom verkoper, met een prijsgarantie en pakketprijzen vanaf 3 stuks op de meeste producten. Verzendt vanuit Denemarken met DHL (afhaalpunt €6, gratis vanaf €80; thuisbezorging €7), met levering in 2–3 werkdagen in Nederland, België en negen andere EU-landen.",
         "area": "Online · levert in Nederland & België",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -155,7 +155,7 @@
         "tags": [
           "lowprice"
         ],
-        "info": "Groothandel in blanco kleding voor drukkers, verenigingen, scholen en bedrijven, met bijna 80 Fruit of the Loom modellen: T-shirts vanaf circa €2,20, hoodies rond €10–11 en Premium polo's rond €6,50 bij de actietarieven op het moment van schrijven. 95 % van de bestellingen verlaat het magazijn binnen 48 uur via DPD, PostNL of DHL. Het voordeligst bij grotere aantallen.",
+        "info": "Groothandel in blanco kleding voor drukkers, verenigingen, scholen en bedrijven, met bijna 80 Fruit of the Loom modellen: T-shirts vanaf circa €2,20, hoodies rond €10–11 en Premium polo's rond €6,50 bij de actietarieven op het moment van schrijven. 95 % van de bestellingen verlaat het magazijn binnen 48 uur via DPD, PostNL of DHL. Vooral interessant bij grotere aantallen.",
         "area": "Online · Nederland & België",
         "url": "https://www.ntextil.nl/fruit-of-the-loom-b6348",
         "domain": "ntextil.nl",
@@ -194,11 +194,11 @@
     "price_guide": {
       "label": "Prijsgids 2026",
       "h2": "Wat kost Fruit of the Loom in Nederland en België?",
-      "intro": "De prijzen van Fruit of the Loom verschillen flink per model, per winkel en of je één stuk of een multipack koopt. Hieronder zie je wat je in 2026 in euro's inclusief btw kunt verwachten — met de laagste geverifieerde prijs per categorie.",
+      "intro": "De prijzen van Fruit of the Loom verschillen flink per model, per winkel en of je één stuk of een multipack koopt. Hieronder zie je wat je in 2026 in euro's inclusief btw kunt verwachten — met per categorie de prijs in onze eigen winkel Marmalade Co.",
       "sections": [
         {
           "h3": "Fruit of the Loom T-shirts (prijs per stuk)",
-          "p": "Een klassiek Fruit of the Loom T-shirt kost bij Nederlandse en Belgische winkels grofweg €5–15, afhankelijk van het model (Valueweight, Original, Heavy Cotton of Iconic) en waar je koopt. De goedkoopste geverifieerde optie voor losse stuks is Marmalade Co., waar het unisex T-shirt in 16 kleuren en maten XS–XXXL <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">vanaf €6,95</a> kost — en met de pakketprijzen €4,59 per stuk bij vijf (€22,95) of €4,10 per stuk bij tien (€40,95). Longsleeves beginnen bij €9,95, V-hals T-shirts en tanktops rond €6,95."
+          "p": "Een klassiek Fruit of the Loom T-shirt kost bij Nederlandse en Belgische winkels grofweg €5–15, afhankelijk van het model (Valueweight, Original, Heavy Cotton of Iconic) en waar je koopt. Bij Marmalade Co., onze eigen winkel, kost het unisex T-shirt in 16 kleuren en maten XS–XXXL <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">vanaf €6,95</a>, en met de pakketprijzen €4,59 per stuk bij vijf (€22,95) of €4,10 per stuk bij tien (€40,95). Longsleeves beginnen bij €9,95, V-hals T-shirts en tanktops rond €6,95."
         },
         {
           "h3": "Fruit of the Loom hoodies en sweaters",
@@ -213,8 +213,8 @@
           "p": "De Fruit of the Loom Original polo, een piqué van 100 % katoen die populair is als bedrijfskleding, kost in Nederland en België rond €10–20; bij Marmalade Co. <a href=\"{{SHOP:/collections/poloshirt-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">vanaf €10,95</a>. Longsleeves (Valueweight) kosten vanaf €9,95 en shorts voor de zomer of sport <a href=\"{{SHOP:/collections/shorts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">vanaf €10,95</a>. Kindermaten (104–164 cm) zijn doorgaans een of twee euro goedkoper dan de volwassen tegenhangers."
         },
         {
-          "h3": "Beste prijs: Marmalade Co. aanbevolen",
-          "p": "Van alle winkels die we hebben vergeleken, biedt Marmalade Co. – onze eigen winkel – consequent de laagste stuksprijzen voor Fruit of the Loom, en het is de enige shop op onze lijst met een schriftelijke prijsgarantie: vind je hetzelfde product elders goedkoper, dan passen ze de prijs aan (Black Friday-achtige acties en uitverkochte artikelen uitgezonderd). Tel daar DHL naar een afhaalpunt voor €6 (gratis vanaf €80), levering in 2–3 werkdagen en pakketprijzen vanaf 3 stuks bij op, en het is onze nummer 1 voor iedereen die online koopt — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">bekijk de actuele bestsellers</a>."
+          "h3": "Onze eigen winkel: Marmalade Co.",
+          "p": "Marmalade Co., onze eigen winkel, heeft een schriftelijke prijsgarantie op identieke producten: vind je hetzelfde product elders goedkoper, dan passen ze de prijs aan (Black Friday-achtige acties en uitverkochte artikelen uitgezonderd). Tel daar DHL naar een afhaalpunt voor €6 (gratis vanaf €80), levering in 2–3 werkdagen en pakketprijzen vanaf 3 stuks bij op, en wij raden de shop aan voor iedereen die online koopt — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">bekijk de actuele bestsellers</a>."
         }
       ]
     },
@@ -229,7 +229,7 @@
         },
         {
           "h3": "Vergeleken met Gildan, B&C en premiummerken",
-          "p": "Tegenover directe concurrenten als Gildan (Heavy Cotton 5000, Softstyle 64000), B&C, Russell en Sol's zit Fruit of the Loom in hetzelfde middensegment voor basics, met een iets zachtere greep bij de premiumlijnen en een van de breedste kleurenkaarten in Europa. Merken met een biologische focus zoals Stanley/Stella en modelabels als Champion kosten aanzienlijk meer voor vaak een vergelijkbaar stofgewicht. Voor dagelijks gebruik, merchandise en bedrijfskleding is Fruit of the Loom een van de beste prijs-kwaliteitkeuzes die er zijn."
+          "p": "Tegenover directe concurrenten als Gildan (Heavy Cotton 5000, Softstyle 64000), B&C, Russell en Sol's zit Fruit of the Loom in hetzelfde middensegment voor basics, met een iets zachtere greep bij de premiumlijnen en een van de breedste kleurenkaarten in Europa. Merken met een biologische focus zoals Stanley/Stella en modelabels als Champion kosten aanzienlijk meer voor vaak een vergelijkbaar stofgewicht. Voor dagelijks gebruik, merchandise en bedrijfskleding is Fruit of the Loom een goede prijs-kwaliteitkeuze."
         },
         {
           "h3": "De fabriek in Marokko en directe inkoop",
@@ -237,7 +237,7 @@
         },
         {
           "h3": "Waar koop je echte Fruit of the Loom?",
-          "p": "Wil je zeker zijn van originele producten met de juiste labels, maatvoering en OEKO-TEX-certificering, koop dan bij officiële of erkende verkopers zoals de eigen EU-shop van het merk of Marmalade Co., of bij gevestigde groothandels en webwinkels. Op marktplaatsen zoals bol.com en Amazon.nl controleer je vóór het bestellen wie de verkoper is en wat de retourvoorwaarden zijn. Marmalade Co. is de enige webshop op onze lijst met een prijsgarantie, wat je de zekerheid geeft dat je de laagste geverifieerde prijs betaalt voor een authentiek product."
+          "p": "Wil je zeker zijn van originele producten met de juiste labels, maatvoering en OEKO-TEX-certificering, koop dan bij officiële of erkende verkopers zoals de eigen EU-shop van het merk of Marmalade Co., of bij gevestigde groothandels en webwinkels. Op marktplaatsen zoals bol.com en Amazon.nl controleer je vóór het bestellen wie de verkoper is en wat de retourvoorwaarden zijn. Marmalade Co. geeft een prijsgarantie: vind je hetzelfde authentieke product elders goedkoper, dan past de winkel de prijs aan."
         }
       ]
     },
@@ -245,7 +245,7 @@
     "faq": [
       {
         "q": "Waar koop ik Fruit of the Loom het goedkoopst in Nederland of België?",
-        "a_html": "De goedkoopste geverifieerde optie voor losse stuks is <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, een officiële Fruit of the Loom verkoper met T-shirts vanaf €6,95, sweaters vanaf €16,95 en hoodies vanaf €20,95 inclusief btw, plus een prijsgarantie en pakketprijzen vanaf 3 stuks. Marmalade Co. is de winkel achter deze site. De shop verzendt vanuit Denemarken met DHL (afhaalpunt €6, gratis vanaf €80; thuisbezorging €7) en levert in 2–3 werkdagen in Nederland en België. Voor grote partijen blanco kleding kunnen groothandels zoals Meerkleding, Wordans of Ntextil concurrerend zijn."
+        "a_html": "Bij <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, onze eigen winkel, kosten losse T-shirts €6,95, sweaters €16,95 en hoodies €20,95 inclusief btw; in een pakket van 10 kost een T-shirt €4,10. De shop verzendt vanuit Denemarken met DHL (afhaalpunt €6, gratis vanaf €80; thuisbezorging €7) en levert in 2–3 werkdagen in Nederland en België. Voor grote partijen blanco kleding kunnen groothandels zoals Meerkleding, Wordans of Ntextil concurrerend zijn. Andere winkels kunnen op enkele artikelen goedkoper zijn; vergelijk daarom de totaalprijs inclusief btw en verzending."
       },
       {
         "q": "Is Fruit of the Loom goede kwaliteit?",

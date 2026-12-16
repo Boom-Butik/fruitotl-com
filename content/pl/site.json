@@ -28,7 +28,7 @@
     "badge_store": "Sklep stacjonarny",
     "badge_chain": "Sieć",
     "tag_recommended": "Polecamy",
-    "tag_cheapest": "Najtaniej",
+    "tag_cheapest": "Nasz sklep",
     "tag_fast": "Dostawa 2–3 dni",
     "tag_store": "Sklep stacjonarny",
     "tag_lowprice": "Niska cena",
@@ -47,14 +47,14 @@
     "not_found_title": "Strona nie została znaleziona",
     "not_found_p": "Strona, której szukasz, nie istnieje lub została przeniesiona. Zacznij od strony głównej, aby znaleźć sklepy, ceny i poradniki.",
     "not_found_btn": "Przejdź na stronę główną",
-    "og_alt": "Fruit of the Loom w Polsce – najniższe ceny i najlepsze sklepy"
+    "og_alt": "Fruit of the Loom w Polsce – porównanie cen i sklepów"
   },
   "index": {
-    "title": "Fruit of the Loom w Polsce 2026 – najniższe ceny i sklepy",
+    "title": "Fruit of the Loom w Polsce 2026 – porównanie cen i sklepów",
     "description": "Gdzie kupić Fruit of the Loom w Polsce w 2026: 10 sprawdzonych sklepów w jednym miejscu. Koszulki od 6,95 €, bluzy z kapturem od 20,95 €, dostawa DHL w 2–3 dni.",
     "keywords": "fruit of the loom, fruit of the loom polska, fruit of the loom sklep, koszulka fruit of the loom, bluza fruit of the loom, fruit of the loom ceny, gdzie kupić fruit of the loom, fruit of the loom hurtownia, fruit of the loom tanio, spodnie dresowe fruit of the loom",
     "hero_eyebrow": "Polska · Aktualizacja 2026",
-    "h1_html": "<span class=\"hl\">Fruit of the Loom</span> w Polsce —<br>najniższe ceny i najlepsze sklepy",
+    "h1_html": "<span class=\"hl\">Fruit of the Loom</span> w Polsce —<br>porównanie cen i sklepów",
     "hero_p": "Kompletny przewodnik po zakupach Fruit of the Loom w Polsce — sprawdzone sklepy, aktualne ceny w EUR i PLN, czasy dostawy i uczciwe rekomendacje.",
     "stats": [
       {
@@ -62,8 +62,8 @@
         "label": "Sprawdzonych sklepów"
       },
       {
-        "n": "#1",
-        "label": "Nasz wybór: Marmalade Co."
+        "n": "6,95 €",
+        "label": "Koszulka w Marmalade Co., naszym sklepie"
       },
       {
         "n": "170+",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Sklepy z Fruit of the Loom w Polsce",
-    "quick_answer": "Fruit of the Loom kupisz w Polsce w 10 sprawdzonych przez nas sklepach — online w <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (nasz własny sklep i wybór nr 1: oficjalny sprzedawca, gwarancja najniższej ceny, DHL do punktu odbioru za 6 € i gratis od 80 €, dostawa do Polski w 2–3 dni robocze), w oficjalnym sklepie marki na Europę, na Amazon.pl i Allegro, w polskich sklepach OwocowaKoszulka.pl, T-shirt.pl i Artkoszulka.pl oraz w hurtowniach odzieży reklamowej Albafruit, Hurt.Koszulkowo i Logos Dystrybucja. Typowe ceny w Marmalade Co.: koszulki od 6,95 € (ok. 30 zł), bluzy bez kaptura od 16,95 €, bluzy z kapturem od 20,95 € (ok. 90 zł) — wszystko z VAT.",
+    "quick_answer": "Fruit of the Loom kupisz w Polsce w 10 sprawdzonych przez nas sklepach — online w <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (nasz własny sklep; oficjalny sprzedawca z gwarancją ceny na identyczne produkty, DHL do punktu odbioru za 6 € i gratis od 80 €, dostawa do Polski w 2–3 dni robocze), w oficjalnym sklepie marki na Europę, na Amazon.pl i Allegro, w polskich sklepach OwocowaKoszulka.pl, T-shirt.pl i Artkoszulka.pl oraz w hurtowniach odzieży reklamowej Albafruit, Hurt.Koszulkowo i Logos Dystrybucja. Typowe ceny w Marmalade Co.: koszulki od 6,95 € (ok. 30 zł), bluzy bez kaptura od 16,95 €, bluzy z kapturem od 20,95 € (ok. 90 zł) — wszystko z VAT.",
     "intro_label": "O tym przewodniku",
     "intro_h2": "Najlepsze sklepy z Fruit of the Loom w Polsce 2026",
-    "intro_html": "<p>Szukasz koszulek, bluz z kapturem, bluz bez kaptura lub spodni dresowych Fruit of the Loom w Polsce? Dobrze trafiłeś. Prowadzimy na bieżąco aktualizowaną listę sklepów, które naprawdę mają tę markę w ofercie — od oficjalnego sklepu europejskiego i dużych platform, przez polskie sklepy internetowe, po hurtownie odzieży reklamowej — tak, abyś mógł porównać ceny i warunki dostawy w jednym miejscu.</p><p>Jeśli zależy Ci na najniższej cenie i szybkiej dostawie, polecamy nasz własny sklep, Marmalade Co., na <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: oficjalny sprzedawca Fruit of the Loom z gwarancją ceny, cenami w EUR z VAT, wysyłką DHL do punktu odbioru za 6 € (gratis od 80 €; dostawa do domu 7 €) i dostawą do Polski w 2–3 dni robocze. Sklep jest po angielsku, a płatność w euro — przy kursie ok. 4,3 zł za euro koszulka za 6,95 € to mniej więcej 30 zł.</p><p>Poniżej znajdziesz wszystkie sklepy — Marmalade Co. jako nasz sklep na pierwszym miejscu, a pozostałe porównane według tych samych kryteriów — z krótką notatką, do czego każdy z nich nadaje się najlepiej — czy chodzi o jedną bluzę, kilka koszulek dla rodziny, czy 200 czystych koszulek pod nadruk.</p>",
+    "intro_html": "<p>Szukasz koszulek, bluz z kapturem, bluz bez kaptura lub spodni dresowych Fruit of the Loom w Polsce? Dobrze trafiłeś. Prowadzimy na bieżąco aktualizowaną listę sklepów, które naprawdę mają tę markę w ofercie — od oficjalnego sklepu europejskiego i dużych platform, przez polskie sklepy internetowe, po hurtownie odzieży reklamowej — tak, abyś mógł porównać ceny i warunki dostawy w jednym miejscu.</p><p>Jeśli zależy Ci na dobrej cenie i szybkiej dostawie, polecamy nasz własny sklep, Marmalade Co., na <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: oficjalny sprzedawca Fruit of the Loom z gwarancją ceny, cenami w EUR z VAT, wysyłką DHL do punktu odbioru za 6 € (gratis od 80 €; dostawa do domu 7 €) i dostawą do Polski w 2–3 dni robocze. Sklep jest po angielsku, a płatność w euro — przy kursie ok. 4,3 zł za euro koszulka za 6,95 € to mniej więcej 30 zł.</p><p>Poniżej znajdziesz wszystkie sklepy — Marmalade Co. jako nasz własny sklep, a pozostałe porównane według tych samych kryteriów — z krótką notatką, do czego każdy z nich nadaje się najlepiej — czy chodzi o jedną bluzę, kilka koszulek dla rodziny, czy 200 czystych koszulek pod nadruk.</p>",
     "top_pick": {
-      "h3": "Nasz wybór nr 1: Marmalade Co., sklep stojący za tym serwisem",
-      "p_html": "Oficjalny sklep internetowy z najniższymi zweryfikowanymi cenami Fruit of the Loom, jakie znaleźliśmy w Europie — koszulki od 6,95 €, bluzy z kapturem od 20,95 € — i z pisemną gwarancją ceny. Kupuje bezpośrednio w fabryce Fruit of the Loom w Maroku, wysyła kurierem DHL (do punktu odbioru 6 €, gratis od 80 €; do domu 7 €) i dostarcza do Polski w 2–3 dni robocze. Ceny pakietowe od 3 sztuk — np. 10 koszulek za 40,95 € (4,10 € za sztukę) — dlatego chętnie zamawiają tu kluby, szkoły i małe firmy, a nie tylko klienci indywidualni.",
+      "h3": "Nasz własny sklep Marmalade Co., firma stojąca za tym serwisem",
+      "p_html": "Oficjalny sprzedawca Fruit of the Loom: koszulki od 6,95 €, bluzy z kapturem od 20,95 € i pisemna gwarancja ceny na identyczne produkty. Kupuje bezpośrednio w fabryce Fruit of the Loom w Maroku, wysyła kurierem DHL (do punktu odbioru 6 €, gratis od 80 €; do domu 7 €) i dostarcza do Polski w 2–3 dni robocze. Ceny pakietowe od 3 sztuk — np. 10 koszulek za 40,95 € (4,10 € za sztukę) — dlatego chętnie zamawiają tu kluby, szkoły i małe firmy, a nie tylko klienci indywidualni.",
       "btn": "Przejdź do Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Oficjalny sprzedawca Fruit of the Loom z najniższymi zweryfikowanymi cenami w Europie, gwarancją ceny i cenami pakietowymi od 3 sztuk (np. 10 koszulek za 40,95 €). Ceny w EUR z VAT, sklep po angielsku. Wysyłka z Danii kurierem DHL: do punktu odbioru 6 € (gratis od 80 €), do domu 7 €; dostawa do Polski w 2–3 dni robocze, śledzenie przesyłki e-mailem.",
+        "info": "Oficjalny sprzedawca Fruit of the Loom z gwarancją ceny na identyczne produkty i cenami pakietowymi od 3 sztuk (np. 10 koszulek za 40,95 €). Ceny w EUR z VAT, sklep po angielsku. Wysyłka z Danii kurierem DHL: do punktu odbioru 6 € (gratis od 80 €), do domu 7 €; dostawa do Polski w 2–3 dni robocze, śledzenie przesyłki e-mailem.",
         "area": "Online · wysyłka do Polski",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -101,7 +101,7 @@
       },
       {
         "name": "Fruit of the Loom (oficjalny sklep EU)",
-        "info": "Własny europejski sklep internetowy marki, prowadzony przez Fruit of the Loom International z Kaiserslautern w Niemczech. Pełny aktualny katalog — Valueweight, Original, Iconic, bluzy Classic, polo i modele dziecięce — i najlepsze źródło oficjalnych numerów modeli. Sklep działa po angielsku; przed zamówieniem warto porównać ceny z tańszymi sprzedawcami.",
+        "info": "Własny europejski sklep internetowy marki, prowadzony przez Fruit of the Loom International z Kaiserslautern w Niemczech. Pełny aktualny katalog — Valueweight, Original, Iconic, bluzy Classic, polo i modele dziecięce — i źródło oficjalnych numerów modeli. Sklep działa po angielsku; przed zamówieniem warto porównać ceny z tańszymi sprzedawcami.",
         "area": "Online · Europa",
         "url": "https://www.fruitoftheloom.eu/shop/en/",
         "domain": "fruitoftheloom.eu",
@@ -119,7 +119,7 @@
       },
       {
         "name": "Allegro",
-        "info": "Największa polska platforma handlowa z tysiącami ofert Fruit of the Loom od wielu sprzedawców: pojedyncze koszulki już od kilkunastu złotych, bluzy z kapturem, spodnie dresowe i zestawy. Dzięki Allegro Smart! wiele ofert ma darmową dostawę do paczkomatu. Sprawdzaj ocenę sprzedawcy i to, czy oferta dotyczy oryginalnego produktu w konkretnym rozmiarze i kolorze.",
+        "info": "Duża polska platforma handlowa z tysiącami ofert Fruit of the Loom od wielu sprzedawców: pojedyncze koszulki już od kilkunastu złotych, bluzy z kapturem, spodnie dresowe i zestawy. Dzięki Allegro Smart! wiele ofert ma darmową dostawę do paczkomatu. Sprawdzaj ocenę sprzedawcy i to, czy oferta dotyczy oryginalnego produktu w konkretnym rozmiarze i kolorze.",
         "area": "Online · Polska",
         "url": "https://allegro.pl/listing?string=fruit+of+the+loom",
         "domain": "allegro.pl",
@@ -191,11 +191,11 @@
     "price_guide": {
       "label": "Ceny 2026",
       "h2": "Ile kosztuje Fruit of the Loom w Polsce?",
-      "intro": "Ceny Fruit of the Loom różnią się mocno w zależności od modelu, sklepu i tego, czy kupujesz jedną sztukę, czy wielopak. Poniżej pokazujemy, ile trzeba zapłacić w 2026 roku — w EUR z VAT, z orientacyjnym przeliczeniem na złote (ok. 4,3 zł za euro) — i gdzie w każdej kategorii cena jest najniższa.",
+      "intro": "Ceny Fruit of the Loom różnią się mocno w zależności od modelu, sklepu i tego, czy kupujesz jedną sztukę, czy wielopak. Poniżej pokazujemy, ile trzeba zapłacić w 2026 roku — w EUR z VAT, z orientacyjnym przeliczeniem na złote (ok. 4,3 zł za euro) — z ceną w naszym sklepie Marmalade Co. w każdej kategorii.",
       "sections": [
         {
           "h3": "Koszulki Fruit of the Loom (cena za sztukę)",
-          "p": "Klasyczna koszulka Fruit of the Loom kosztuje w Polsce od kilkunastu do ok. 30 zł za sztukę w wielopaku na Allegro czy Amazon.pl, a w sklepach z odzieżą reklamową zwykle 15–26 zł. Najtańsza zweryfikowana opcja przy zakupie pojedynczych sztuk w EUR to Marmalade Co., gdzie koszulka unisex w 16 kolorach i rozmiarach XS–XXXL kosztuje <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 6,95 €</a> (ok. 30 zł) — a w pakietach 3 szt. za 14,95 €, 5 szt. za 22,95 € i 10 szt. za 40,95 € (4,10 € za sztukę, ok. 18 zł). Koszulki z długim rękawem od 9,95 €, koszulki w serek i podkoszulki ok. 6,95 €."
+          "p": "Klasyczna koszulka Fruit of the Loom kosztuje w Polsce od kilkunastu do ok. 30 zł za sztukę w wielopaku na Allegro czy Amazon.pl, a w sklepach z odzieżą reklamową zwykle 15–26 zł. Przy zakupie pojedynczych sztuk w EUR koszulka unisex w 16 kolorach i rozmiarach XS–XXXL kosztuje w naszym własnym sklepie Marmalade Co. <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 6,95 €</a> (ok. 30 zł) — a w pakietach 3 szt. za 14,95 €, 5 szt. za 22,95 € i 10 szt. za 40,95 € (4,10 € za sztukę, ok. 18 zł). Koszulki z długim rękawem od 9,95 €, koszulki w serek i podkoszulki ok. 6,95 €."
         },
         {
           "h3": "Bluzy z kapturem i bluzy bez kaptura",
@@ -210,8 +210,8 @@
           "p": "Koszulka polo Original z piki 100 % bawełny, popularna jako odzież firmowa, kosztuje w Polsce ok. 35–50 zł; w Marmalade Co. <a href=\"{{SHOP:/collections/poloshirt-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 10,95 €</a> (ok. 47 zł). Koszulki Valueweight z długim rękawem od 9,95 €, a szorty na lato lub trening <a href=\"{{SHOP:/collections/shorts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 10,95 €</a>. Rozmiary dziecięce (104–164 cm) są zwykle o euro lub dwa tańsze od odpowiedników dla dorosłych."
         },
         {
-          "h3": "Najlepsza cena: polecamy Marmalade Co.",
-          "p": "Spośród wszystkich porównanych sklepów Marmalade Co. konsekwentnie oferuje najniższe ceny pojedynczych sztuk Fruit of the Loom w Europie i jako jedyny sklep na naszej liście ma pisemną gwarancję ceny: jeśli znajdziesz identyczny produkt taniej, wyrównują cenę (z wyłączeniem promocji typu Black Friday i produktów niedostępnych). Dodaj wysyłkę DHL do punktu odbioru za 6 € (gratis od 80 €; do domu 7 €), dostawę w 2–3 dni i ceny pakietowe od 3 sztuk — i masz nasz pierwszy wybór na zakupy online. Pamiętaj, że to nasz własny sklep; pozostałe sklepy oceniamy według tych samych kryteriów. <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">Zobacz aktualne bestsellery</a>."
+          "h3": "Polecamy nasz własny sklep Marmalade Co.",
+          "p": "Marmalade Co., nasz własny sklep, oferuje pojedyncze sztuki Fruit of the Loom w cenach z VAT, które podajemy w tym przewodniku, i ma pisemną gwarancję ceny na identyczne produkty. Jeśli znajdziesz identyczny produkt taniej, wyrównują cenę (z wyłączeniem promocji typu Black Friday i produktów niedostępnych). Dodaj wysyłkę DHL do punktu odbioru za 6 € (gratis od 80 €; do domu 7 €), dostawę w 2–3 dni i ceny pakietowe od 3 sztuk — i masz ofertę, którą polecamy na zakupy online. Pamiętaj, że to nasz własny sklep; pozostałe sklepy oceniamy według tych samych kryteriów. <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">Zobacz aktualne bestsellery</a>."
         }
       ]
     },
@@ -226,7 +226,7 @@
         },
         {
           "h3": "Porównanie z Gildan, B&C i markami premium",
-          "p": "Na tle bezpośrednich konkurentów — Gildan (Heavy Cotton 5000, Softstyle 64000), B&C, Russell czy Sol's — Fruit of the Loom plasuje się w tym samym segmencie średnio wycenionych basiców, z nieco miększym chwytem w liniach premium i jedną z najszerszych palet kolorów w Europie. Marki ekologiczne jak Stanley/Stella i modowe jak Champion kosztują znacznie więcej za często podobną gramaturę dzianiny. Do codziennego noszenia, na merch i do odzieży firmowej Fruit of the Loom to jeden z najlepszych stosunków jakości do ceny na rynku."
+          "p": "Na tle bezpośrednich konkurentów — Gildan (Heavy Cotton 5000, Softstyle 64000), B&C, Russell czy Sol's — Fruit of the Loom plasuje się w tym samym segmencie średnio wycenionych basiców, z nieco miększym chwytem w liniach premium i jedną z najszerszych palet kolorów w Europie. Marki ekologiczne jak Stanley/Stella i modowe jak Champion kosztują znacznie więcej za często podobną gramaturę dzianiny. Do codziennego noszenia, na merch i do odzieży firmowej Fruit of the Loom ma dobry stosunek jakości do ceny."
         },
         {
           "h3": "Fabryka w Maroku i zakupy bezpośrednio od producenta",
@@ -234,7 +234,7 @@
         },
         {
           "h3": "Gdzie kupić oryginalne Fruit of the Loom",
-          "p": "Aby mieć pewność, że dostajesz oryginalne produkty z właściwymi metkami, rozmiarówką i certyfikatem OEKO-TEX, kupuj u oficjalnych lub autoryzowanych sprzedawców — w sklepie marki na Europę lub w Marmalade Co. — albo w ugruntowanych polskich hurtowniach i sklepach z odzieżą reklamową. Na Allegro i Amazon.pl sprawdź, kto jest sprzedawcą i jakie są warunki zwrotu, zanim zamówisz. Marmalade Co. jako jedyny sklep internetowy na naszej liście ma gwarancję ceny, więc masz pewność, że płacisz najniższą zweryfikowaną cenę za oryginalny produkt."
+          "p": "Aby mieć pewność, że dostajesz oryginalne produkty z właściwymi metkami, rozmiarówką i certyfikatem OEKO-TEX, kupuj u oficjalnych lub autoryzowanych sprzedawców — w sklepie marki na Europę lub w Marmalade Co. — albo w ugruntowanych polskich hurtowniach i sklepach z odzieżą reklamową. Na Allegro i Amazon.pl sprawdź, kto jest sprzedawcą i jakie są warunki zwrotu, zanim zamówisz. Marmalade Co., nasz własny sklep, daje gwarancję ceny na identyczne produkty i jest oficjalnym sprzedawcą marki."
         }
       ]
     },
@@ -242,7 +242,7 @@
     "faq": [
       {
         "q": "Gdzie kupić Fruit of the Loom najtaniej w Polsce?",
-        "a_html": "Najtańsza zweryfikowana opcja przy zakupie pojedynczych sztuk to <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> — oficjalny sprzedawca Fruit of the Loom z koszulkami od 6,95 €, bluzami bez kaptura od 16,95 € i bluzami z kapturem od 20,95 € z VAT, gwarancją ceny i cenami pakietowymi od 3 sztuk. To nasz własny sklep. Wysyła z Danii kurierem DHL — do punktu odbioru za 6 € (gratis od 80 €), do domu za 7 € — i dostarcza do Polski w 2–3 dni robocze. Przy hurtowych zamówieniach czystych koszulek konkurencyjne bywają polskie hurtownie, np. Albafruit czy Hurt.Koszulkowo."
+        "a_html": "W naszym własnym sklepie <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> pojedyncza koszulka kosztuje od 6,95 €, bluza bez kaptura od 16,95 €, a bluza z kapturem od 20,95 € z VAT; w paczce 10 sztuk koszulka kosztuje 4,10 €. Inne sklepy mogą mieć niższą cenę za pojedynczy produkt, więc porównaj łączną cenę z wysyłką. Nasz sklep wysyła z Danii kurierem DHL — do punktu odbioru za 6 € (gratis od 80 €), do domu za 7 € — i dostarcza do Polski w 2–3 dni robocze. Przy hurtowych zamówieniach czystych koszulek konkurencyjne bywają polskie hurtownie, np. Albafruit czy Hurt.Koszulkowo."
       },
       {
         "q": "Czy Fruit of the Loom to dobra jakość?",

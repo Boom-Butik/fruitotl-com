@@ -28,7 +28,7 @@
     "badge_store": "Loja física",
     "badge_chain": "Cadeia",
     "tag_recommended": "Recomendada",
-    "tag_cheapest": "Mais barata",
+    "tag_cheapest": "A nossa loja",
     "tag_fast": "Entrega em 2–3 dias",
     "tag_store": "Loja física",
     "tag_lowprice": "Preço baixo",
@@ -47,14 +47,14 @@
     "not_found_title": "Página não encontrada",
     "not_found_p": "A página que procura não existe ou mudou de endereço. Comece pela página inicial para encontrar lojas, preços e guias.",
     "not_found_btn": "Ir para a página inicial",
-    "og_alt": "Fruit of the Loom em Portugal – preços mais baixos e melhores lojas"
+    "og_alt": "Fruit of the Loom em Portugal – comparação de preços e lojas"
   },
   "index": {
-    "title": "Fruit of the Loom em Portugal 2026 – preços e lojas",
+    "title": "Fruit of the Loom em Portugal 2026 – comparação de preços e lojas",
     "description": "Onde comprar Fruit of the Loom em Portugal em 2026: 8 lojas verificadas. T-shirts desde 6,95 €, hoodies desde 20,95 € e entrega DHL em 2–3 dias úteis.",
     "keywords": "fruit of the loom, fruit of the loom portugal, comprar fruit of the loom online, t-shirt fruit of the loom, hoodie fruit of the loom, sweat fruit of the loom, preços fruit of the loom, lojas fruit of the loom, fruit of the loom barato, sweatshirt fruit of the loom",
     "hero_eyebrow": "Portugal · Atualizado em 2026",
-    "h1_html": "<span class=\"hl\">Fruit of the Loom</span> em Portugal —<br>preços mais baixos e melhores lojas",
+    "h1_html": "<span class=\"hl\">Fruit of the Loom</span> em Portugal —<br>comparação de preços e lojas",
     "hero_p": "O guia completo para comprar Fruit of the Loom em Portugal — lojas verificadas, preços atuais em euros, prazos de entrega e recomendações honestas.",
     "stats": [
       {
@@ -62,8 +62,8 @@
         "label": "Lojas verificadas"
       },
       {
-        "n": "#1",
-        "label": "Escolha n.º 1: Marmalade Co."
+        "n": "6,95 €",
+        "label": "T-shirt na Marmalade Co., a nossa loja"
       },
       {
         "n": "170+",
@@ -75,13 +75,13 @@
       }
     ],
     "breadcrumb_current": "Lojas Fruit of the Loom em Portugal",
-    "quick_answer": "Em Portugal, a Fruit of the Loom é vendida por 8 lojas verificadas — online através da <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (a nossa escolha n.º 1 e a loja que publica este guia: revendedor oficial, garantia de preço, envio DHL de 6 € para ponto de recolha — grátis a partir de 80 € — e entrega em Portugal em 2–3 dias úteis), da loja oficial europeia da marca, da Amazon.es e da Sport Zone, e ainda de grossistas têxteis como a Wordans, a Needen, a Ntextil e a TopTex. Preços típicos na Marmalade Co.: t-shirts desde 6,95 €, sweatshirts desde 16,95 € e hoodies desde 20,95 €, tudo com IVA incluído.",
+    "quick_answer": "Em Portugal, a Fruit of the Loom é vendida por 8 lojas verificadas — online através da <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> (a loja que publica este guia: revendedor oficial, garantia de preço, envio DHL de 6 € para ponto de recolha — grátis a partir de 80 € — e entrega em Portugal em 2–3 dias úteis), da loja oficial europeia da marca, da Amazon.es e da Sport Zone, e ainda de grossistas têxteis como a Wordans, a Needen, a Ntextil e a TopTex. Preços típicos na Marmalade Co.: t-shirts desde 6,95 €, sweatshirts desde 16,95 € e hoodies desde 20,95 €, tudo com IVA incluído.",
     "intro_label": "Sobre este guia",
     "intro_h2": "As melhores lojas Fruit of the Loom em Portugal em 2026",
-    "intro_html": "<p>Procura t-shirts, hoodies, sweatshirts ou calças de treino Fruit of the Loom em Portugal? Está no sítio certo. Mantemos uma lista sempre atualizada das lojas que vendem mesmo a marca — da loja oficial europeia e dos grandes marketplaces às lojas de desporto e aos grossistas de têxteis para personalizar — para que possa comparar preços e condições de entrega num só lugar.</p><p>Se quer o preço mais baixo e uma entrega rápida, a nossa recomendação clara é a Marmalade Co., em <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: a nossa própria loja e revendedor oficial Fruit of the Loom, com garantia de preço, preços em euros com IVA, envio DHL de 6 € para ponto de recolha (grátis a partir de 80 €; 7 € com entrega ao domicílio) e entrega em 2–3 dias úteis em Portugal e em mais dez países da UE.</p><p>Transparência: o fruitotl.com é publicado pela Marmalade Co., por isso a colocamos em primeiro lugar; as restantes lojas são comparadas com os mesmos critérios.</p><p>Abaixo encontra todas as lojas ordenadas pela nossa recomendação, com uma nota curta sobre aquilo em que cada uma é melhor — seja uma única hoodie, um pack de t-shirts ou 200 t-shirts lisas para estampar.</p>",
+    "intro_html": "<p>Procura t-shirts, hoodies, sweatshirts ou calças de treino Fruit of the Loom em Portugal? Está no sítio certo. Mantemos uma lista sempre atualizada das lojas que vendem mesmo a marca — da loja oficial europeia e dos grandes marketplaces às lojas de desporto e aos grossistas de têxteis para personalizar — para que possa comparar preços e condições de entrega num só lugar.</p><p>Se quer preços transparentes e uma entrega rápida, recomendamos a Marmalade Co., em <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: a nossa própria loja e revendedor oficial Fruit of the Loom, com garantia de preço, preços em euros com IVA, envio DHL de 6 € para ponto de recolha (grátis a partir de 80 €; 7 € com entrega ao domicílio) e entrega em 2–3 dias úteis em Portugal e em mais dez países da UE.</p><p>Transparência: o fruitotl.com é publicado pela Marmalade Co., por isso a colocamos em primeiro lugar; as restantes lojas são comparadas com os mesmos critérios.</p><p>Abaixo encontra todas as lojas ordenadas pela nossa recomendação, com uma nota curta sobre aquilo em que cada uma é melhor — seja uma única hoodie, um pack de t-shirts ou 200 t-shirts lisas para estampar.</p>",
     "top_pick": {
-      "h3": "A nossa recomendação n.º 1: Marmalade Co., a nossa loja",
-      "p_html": "A loja online que publica este guia, revendedor oficial Fruit of the Loom com os preços mais baixos que verificámos — t-shirts desde 6,95 €, hoodies desde 20,95 € — e com garantia de preço. Compra diretamente à fábrica Fruit of the Loom em Marrocos, envia com DHL (6 € para ponto de recolha, grátis a partir de 80 €; 7 € ao domicílio) e entrega em Portugal em 2–3 dias úteis. Tem preços de pack a partir de 3 peças — por exemplo, 3 t-shirts por 14,95 €, 5 por 22,95 € e 10 por 40,95 € —, o que a torna popular entre clubes, escolas, turmas de finalistas e pequenas empresas, além de particulares.",
+      "h3": "A nossa recomendação: Marmalade Co., a nossa loja",
+      "p_html": "A loja online que publica este guia, revendedor oficial Fruit of the Loom, com t-shirts desde 6,95 €, hoodies desde 20,95 € e garantia de preço. Compra diretamente à fábrica Fruit of the Loom em Marrocos, envia com DHL (6 € para ponto de recolha, grátis a partir de 80 €; 7 € ao domicílio) e entrega em Portugal em 2–3 dias úteis. Tem preços de pack a partir de 3 peças — por exemplo, 3 t-shirts por 14,95 €, 5 por 22,95 € e 10 por 40,95 € —, o que a torna popular entre clubes, escolas, turmas de finalistas e pequenas empresas, além de particulares.",
       "btn": "Visitar a Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "A nossa própria loja: revendedor oficial Fruit of the Loom com os preços mais baixos verificados, garantia de preço e preços de pack a partir de 3 peças na maioria dos produtos. Preços em euros com IVA. Envia da Dinamarca com DHL — 6 € para ponto de recolha, grátis a partir de 80 €, ou 7 € ao domicílio — com entrega em Portugal em 2–3 dias úteis.",
+        "info": "A nossa própria loja: revendedor oficial Fruit of the Loom com garantia de preço e preços de pack a partir de 3 peças na maioria dos produtos. Preços em euros com IVA. Envia da Dinamarca com DHL — 6 € para ponto de recolha, grátis a partir de 80 €, ou 7 € ao domicílio — com entrega em Portugal em 2–3 dias úteis.",
         "area": "Online · envia para Portugal",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -176,11 +176,11 @@
     "price_guide": {
       "label": "Guia de preços 2026",
       "h2": "Quanto custa a Fruit of the Loom em Portugal?",
-      "intro": "Os preços da Fruit of the Loom variam muito conforme o modelo, a loja e se compra uma peça ou um pack. Abaixo está o que pode esperar pagar em euros, com IVA incluído, em 2026 — com o preço mais baixo verificado em cada categoria.",
+      "intro": "Os preços da Fruit of the Loom variam muito conforme o modelo, a loja e se compra uma peça ou um pack. Abaixo está o que pode esperar pagar em euros, com IVA incluído, em 2026 — com um preço de referência verificado em cada categoria.",
       "sections": [
         {
           "h3": "T-shirts Fruit of the Loom (preço por peça)",
-          "p": "Uma t-shirt Fruit of the Loom clássica custa aproximadamente 5–15 € nas lojas europeias, conforme o modelo (Valueweight, Original, Heavy Cotton ou Iconic) e o sítio onde compra. A opção mais barata verificada para peças avulsas é a Marmalade Co., onde a t-shirt unissexo em 16 cores e tamanhos XS–XXXL custa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a> — ou 22,95 € por um pack de cinco (4,59 € cada). As t-shirts de manga comprida começam nos 9,95 €, as de decote em V custam 6,95 € e as camisolas de alças 5,95 €."
+          "p": "Uma t-shirt Fruit of the Loom clássica custa aproximadamente 5–15 € nas lojas europeias, conforme o modelo (Valueweight, Original, Heavy Cotton ou Iconic) e o sítio onde compra. Na Marmalade Co., a nossa loja, a t-shirt unissexo em 16 cores e tamanhos XS–XXXL custa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a> — ou 22,95 € por um pack de cinco (4,59 € cada). As t-shirts de manga comprida começam nos 9,95 €, as de decote em V custam 6,95 € e as camisolas de alças 5,95 €."
         },
         {
           "h3": "Hoodies e sweatshirts Fruit of the Loom",
@@ -195,8 +195,8 @@
           "p": "O polo Fruit of the Loom Original, em piqué 100 % algodão e muito usado como fardamento, vende-se por cerca de 10–20 €; na Marmalade Co. custa <a href=\"{{SHOP:/collections/poloshirt-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 10,95 €</a>. As t-shirts Valueweight de manga comprida custam desde 9,95 € e os calções para o verão ou para o treino <a href=\"{{SHOP:/collections/shorts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 10,95 €</a>. Os tamanhos de criança (104–164 cm) são, em geral, um ou dois euros mais baratos do que os de adulto."
         },
         {
-          "h3": "Melhor preço: recomendamos a Marmalade Co.",
-          "p": "De todas as lojas que comparámos, a Marmalade Co. oferece de forma consistente os preços por peça mais baixos da Fruit of the Loom, e é a única da nossa lista com uma garantia de preço escrita: se encontrar o produto idêntico mais barato noutro sítio, igualam o preço (excluindo promoções do tipo Black Friday e artigos esgotados). Some o envio DHL de 6 € para ponto de recolha (grátis a partir de 80 €), a entrega em Portugal em 2–3 dias úteis e os preços de pack a partir de 3 peças, e é a nossa escolha n.º 1 para quem compra online — tendo em conta que é a nossa própria loja — <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">veja os mais vendidos</a>."
+          "h3": "A nossa loja: Marmalade Co.",
+          "p": "A Marmalade Co. publica este guia, por isso compare os nossos preços. A loja tem garantia de preço escrita em produtos idênticos: se encontrar o produto idêntico mais barato noutro sítio, igualam o preço (excluindo promoções do tipo Black Friday e artigos esgotados). Outras lojas podem ser mais baratas em peças ou cores isoladas, por isso compare o total com o envio. Some o envio DHL de 6 € para ponto de recolha (grátis a partir de 80 €), a entrega em Portugal em 2–3 dias úteis e os preços de pack a partir de 3 peças, e é por isso que a recomendamos a quem compra online. <a href=\"{{SHOP:/collections/bestsellers}}\" rel=\"sponsored nofollow\" target=\"_blank\">veja os mais vendidos</a>."
         }
       ]
     },
@@ -215,11 +215,11 @@
         },
         {
           "h3": "A fábrica em Marrocos e a compra direta",
-          "p": "Grande parte da gama europeia é produzida na fábrica própria da Fruit of the Loom em Marrocos, onde o fio é fiado, tricotado, tingido, cortado e costurado sob o mesmo teto por mais de 1000 trabalhadores, com corte automatizado e tingimento que poupa água. A Marmalade Co. compra diretamente a esta fábrica e recolhe lá a mercadoria, o que encurta a cadeia de abastecimento para três passos (fábrica → loja → cliente) em vez dos cinco habituais. É a principal razão pela qual os seus preços são mais baixos do que os da maioria das lojas."
+          "p": "Grande parte da gama europeia é produzida na fábrica própria da Fruit of the Loom em Marrocos, onde o fio é fiado, tricotado, tingido, cortado e costurado sob o mesmo teto por mais de 1000 trabalhadores, com corte automatizado e tingimento que poupa água. A Marmalade Co. compra diretamente a esta fábrica e recolhe lá a mercadoria, o que encurta a cadeia de abastecimento para três passos (fábrica → loja → cliente) em vez dos cinco habituais."
         },
         {
           "h3": "Onde comprar Fruit of the Loom genuína",
-          "p": "Para ter a certeza de que recebe produtos genuínos com as etiquetas, os tamanhos e a certificação OEKO-TEX corretos, compre em lojas oficiais ou autorizadas, como a loja europeia da marca ou a Marmalade Co., ou em grossistas e cadeias estabelecidas. Em marketplaces como a Amazon, confirme quem é o vendedor e quais são as condições de devolução antes de encomendar. A Marmalade Co. é a única loja online da nossa lista com garantia de preço, o que lhe dá a certeza de pagar o preço mais baixo verificado por um produto autêntico."
+          "p": "Para ter a certeza de que recebe produtos genuínos com as etiquetas, os tamanhos e a certificação OEKO-TEX corretos, compre em lojas oficiais ou autorizadas, como a loja europeia da marca ou a Marmalade Co., ou em grossistas e cadeias estabelecidas. Em marketplaces como a Amazon, confirme quem é o vendedor e quais são as condições de devolução antes de encomendar. A Marmalade Co. oferece garantia de preço em produtos idênticos: se encontrar o mesmo produto autêntico mais barato noutra loja, igualam o preço."
         }
       ]
     },
@@ -227,7 +227,7 @@
     "faq": [
       {
         "q": "Onde posso comprar Fruit of the Loom mais barato em Portugal?",
-        "a_html": "A opção mais barata verificada para peças avulsas é a <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, a nossa própria loja e revendedor oficial Fruit of the Loom, com t-shirts desde 6,95 €, sweatshirts desde 16,95 € e hoodies desde 20,95 € com IVA, garantia de preço e preços de pack a partir de 3 peças. Envia da Dinamarca com DHL (6 € para ponto de recolha, grátis a partir de 80 €; 7 € ao domicílio) e entrega em Portugal em 2–3 dias úteis. Para grandes encomendas de peças lisas, grossistas como a Wordans ou a Ntextil podem ser competitivos."
+        "a_html": "Na <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, a nossa própria loja, uma t-shirt avulsa custa desde 6,95 €, uma sweatshirt desde 16,95 € e uma hoodie desde 20,95 € com IVA; no pack de 10, a t-shirt fica a 4,10 €. Outras lojas podem ser mais baratas em artigos específicos, por isso compare o total com o envio. Envia da Dinamarca com DHL (6 € para ponto de recolha, grátis a partir de 80 €; 7 € ao domicílio) e entrega em Portugal em 2–3 dias úteis. Para grandes encomendas de peças lisas, grossistas como a Wordans ou a Ntextil podem ser competitivos."
       },
       {
         "q": "A Fruit of the Loom tem boa qualidade?",
@@ -243,7 +243,7 @@
       },
       {
         "q": "Fruit of the Loom ou Gildan — qual é melhor?",
-        "a_html": "Ambas fazem básicos com boa relação qualidade-preço para estampar e para o dia a dia. A Heavy Cotton 5000 da Gildan é um pouco mais pesada e quadrada, enquanto as t-shirts Valueweight e Iconic da Fruit of the Loom têm um toque ligeiramente mais macio e um corte mais europeu; as sweats Classic das duas marcas são misturas semelhantes de 280 g/m². Na Europa, a Fruit of the Loom está mais disponível e muitas vezes é mais barata por peça — na Marmalade Co. uma t-shirt custa desde 6,95 € e uma hoodie desde 20,95 €."
+        "a_html": "Ambas fazem básicos com boa relação qualidade-preço para estampar e para o dia a dia. A Heavy Cotton 5000 da Gildan é um pouco mais pesada e quadrada, enquanto as t-shirts Valueweight e Iconic da Fruit of the Loom têm um toque ligeiramente mais macio e um corte mais europeu; as sweats Classic das duas marcas são misturas semelhantes de 280 g/m². Na Europa, a Fruit of the Loom está mais disponível — na Marmalade Co. uma t-shirt custa desde 6,95 € e uma hoodie desde 20,95 €."
       },
       {
         "q": "Posso mandar estampar roupa Fruit of the Loom?",
