@@ -13,7 +13,7 @@ Placeholders allowed inside any *_html / body_html / a_html / p_html string:
     {{SHOP}}                      -> marmaladeco.com front page with UTM (utm_content=inline)
     {{SHOP:/collections/x}}       -> marmaladeco.com/collections/x with UTM (utm_content=inline)
     {{SHOP|Label}} / {{SHOP:/path|Label}} -> full <a> tag (rel="nofollow sponsored") with that label
-    {{CTA|Lead text|Button text}} -> highlighted CTA box linking to marmaladeco.com front page
+    {{CTA|Lead text|Button text}} -> highlighted CTA box linking to the page's product (PAGE_TARGET)
     {{CTA:/path|Lead text|Button text}} -> same, deep link
     {{LINK:article-key|Anchor text}}    -> internal link to the localized article with that key
 """
@@ -105,6 +105,22 @@ def map_path(lang, path):
     else:
         UNMAPPED.add(f"[{lang}] {base}"); new = "/collections/fruit-of-the-loom"
     return new + ("?" + q if q else "")
+
+# article key -> shop page for buttons without their own path (article CTA and the mobile button).
+# Broad guides (cheapest, deals, size guide ...) are left out on purpose and show the whole brand collection.
+_T, _H = "/products/fruit-of-the-loom-t-shirt", "/products/fruit-of-the-loom-hoodie"
+PAGE_TARGET = {
+ **dict.fromkeys(["t-shirts", "cheap-tshirts", "bulk-tshirts", "blank-t-shirts", "price-per-100", "event-t-shirts", "vs-gildan"], _T),
+ **dict.fromkeys(["hoodies", "cheap-hoodies", "bulk-hoodies", "custom-hoodies-cheap", "team-hoodies"], _H),
+ "long-sleeve": "/products/fruit-of-the-loom-langaermet-t-shirt", "polo-shirts": "/products/fruit-of-the-loom-original-poloshirt",
+ "sweatshirts": "/products/fruit-of-the-loom-crewneck-sweatshirt", "sweatpants": "/products/fruit-of-the-loom-sweatpants-med-elastik",
+ "shorts-summer": "/products/fruit-of-the-loom-shorts", "tracksuit": "/collections/joggingsaet-herre-fruit-of-the-loom",
+ "kids": "/collections/born", "underwear": "/collections/undertoej-herre",
+ "home": "/", "404": "/",
+}
+
+def page_target():
+    return PAGE_TARGET.get(CURRENT_PAGE[0], "/collections/fruit-of-the-loom")
 
 def shop_url(lang, path="/", content="inline", raw=False):
     path = path if path.startswith("/") else "/" + path
@@ -259,7 +275,7 @@ def expand(text, lang, site, articles_by_key, ctx):
         text = text.replace("{{CALCULATOR}}", calculator_html(lang, site)); ctx["needs_calc"] = True
 
     def cta(m):
-        path = m.group(1) or "/"
+        path = m.group(1) or page_target()
         lead, btn = m.group(2), m.group(3)
         return (f'<div class="article-cta"><p>{lead}</p>'
                 f'<a href="{shop_url(lang, path, "article-cta")}" rel="nofollow sponsored" '
@@ -620,7 +636,7 @@ def footer_html(site, languages, target_fn, lang):
     <div class="footer-copy">© {TODAY[:4]} fruitotl.com — {esc(ui['footer_tagline'])} {esc(ui['not_affiliated'])}</div>
   </div>
 </footer>
-<div class="mobile-cta"><a href="{shop_url(lang, '/', 'mobile-sticky-cta')}" rel="nofollow sponsored" target="_blank">{esc(ui['mobile_cta'])} →</a></div>
+<div class="mobile-cta"><a href="{shop_url(lang, page_target(), 'mobile-sticky-cta')}" rel="nofollow sponsored" target="_blank">{esc(ui['mobile_cta'])} →</a></div>
 """
 
 def quick_answer(site, text):
