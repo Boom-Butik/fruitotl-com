@@ -18,6 +18,7 @@ Placeholders allowed inside any *_html / body_html / a_html / p_html string:
     {{LINK:article-key|Anchor text}}    -> internal link to the localized article with that key
 """
 import json, os, re, sys, html, shutil, datetime
+from collections import Counter
 from decimal import Decimal, ROUND_HALF_UP
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -953,6 +954,22 @@ def validate(site, articles, ctx):
         if len(a.get("description","")) > 165: ctx["warnings"].append(f"[{lang}] {a.get('key')}: description > 165 chars")
 
 # ---------------------------------------------------------------- main
+def number_placements(page):
+    """Distinguish repeated shop links in document order, preserving singletons."""
+    pattern = re.compile(r'(<a\s[^>]*?href="[^"]*?utm_content=)([^&"]+)')
+    totals = Counter(m[2] for m in pattern.finditer(page))
+    seen = Counter()
+
+    def numbered(match):
+        label = match[2]
+        seen[label] += 1
+        if totals[label] == 1:
+            return match[0]
+        return f"{match[0]}-{seen[label]}"
+
+    return pattern.sub(numbered, page)
+
+
 def main():
     ctx = {"errors": [], "warnings": []}
     languages = read_json(os.path.join(CONTENT, "languages.json"))
@@ -995,6 +1012,9 @@ def main():
         for a in arts:
             CURRENT_PAGE[0] = a["key"]
             pages[f"{prefix}{a['slug']}.html"] = build_article(site, langs, a, abk, all_sites, ctx)
+            if a["key"] in {"bulk-hoodies", "custom-hoodies-cheap"}:
+                path = f"{prefix}{a['slug']}.html"
+                pages[path] = number_placements(pages[path])
             per = {x["lang"]: page_url(x, all_sites[x["lang"]]["articles_by_key"][a["key"]]["slug"]) for x in langs if a["key"] in all_sites[x["lang"]]["articles_by_key"]}
             urls.append((page_url(site, a["slug"]), a["date_modified"], "0.8", "monthly", alternates_for(langs, per)))
     en = all_sites["en"]["site"]
