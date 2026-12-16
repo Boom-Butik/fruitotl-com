@@ -80,6 +80,7 @@ SV_PATH_MAP = {
  "/products/fruit-of-the-loom-tank-top-herre":"/products/fruit-of-the-loom-tank-top-herr",
  "/products/fruit-of-the-loom-tank-top-kvinde":"/products/fruit-of-the-loom-tank-top-dam",
  "/products/fruit-of-the-loom-original-poloshirt":"/products/fruit-of-the-loom-original-poloshirt-herr",
+ "/products/fruit-of-the-loom-langaermet-polo":"/products/fruit-of-the-loom-langarmad-polo",
  "/products/fruit-of-the-loom-shorts":"/products/fruit-of-the-loom-shorts",
  "/products/fruit-of-the-loom-crewneck-sweatshirt":"/products/fruit-of-the-loom-crewneck-sweatshirt",
  "/products/fruit-of-the-loom-sweatpants-med-elastik":"/products/fruit-of-the-loom-sweatpants-med-elastik",
