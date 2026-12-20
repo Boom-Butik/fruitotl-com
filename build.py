@@ -19,7 +19,7 @@ Placeholders allowed inside any *_html / body_html / a_html / p_html string:
 """
 import json, os, re, sys, html, shutil, datetime
 from collections import Counter
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal, ROUND_DOWN, ROUND_HALF_UP
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content")
@@ -197,10 +197,18 @@ def read_page(path, lang):
         amounts[f"ship{size}"] = delivered
         amounts[f"shipEach{size}"] = delivered / size
 
-    amounts["budget80"] = 80 - amounts["ship10"]
+
+    amounts["pickup10"] = amounts["ship10"] - ten
+    for budget in (80, 100, 120):
+        remaining = budget - amounts["ship10"]
+        if remaining < 0 and f"TEE:budget{budget}" in raw:
+            raise ValueError(f"Printing budget exceeded in {path}")
+        amounts[f"budget{budget}"] = remaining
+        # A per-person spending limit must never exceed the total budget.
+        amounts[f"budget{budget}Each"] = (remaining / 10).quantize(Decimal("0.01"), rounding=ROUND_DOWN)
 
     def amount(match):
-        key = match[1]
+        key = match[1].removesuffix(":compact")
         if re.fullmatch(r"(hundred|each100)\+\d+", key):
             # Decoration quote for the entire run, before rounding per shirt.
             total = ten * 10 + Decimal(key.split("+")[1])
@@ -208,7 +216,8 @@ def read_page(path, lang):
         else:
             value = amounts[key]
         number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
-        if (lang == "sv" or key.startswith(("hundred", "fifty"))) and number.endswith(".00"):
+        compact = lang == "sv" or key.startswith(("hundred", "fifty")) or match[1].endswith(":compact")
+        if compact and number.endswith(".00"):
             number = number[:-3]
         return number if lang == "en" else number.replace(".", ",")
 
