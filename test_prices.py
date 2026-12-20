@@ -1,0 +1,36 @@
+"""Price examples in copy must follow the same pack data as the calculator."""
+import unittest
+from unittest.mock import patch
+
+import build
+
+
+class PriceExamples(unittest.TestCase):
+    def render(self, text, lang="en", ten=40.95):
+        prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 80,
+                  "products": [
+                      {"id": "t-shirt", "price": 7, "packs": {"5": 20, "10": ten}},
+                      {"id": "v-neck", "packs": {"5": 21, "10": 36}},
+                      {"id": "polo", "packs": {"10": 60}},
+                      {"id": "hoodie", "packs": {"10": 120}}]}
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"faq": [{"a": text}]}):
+            return build.read_page("example.json", lang)["faq"][0]["a"]
+
+    def test_round_only_after_calculating_totals(self):
+        text = "{{TEE:each10}} {{TEE:hundred}} {{TEE:hundred+200}} {{TEE:each100+200}}"
+        self.assertEqual(self.render(text), "4.10 409.50 609.50 6.10")
+        self.assertEqual(self.render(text, "de", 30), "3,00 300 500 5,00")
+
+    def test_shipping_and_budget(self):
+        text = "{{TEE:ship5}} {{TEE:ship10}} {{TEE:shipEach10}} {{TEE:budget80}}"
+        self.assertEqual(self.render(text), "26.00 46.95 4.70 33.05")
+        self.assertEqual(self.render(text, ten=80), "26.00 80.00 8.00 0.00")
+
+    def test_workwear_and_savings(self):
+        text = "{{TEE:twenty}} {{TEE:team}} {{TEE:employee}} {{TEE:save5}} {{TEE:save10}}"
+        self.assertEqual(self.render(text, ten=30), "60.00 240.00 24.00 15.00 40.00")
+
+    def test_unknown_amount_stops_build(self):
+        with self.assertRaises(KeyError):
+            self.render("{{TEE:missing}}")

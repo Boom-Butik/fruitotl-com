@@ -170,6 +170,50 @@ def load_prices(lang="en"):
         _PRICES[fn] = read_json(pp) if os.path.exists(pp) else {}
     return _PRICES[fn]
 
+def read_page(path, lang):
+    """Expand round-neck pack amounts before rendering text, cards and JSON-LD."""
+    page = read_json(path)
+    raw = json.dumps(page, ensure_ascii=False)
+    if "{{TEE:" not in raw:
+        return page
+    prices = load_prices(lang)
+    if prices["currency"] != "EUR":
+        raise ValueError(f"Euro pack example in {path}")
+    tee = next(p for p in prices["products"] if p["id"] == "t-shirt")
+    five, ten = (Decimal(str(tee["packs"][n])) for n in ("5", "10"))
+    single = Decimal(str(tee["price"]))
+    amounts = {"five": five, "ten": ten, "each5": five / 5, "each10": ten / 10,
+               "fifty": ten * 5, "hundred": ten * 10, "twoFifty": ten * 25,
+               "save5": single * 5 - five, "save10": single * 10 - ten}
+    if "{{TEE:team}}" in raw or "{{TEE:employee}}" in raw:
+        # Two tees, one polo and one hoodie for each of ten people.
+        team = ten * 2 + sum(Decimal(str(next(p for p in prices["products"]
+                                              if p["id"] == item)["packs"]["10"]))
+                             for item in ("polo", "hoodie"))
+        amounts.update(team=team, employee=team / 10)
+    amounts["twenty"] = ten * 2
+    for size, pack in [(5, five), (10, ten)]:
+        delivered = pack + Decimal(str(ship_cost(prices, pack)))
+        amounts[f"ship{size}"] = delivered
+        amounts[f"shipEach{size}"] = delivered / size
+
+    amounts["budget80"] = 80 - amounts["ship10"]
+
+    def amount(match):
+        key = match[1]
+        if re.fullmatch(r"(hundred|each100)\+\d+", key):
+            # Decoration quote for the entire run, before rounding per shirt.
+            total = ten * 10 + Decimal(key.split("+")[1])
+            value = total if key.startswith("hundred") else total / 100
+        else:
+            value = amounts[key]
+        number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+        if key.startswith(("hundred", "fifty")) and number.endswith(".00"):
+            number = number[:-3]
+        return number if lang == "en" else number.replace(".", ",")
+
+    return json.loads(re.sub(r"\{\{TEE:([^}]+)\}\}", amount, raw))
+
 def ship_cost(P, subtotal):
     """cheapest standard delivery: pickup point / ombud (free from free_shipping_from)"""
     if P.get("free_shipping_from") and subtotal >= P["free_shipping_from"]: return 0.0
@@ -979,12 +1023,12 @@ def main():
                  or print(f"skip  language '{L['lang']}' has no site.json yet")]
     for L in languages:
         d = os.path.join(CONTENT, L["lang"])
-        site = read_json(os.path.join(d, "site.json"))
+        site = read_page(os.path.join(d, "site.json"), L["lang"])
         for k, v in L.items(): site.setdefault(k, v)
         arts = []
         adir = os.path.join(d, "articles")
         for fn in sorted(os.listdir(adir)) if os.path.isdir(adir) else []:
-            if fn.endswith(".json"): arts.append(read_json(os.path.join(adir, fn)))
+            if fn.endswith(".json"): arts.append(read_page(os.path.join(adir, fn), L["lang"]))
         if not arts:
             print(f"skip  language '{L['lang']}' has no articles yet"); continue
         validate(site, arts, ctx)
@@ -1012,7 +1056,29 @@ def main():
         for a in arts:
             CURRENT_PAGE[0] = a["key"]
             pages[f"{prefix}{a['slug']}.html"] = build_article(site, langs, a, abk, all_sites, ctx)
-            if a["key"] in {"bulk-hoodies", "custom-hoodies-cheap"}:
+            # Keep unchanged guides on their existing campaign labels.
+            numbered = {"bulk-hoodies", "custom-hoodies-cheap"}
+            if site["lang"] != "sv":
+                numbered.update({
+                    "blank-t-shirts",
+                    "bulk-tshirts",
+                    "cheap-tshirts",
+                    "cheapest",
+                    "deals",
+                    "event-t-shirts",
+                    "price-per-100",
+                    "shorts-summer",
+                    "t-shirts",
+                    "vs-gildan",
+                    "where-to-buy",
+                    "wholesale",
+                    "workwear",
+                })
+                if site["lang"] in {'it', 'de', 'nl', 'fi', 'fr'}:
+                    numbered.add("quality")
+                if site["lang"] in {'es', 'it', 'pl', 'fi', 'fr', 'pt'}:
+                    numbered.add("printing")
+            if a["key"] in numbered:
                 path = f"{prefix}{a['slug']}.html"
                 pages[path] = number_placements(pages[path])
             per = {x["lang"]: page_url(x, all_sites[x["lang"]]["articles_by_key"][a["key"]]["slug"]) for x in langs if a["key"] in all_sites[x["lang"]]["articles_by_key"]}
