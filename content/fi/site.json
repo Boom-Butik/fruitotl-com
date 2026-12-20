@@ -81,7 +81,7 @@
     "intro_html": "<p>Etsitkö Fruit of the Loom t-paitoja, huppareita, collegepaitoja tai collegehousuja Suomesta? Olet oikeassa paikassa. Ylläpidämme jatkuvasti päivitettävää listaa jälleenmyyjistä, jotka oikeasti myyvät merkkiä Suomeen — brändin omasta EU-verkkokaupasta ja isoista markkinapaikoista suomalaisiin verkkokauppoihin ja mainostekstiilien painotaloihin — jotta voit vertailla hinnat ja toimitusehdot yhdessä paikassa.</p><p>Jos haluat hintatakuun ja nopean toimituksen, suosittelemme omaa kauppaamme: Marmalade Co. osoitteessa <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: virallinen Fruit of the Loom -jälleenmyyjä, jolla on hintatakuu, eurohinnat sis. alv, DHL-toimitus noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin, kotiinkuljetus 7 €) ja toimitusaika Suomeen 2–3 arkipäivää.</p><p>Alta löydät jokaisen jälleenmyyjän suositusjärjestyksessä lyhyen huomion kera siitä, mihin kukin sopii parhaiten — olipa kyse yhdestä hupparista, t-paitanipusta tai 200 painamattomasta paidasta painatusta varten.</p>",
     "top_pick": {
       "h3": "Oma kauppamme: Marmalade Co.",
-      "p_html": "Tämän sivuston julkaiseva virallinen verkkojälleenmyyjä: t-paidat alk. 6,95 €, hupparit alk. 20,95 € ja hintatakuu samoille tuotteille. Ostaa suoraan Fruit of the Loomin tehtaalta Marokosta, lähettää DHL:llä (noutopisteeseen 6 €, ilmainen yli 80 € tilauksiin; kotiinkuljetus 7 €) ja toimittaa Suomeen 2–3 arkipäivässä. Pakettihinnat 3, 5 ja 10 kappaleelle — esimerkiksi 5 t-paitaa 22,95 € ja 10 t-paitaa 40,95 € — tekevät kaupasta suositun niin seuroille, kouluille ja pienyrityksille kuin yksityisille ostajillekin.",
+      "p_html": "Tämän sivuston julkaiseva virallinen verkkojälleenmyyjä: t-paidat alk. 6,95 €, hupparit alk. 20,95 € ja hintatakuu samoille tuotteille. Ostaa suoraan Fruit of the Loomin tehtaalta Marokosta, lähettää DHL:llä (noutopisteeseen 6 €, ilmainen yli 80 € tilauksiin; kotiinkuljetus 7 €) ja toimittaa Suomeen 2–3 arkipäivässä. Pakettihinnat 3, 5 ja 10 kappaleelle — esimerkiksi 5 t-paitaa {{TEE:five}} € ja 10 t-paitaa {{TEE:ten}} € — tekevät kaupasta suositun niin seuroille, kouluille ja pienyrityksille kuin yksityisille ostajillekin.",
       "btn": "Siirry Marmalade Co.:lle"
     },
     "retailers": [
@@ -196,7 +196,7 @@
       "sections": [
         {
           "h3": "Fruit of the Loom t-paidat (kappalehinta)",
-          "p": "Klassinen Fruit of the Loom t-paita maksaa suomalaisissa verkkokaupoissa suunnilleen 6–15 € mallista (Valueweight, Original, Heavy Cotton tai Iconic) ja ostopaikasta riippuen. Omassa kaupassamme Marmalade Co.:lla unisex-t-paita maksaa 15 värissä ja ko’oissa XS–XXXL <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> — ja pakettihinnoin 3 kpl 14,95 €, 5 kpl 22,95 € (4,59 €/kpl) ja 10 kpl 40,95 € (4,10 €/kpl). Pitkähihaiset t-paidat alk. 9,95 €, v-aukkoiset 6,95 € ja topit 5,95 €."
+          "p": "Klassinen Fruit of the Loom t-paita maksaa suomalaisissa verkkokaupoissa suunnilleen 6–15 € mallista (Valueweight, Original, Heavy Cotton tai Iconic) ja ostopaikasta riippuen. Omassa kaupassamme Marmalade Co.:lla unisex-t-paita maksaa 15 värissä ja ko’oissa XS–XXXL <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> — ja pakettihinnoin 3 kpl 14,95 €, 5 kpl {{TEE:five}} € ({{TEE:each5}} €/kpl) ja 10 kpl {{TEE:ten}} € ({{TEE:each10}} €/kpl). Pitkähihaiset t-paidat alk. 9,95 €, v-aukkoiset 6,95 € ja topit 5,95 €."
         },
         {
           "h3": "Fruit of the Loom hupparit ja collegepaidat",
@@ -243,7 +243,7 @@
     "faq": [
       {
         "q": "Mistä Fruit of the Loomia saa halvimmalla Suomessa?",
-        "a_html": "Omassa kaupassamme <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>:lla yksittäinen t-paita maksaa alk. 6,95 €, collegepaita alk. 16,95 € ja huppari alk. 20,95 € sis. alv; 10 kappaleen paketissa t-paita maksaa 4,10 €. Muut kaupat voivat olla halvempia yksittäisissä tuotteissa, joten vertaa kokonaishintaa toimituskuluineen. Kauppamme lähettää Tanskasta DHL:llä noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin, kotiinkuljetus 7 €) ja toimittaa Suomeen 2–3 arkipäivässä. Isoihin painamattomien vaatteiden eriin painotalot kuten Kuusnelonen tai Tekstiilitukku voivat olla kilpailukykyisiä."
+        "a_html": "Omassa kaupassamme <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>:lla yksittäinen t-paita maksaa alk. 6,95 €, collegepaita alk. 16,95 € ja huppari alk. 20,95 € sis. alv; 10 kappaleen paketissa t-paita maksaa {{TEE:each10}} €. Muut kaupat voivat olla halvempia yksittäisissä tuotteissa, joten vertaa kokonaishintaa toimituskuluineen. Kauppamme lähettää Tanskasta DHL:llä noutopisteeseen 6 € (ilmainen yli 80 € tilauksiin, kotiinkuljetus 7 €) ja toimittaa Suomeen 2–3 arkipäivässä. Isoihin painamattomien vaatteiden eriin painotalot kuten Kuusnelonen tai Tekstiilitukku voivat olla kilpailukykyisiä."
       },
       {
         "q": "Onko Fruit of the Loom laadukas?",
@@ -251,7 +251,7 @@
       },
       {
         "q": "Mitä Fruit of the Loom t-paidat maksavat?",
-        "a_html": "Suomessa Fruit of the Loom t-paita maksaa tyypillisesti 6–15 € mallista ja jälleenmyyjästä riippuen. Marmalade Co.:lla unisex-t-paita maksaa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> 15 värissä (XS–XXXL), ja pakettihinnoin 5 kpl maksaa 22,95 € (4,59 €/kpl) ja 10 kpl 40,95 € (4,10 €/kpl). Pitkähihaiset alk. 9,95 €, v-aukkoiset 6,95 € ja topit 5,95 €. Amazon.de:n monipakkaukset voivat olla kappalehinnaltaan halvempia, mutta rajoittavat yleensä väri- ja kokovalintaa."
+        "a_html": "Suomessa Fruit of the Loom t-paita maksaa tyypillisesti 6–15 € mallista ja jälleenmyyjästä riippuen. Marmalade Co.:lla unisex-t-paita maksaa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">alk. 6,95 €</a> 15 värissä (XS–XXXL), ja pakettihinnoin 5 kpl maksaa {{TEE:five}} € ({{TEE:each5}} €/kpl) ja 10 kpl {{TEE:ten}} € ({{TEE:each10}} €/kpl). Pitkähihaiset alk. 9,95 €, v-aukkoiset 6,95 € ja topit 5,95 €. Amazon.de:n monipakkaukset voivat olla kappalehinnaltaan halvempia, mutta rajoittavat yleensä väri- ja kokovalintaa."
       },
       {
         "q": "Kauanko toimitus Suomeen kestää?",
