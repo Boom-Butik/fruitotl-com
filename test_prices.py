@@ -38,6 +38,24 @@ class PriceExamples(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.render(text, "sv")
 
+    def test_swedish_examples_follow_pack_prices(self):
+        text = ("{{TEE:pickup5}} {{TEE:shipEach5}} {{TEE:pickup10}} "
+                "{{TEE:hundred+2895}} {{TEE:each100+2895}} {{TEE:employee}}")
+        self.assertEqual(self.render(text, "sv", 79, "SEK"), "6 5,20 6 3685 36,85 33,80")
+        self.assertEqual(self.render(text, "sv", 80, "SEK"), "6 5,20 0 3695 36,95 34")
+
+    def test_printing_examples(self):
+        text = ("{{TEE:ten:compact}} {{TEE:pickup10:compact}} {{TEE:ship10:compact}} "
+                "{{TEE:budget100:compact}} {{TEE:budget100Each}} "
+                "{{TEE:budget120:compact}} {{TEE:budget120Each}}")
+        self.assertEqual(self.render(text, ten=30), "30 6 36 64 6.40 84 8.40")
+        self.assertEqual(self.render(text, "nl"), "40,95 6 46,95 53,05 5,30 73,05 7,30")
+        self.assertEqual(self.render(text, ten=80), "80 0 80 20 2.00 40 4.00")
+        with self.assertRaises(ValueError):
+            self.render(text, ten=101)
+        with self.assertRaises(ValueError):
+            self.render("{{TEE:budget80}}", ten=75)
+
     def test_unknown_amount_stops_build(self):
         with self.assertRaises(KeyError):
             self.render("{{TEE:missing}}")
