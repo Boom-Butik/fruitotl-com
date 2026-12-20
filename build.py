@@ -177,8 +177,8 @@ def read_page(path, lang):
     if "{{TEE:" not in raw:
         return page
     prices = load_prices(lang)
-    if prices["currency"] != "EUR":
-        raise ValueError(f"Euro pack example in {path}")
+    if prices["currency"] != ("SEK" if lang == "sv" else "EUR"):
+        raise ValueError(f"Wrong currency for pack example in {path}")
     tee = next(p for p in prices["products"] if p["id"] == "t-shirt")
     five, ten = (Decimal(str(tee["packs"][n])) for n in ("5", "10"))
     single = Decimal(str(tee["price"]))
@@ -208,7 +208,7 @@ def read_page(path, lang):
         else:
             value = amounts[key]
         number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
-        if key.startswith(("hundred", "fifty")) and number.endswith(".00"):
+        if (lang == "sv" or key.startswith(("hundred", "fifty"))) and number.endswith(".00"):
             number = number[:-3]
         return number if lang == "en" else number.replace(".", ",")
 
@@ -1057,14 +1057,13 @@ def main():
             CURRENT_PAGE[0] = a["key"]
             pages[f"{prefix}{a['slug']}.html"] = build_article(site, langs, a, abk, all_sites, ctx)
             # Keep unchanged guides on their existing campaign labels.
-            numbered = {"bulk-hoodies", "custom-hoodies-cheap"}
+            numbered = {"bulk-hoodies", "custom-hoodies-cheap", "deals"}
             if site["lang"] != "sv":
                 numbered.update({
                     "blank-t-shirts",
                     "bulk-tshirts",
                     "cheap-tshirts",
                     "cheapest",
-                    "deals",
                     "event-t-shirts",
                     "price-per-100",
                     "shorts-summer",

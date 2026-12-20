@@ -6,8 +6,8 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
-    def render(self, text, lang="en", ten=40.95):
-        prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 80,
+    def render(self, text, lang="en", ten=40.95, currency="EUR"):
+        prices = {"currency": currency, "shipping": 6, "free_shipping_from": 80,
                   "products": [
                       {"id": "t-shirt", "price": 7, "packs": {"5": 20, "10": ten}},
                       {"id": "v-neck", "packs": {"5": 21, "10": 36}},
@@ -30,6 +30,13 @@ class PriceExamples(unittest.TestCase):
     def test_workwear_and_savings(self):
         text = "{{TEE:twenty}} {{TEE:team}} {{TEE:employee}} {{TEE:save5}} {{TEE:save10}}"
         self.assertEqual(self.render(text, ten=30), "60.00 240.00 24.00 15.00 40.00")
+
+    def test_swedish_shipping_threshold(self):
+        text = "{{TEE:ten}} {{TEE:each10}} {{TEE:ship10}} {{TEE:shipEach10}}"
+        self.assertEqual(self.render(text, "sv", 79, "SEK"), "79 7,90 85 8,50")
+        self.assertEqual(self.render(text, "sv", 80, "SEK"), "80 8 80 8")
+        with self.assertRaises(ValueError):
+            self.render(text, "sv")
 
     def test_unknown_amount_stops_build(self):
         with self.assertRaises(KeyError):
