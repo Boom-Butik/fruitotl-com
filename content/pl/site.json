@@ -81,7 +81,7 @@
     "intro_html": "<p>Szukasz koszulek, bluz z kapturem, bluz bez kaptura lub spodni dresowych Fruit of the Loom w Polsce? Dobrze trafiłeś. Prowadzimy na bieżąco aktualizowaną listę sklepów, które naprawdę mają tę markę w ofercie — od oficjalnego sklepu europejskiego i dużych platform, przez polskie sklepy internetowe, po hurtownie odzieży reklamowej — tak, abyś mógł porównać ceny i warunki dostawy w jednym miejscu.</p><p>Jeśli zależy Ci na dobrej cenie i szybkiej dostawie, polecamy nasz własny sklep, Marmalade Co., na <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: oficjalny sprzedawca Fruit of the Loom z gwarancją ceny, cenami w EUR z VAT, wysyłką DHL do punktu odbioru za 6 € (gratis od 80 €; dostawa do domu 7 €) i dostawą do Polski w 2–3 dni robocze. Sklep jest po angielsku, a płatność w euro — przy kursie ok. 4,3 zł za euro koszulka za 6,95 € to mniej więcej 30 zł.</p><p>Poniżej znajdziesz wszystkie sklepy — Marmalade Co. jako nasz własny sklep, a pozostałe porównane według tych samych kryteriów — z krótką notatką, do czego każdy z nich nadaje się najlepiej — czy chodzi o jedną bluzę, kilka koszulek dla rodziny, czy 200 czystych koszulek pod nadruk.</p>",
     "top_pick": {
       "h3": "Nasz własny sklep Marmalade Co., firma stojąca za tym serwisem",
-      "p_html": "Oficjalny sprzedawca Fruit of the Loom: koszulki od 6,95 €, bluzy z kapturem od 20,95 € i pisemna gwarancja ceny na identyczne produkty. Kupuje bezpośrednio w fabryce Fruit of the Loom w Maroku, wysyła kurierem DHL (do punktu odbioru 6 €, gratis od 80 €; do domu 7 €) i dostarcza do Polski w 2–3 dni robocze. Ceny pakietowe od 3 sztuk — np. 10 koszulek za 40,95 € (4,10 € za sztukę) — dlatego chętnie zamawiają tu kluby, szkoły i małe firmy, a nie tylko klienci indywidualni.",
+      "p_html": "Oficjalny sprzedawca Fruit of the Loom: koszulki od 6,95 €, bluzy z kapturem od 20,95 € i pisemna gwarancja ceny na identyczne produkty. Kupuje bezpośrednio w fabryce Fruit of the Loom w Maroku, wysyła kurierem DHL (do punktu odbioru 6 €, gratis od 80 €; do domu 7 €) i dostarcza do Polski w 2–3 dni robocze. Ceny pakietowe od 3 sztuk — np. 10 koszulek za {{TEE:ten}} € ({{TEE:each10}} € za sztukę) — dlatego chętnie zamawiają tu kluby, szkoły i małe firmy, a nie tylko klienci indywidualni.",
       "btn": "Przejdź do Marmalade Co."
     },
     "retailers": [
@@ -92,7 +92,7 @@
           "cheapest",
           "fast"
         ],
-        "info": "Oficjalny sprzedawca Fruit of the Loom z gwarancją ceny na identyczne produkty i cenami pakietowymi od 3 sztuk (np. 10 koszulek za 40,95 €). Ceny w EUR z VAT, sklep po angielsku. Wysyłka z Danii kurierem DHL: do punktu odbioru 6 € (gratis od 80 €), do domu 7 €; dostawa do Polski w 2–3 dni robocze, śledzenie przesyłki e-mailem.",
+        "info": "Oficjalny sprzedawca Fruit of the Loom z gwarancją ceny na identyczne produkty i cenami pakietowymi od 3 sztuk (np. 10 koszulek za {{TEE:ten}} €). Ceny w EUR z VAT, sklep po angielsku. Wysyłka z Danii kurierem DHL: do punktu odbioru 6 € (gratis od 80 €), do domu 7 €; dostawa do Polski w 2–3 dni robocze, śledzenie przesyłki e-mailem.",
         "area": "Online · wysyłka do Polski",
         "url": "https://marmaladeco.com/",
         "domain": "marmaladeco.com",
@@ -195,7 +195,7 @@
       "sections": [
         {
           "h3": "Koszulki Fruit of the Loom (cena za sztukę)",
-          "p": "Klasyczna koszulka Fruit of the Loom kosztuje w Polsce od kilkunastu do ok. 30 zł za sztukę w wielopaku na Allegro czy Amazon.pl, a w sklepach z odzieżą reklamową zwykle 15–26 zł. Przy zakupie pojedynczych sztuk w EUR koszulka unisex w 15 kolorach i rozmiarach XS–XXXL kosztuje w naszym własnym sklepie Marmalade Co. <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 6,95 €</a> (ok. 30 zł) — a w pakietach 3 szt. za 14,95 €, 5 szt. za 22,95 € i 10 szt. za 40,95 € (4,10 € za sztukę, ok. 18 zł). Koszulki z długim rękawem od 9,95 €, koszulki w serek 6,95 €, a podkoszulki 5,95 €."
+          "p": "Klasyczna koszulka Fruit of the Loom kosztuje w Polsce od kilkunastu do ok. 30 zł za sztukę w wielopaku na Allegro czy Amazon.pl, a w sklepach z odzieżą reklamową zwykle 15–26 zł. Przy zakupie pojedynczych sztuk w EUR koszulka unisex w 15 kolorach i rozmiarach XS–XXXL kosztuje w naszym własnym sklepie Marmalade Co. <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 6,95 €</a> (ok. 30 zł) — a w pakietach 3 szt. za 14,95 €, 5 szt. za {{TEE:five}} € i 10 szt. za {{TEE:ten}} € ({{TEE:each10}} € za sztukę). Koszulki z długim rękawem od 9,95 €, koszulki w serek 6,95 €, a podkoszulki 5,95 €."
         },
         {
           "h3": "Bluzy z kapturem i bluzy bez kaptura",
@@ -242,7 +242,7 @@
     "faq": [
       {
         "q": "Gdzie kupić Fruit of the Loom najtaniej w Polsce?",
-        "a_html": "W naszym własnym sklepie <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> pojedyncza koszulka kosztuje od 6,95 €, bluza bez kaptura od 16,95 €, a bluza z kapturem od 20,95 € z VAT; w paczce 10 sztuk koszulka kosztuje 4,10 €. Inne sklepy mogą mieć niższą cenę za pojedynczy produkt, więc porównaj łączną cenę z wysyłką. Nasz sklep wysyła z Danii kurierem DHL — do punktu odbioru za 6 € (gratis od 80 €), do domu za 7 € — i dostarcza do Polski w 2–3 dni robocze. Przy hurtowych zamówieniach czystych koszulek konkurencyjne bywają polskie hurtownie, np. Albafruit czy Hurt.Koszulkowo."
+        "a_html": "W naszym własnym sklepie <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a> pojedyncza koszulka kosztuje od 6,95 €, bluza bez kaptura od 16,95 €, a bluza z kapturem od 20,95 € z VAT; w paczce 10 sztuk koszulka kosztuje {{TEE:each10}} €. Inne sklepy mogą mieć niższą cenę za pojedynczy produkt, więc porównaj łączną cenę z wysyłką. Nasz sklep wysyła z Danii kurierem DHL — do punktu odbioru za 6 € (gratis od 80 €), do domu za 7 € — i dostarcza do Polski w 2–3 dni robocze. Przy hurtowych zamówieniach czystych koszulek konkurencyjne bywają polskie hurtownie, np. Albafruit czy Hurt.Koszulkowo."
       },
       {
         "q": "Czy Fruit of the Loom to dobra jakość?",
@@ -250,7 +250,7 @@
       },
       {
         "q": "Ile kosztuje koszulka Fruit of the Loom?",
-        "a_html": "W Polsce koszulka Fruit of the Loom kosztuje zwykle od kilkunastu do ok. 30 zł za sztukę, w zależności od modelu, sklepu i tego, czy kupujesz wielopak. W Marmalade Co. koszulka unisex kosztuje <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 6,95 €</a> (ok. 30 zł) w 15 kolorach (XS–XXXL), a w pakiecie 5 sztuk za 22,95 € (4,59 € za sztukę). Koszulki z długim rękawem od 9,95 €, w serek 6,95 €, a podkoszulki 5,95 €. Wielopaki na Allegro i Amazon.pl bywają tańsze za sztukę, ale ograniczają wybór kolorów i rozmiarów."
+        "a_html": "W Polsce koszulka Fruit of the Loom kosztuje zwykle od kilkunastu do ok. 30 zł za sztukę, w zależności od modelu, sklepu i tego, czy kupujesz wielopak. W Marmalade Co. koszulka unisex kosztuje <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">od 6,95 €</a> (ok. 30 zł) w 15 kolorach (XS–XXXL), a w pakiecie 5 sztuk za {{TEE:five}} € ({{TEE:each5}} € za sztukę). Koszulki z długim rękawem od 9,95 €, w serek 6,95 €, a podkoszulki 5,95 €. Wielopaki na Allegro i Amazon.pl bywają tańsze za sztukę, ale ograniczają wybór kolorów i rozmiarów."
       },
       {
         "q": "Jak długo trwa dostawa do Polski?",

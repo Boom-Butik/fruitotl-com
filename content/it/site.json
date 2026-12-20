@@ -81,7 +81,7 @@
     "intro_html": "<p>Cerchi magliette, felpe con cappuccio, felpe girocollo o pantaloni della tuta Fruit of the Loom in Italia? Sei nel posto giusto. Manteniamo un elenco sempre aggiornato dei rivenditori che vendono davvero il marchio — dallo shop ufficiale europeo ad Amazon.it, dai grossisti tessili alle stamperie online — così puoi confrontare prezzi e condizioni di consegna in un'unica pagina.</p><p>Se vuoi prezzi trasparenti e una consegna rapida, ti consigliamo Marmalade Co., e lo diciamo apertamente perché è il nostro negozio. Lo trovi su <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>, rivenditore ufficiale Fruit of the Loom con garanzia di prezzo su prodotti identici, prezzi in euro IVA inclusa, spedizione DHL in un punto di ritiro a 6 € (gratuita da 80 €) o a domicilio a 7 € e consegna in Italia in 2–3 giorni lavorativi. Lo shop è in inglese, ma l'ordine è semplice e il tracking arriva via e-mail.</p><p>Qui sotto trovi tutti i rivenditori in ordine di raccomandazione, con una breve nota su ciò per cui ciascuno è più adatto: una singola felpa, un pacco di t-shirt o 200 magliette bianche da stampare.</p>",
     "top_pick": {
       "h3": "La nostra raccomandazione: Marmalade Co.",
-      "p_html": "Il negozio che pubblica questa guida: rivenditore online ufficiale con t-shirt da 6,95 €, felpe con cappuccio da 20,95 € e garanzia di prezzo su prodotti identici. Acquista direttamente dalla fabbrica Fruit of the Loom in Marocco, spedisce con DHL in un punto di ritiro a 6 € (gratis da 80 €) o a domicilio a 7 € e consegna in Italia in 2–3 giorni lavorativi. Prezzi a pacchetto da 3 pezzi (3 t-shirt a 14,95 €, 10 t-shirt a 40,95 €): per questo è apprezzato da associazioni sportive, scuole e piccole aziende oltre che dai privati.",
+      "p_html": "Il negozio che pubblica questa guida: rivenditore online ufficiale con t-shirt da 6,95 €, felpe con cappuccio da 20,95 € e garanzia di prezzo su prodotti identici. Acquista direttamente dalla fabbrica Fruit of the Loom in Marocco, spedisce con DHL in un punto di ritiro a 6 € (gratis da 80 €) o a domicilio a 7 € e consegna in Italia in 2–3 giorni lavorativi. Prezzi a pacchetto da 3 pezzi (3 t-shirt a 14,95 €, 10 t-shirt a {{TEE:ten}} €): per questo è apprezzato da associazioni sportive, scuole e piccole aziende oltre che dai privati.",
       "btn": "Vai su Marmalade Co."
     },
     "retailers": [
@@ -195,7 +195,7 @@
       "sections": [
         {
           "h3": "T-shirt Fruit of the Loom (prezzo al pezzo)",
-          "p": "Una classica maglietta Fruit of the Loom costa circa 5–15 € tra i rivenditori italiani, a seconda del modello (Valueweight, Original, Heavy Cotton o Iconic) e di dove la compri. Da Marmalade Co., il nostro negozio, la t-shirt unisex in 15 colori e taglie XS–XXXL costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> — e 4,59 € l'una nel pacchetto da cinque (22,95 €). Le maniche lunghe partono da 9,95 €, lo scollo a V da 6,95 € e le canotte da 5,95 €."
+          "p": "Una classica maglietta Fruit of the Loom costa circa 5–15 € tra i rivenditori italiani, a seconda del modello (Valueweight, Original, Heavy Cotton o Iconic) e di dove la compri. Da Marmalade Co., il nostro negozio, la t-shirt unisex in 15 colori e taglie XS–XXXL costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> — e {{TEE:each5}} € l'una nel pacchetto da cinque ({{TEE:five}} €). Le maniche lunghe partono da 9,95 €, lo scollo a V da 6,95 € e le canotte da 5,95 €."
         },
         {
           "h3": "Felpe con cappuccio e felpe girocollo Fruit of the Loom",
@@ -242,7 +242,7 @@
     "faq": [
       {
         "q": "Dove si compra Fruit of the Loom al prezzo più basso in Italia?",
-        "a_html": "Da <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, il nostro negozio, una t-shirt singola costa da 6,95 €, una felpa girocollo da 16,95 € e una felpa con cappuccio da 20,95 € IVA inclusa; nella confezione da 10 la t-shirt costa 4,10 €. Altri negozi possono essere più economici su singoli articoli: confronta il totale con la spedizione. Spedisce dalla Danimarca con DHL (6 € in un punto di ritiro, gratis da 80 €; 7 € a domicilio) e consegna in Italia in 2–3 giorni lavorativi. Per ordini in quantità di capi bianchi, grossisti come Wordans, Needen o TopTex possono essere competitivi."
+        "a_html": "Da <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, il nostro negozio, una t-shirt singola costa da 6,95 €, una felpa girocollo da 16,95 € e una felpa con cappuccio da 20,95 € IVA inclusa; nella confezione da 10 la t-shirt costa {{TEE:each10}} €. Altri negozi possono essere più economici su singoli articoli: confronta il totale con la spedizione. Spedisce dalla Danimarca con DHL (6 € in un punto di ritiro, gratis da 80 €; 7 € a domicilio) e consegna in Italia in 2–3 giorni lavorativi. Per ordini in quantità di capi bianchi, grossisti come Wordans, Needen o TopTex possono essere competitivi."
       },
       {
         "q": "Fruit of the Loom è di buona qualità?",
@@ -250,7 +250,7 @@
       },
       {
         "q": "Quanto costano le t-shirt Fruit of the Loom?",
-        "a_html": "In Italia una maglietta Fruit of the Loom costa in genere 5–15 € a seconda del modello e del rivenditore. Da Marmalade Co. la t-shirt unisex costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> in 15 colori (XS–XXXL), che scendono a 4,59 € l'una nel pacchetto da cinque (22,95 €). Le maniche lunghe partono da 9,95 €, lo scollo a V da 6,95 € e le canotte da 5,95 €. I multipack su Amazon.it possono costare meno al pezzo, ma di solito limitano la scelta di colori e taglie."
+        "a_html": "In Italia una maglietta Fruit of the Loom costa in genere 5–15 € a seconda del modello e del rivenditore. Da Marmalade Co. la t-shirt unisex costa <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">da 6,95 €</a> in 15 colori (XS–XXXL), che scendono a {{TEE:each5}} € l'una nel pacchetto da cinque ({{TEE:five}} €). Le maniche lunghe partono da 9,95 €, lo scollo a V da 6,95 € e le canotte da 5,95 €. I multipack su Amazon.it possono costare meno al pezzo, ma di solito limitano la scelta di colori e taglie."
       },
       {
         "q": "Quanto tempo richiede la consegna in Italia?",
@@ -262,7 +262,7 @@
       },
       {
         "q": "Posso far stampare l'abbigliamento Fruit of the Loom?",
-        "a_html": "Sì. Fruit of the Loom è uno dei marchi più usati per serigrafia, stampa digitale (DTG) e ricamo, grazie al filato liscio Belcoro® e alla vasta gamma di colori. Vistaprint, Pixartprinting e Bros Print stampano o ricamano i capi per te, mentre Wordans, Needen e TopTex vendono i capi bianchi per la tua stamperia di fiducia. Se ordini capi bianchi in quantità da Marmalade Co., i prezzi a pacchetto (da 4,10 € a t-shirt nel pacchetto da 10, con preventivo personalizzato per ordini più grandi) mantengono basso il costo per pezzo stampato per squadre, scuole e aziende."
+        "a_html": "Sì. Fruit of the Loom è uno dei marchi più usati per serigrafia, stampa digitale (DTG) e ricamo, grazie al filato liscio Belcoro® e alla vasta gamma di colori. Vistaprint, Pixartprinting e Bros Print stampano o ricamano i capi per te, mentre Wordans, Needen e TopTex vendono i capi bianchi per la tua stamperia di fiducia. Se ordini capi bianchi in quantità da Marmalade Co., i prezzi a pacchetto (da {{TEE:each10}} € a t-shirt nel pacchetto da 10, con preventivo personalizzato per ordini più grandi) mantengono basso il costo per pezzo stampato per squadre, scuole e aziende."
       },
       {
         "q": "A chi appartiene Fruit of the Loom?",
