@@ -10,9 +10,9 @@ Packs = the fixed pack prices (3/5/10 pcs) shown in the product page's quantity 
 "3 st., 149,00 kr"). Since Oct 2026 the shops use fixed pack prices, not percentage discounts.
 Shipping rules (shipping = pickup point/ombud, free_shipping_from, home_delivery) are shop-wide settings kept in each
 file; re-check them by hand on the shop's shipping policy if they change.
-Never fails the pipeline: a product whose page can't be parsed keeps its old price and is reported.
+Incomplete price data stops the refresh before any price file is written.
 """
-import os, re, json, glob, html, datetime, urllib.request
+import math, os, re, json, glob, html, datetime, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
 
@@ -75,24 +75,47 @@ def fetch(shop, path, cur):
             except ValueError: pass
     return (min(prices) if prices else None), packs, xxxl_price(page)
 
-for P in sorted(glob.glob(os.path.join(ROOT, "content", "prices*.json"))):
-    data = json.load(open(P))
-    shop, cur = data.get("shop", "https://marmaladeco.com"), data.get("currency", "EUR")
-    changes, failed = [], []
-    for pr in data["products"]:
-        try: new, packs, big = fetch(shop, pr["path"], cur)
-        except Exception: new, packs, big = None, {}, None
-        if new is None: failed.append(pr["id"]); continue
-        if abs(new - pr["price"]) > 0.001: changes.append(f"{pr['id']}: {pr['price']} -> {new}")
-        pr["price"] = round(new, 2)
-        old = pr.get("price_xxxl")
-        if big and big > new + 0.001: pr["price_xxxl"] = round(big, 2)
-        elif big: pr.pop("price_xxxl", None)  # unknown XXXL price keeps the old one
-        if old != pr.get("price_xxxl"): changes.append(f"{pr['id']} XXXL: {old} -> {pr.get('price_xxxl')}")
-        if packs:
-            if packs != pr.get("packs"): changes.append(f"{pr['id']} packs: {pr.get('packs')} -> {packs}")
+def refresh():
+    pending = {}
+    failures = []
+    for P in sorted(glob.glob(os.path.join(ROOT, "content", "prices*.json"))):
+        with open(P, encoding="utf-8") as source:
+            data = json.load(source)
+        shop, cur = data.get("shop", "https://marmaladeco.com"), data.get("currency", "EUR")
+        changes, failed = [], []
+        for pr in data["products"]:
+            try: new, packs, big = fetch(shop, pr["path"], cur)
+            except Exception: new, packs, big = None, {}, None
+            required = {"3", "5", "10"} | set(pr.get("packs", {}))
+            if not required.issubset(packs):
+                failed.append(pr["id"] + " (missing packs: " + ", ".join(sorted(required.difference(packs))) + ")")
+                continue
+            values = [new, *packs.values()]
+            if big is not None or "price_xxxl" in pr:
+                values.append(big)
+            if any(v is None or not math.isfinite(v) or v <= 0 for v in values):
+                failed.append(pr["id"] + " (invalid or missing price)")
+                continue
+            if abs(new - pr["price"]) > 0.001: changes.append(f"{pr['id']}: {pr['price']} -> {new}")
+            pr["price"] = round(new, 2)
+            old = pr.get("price_xxxl")
+            if big and big > new + 0.001: pr["price_xxxl"] = round(big, 2)
+            elif big: pr.pop("price_xxxl", None)
+            if old != pr.get("price_xxxl"): changes.append(f"{pr['id']} XXXL: {old} -> {pr.get('price_xxxl')}")
+            if packs != pr.get("packs"):
+                changes.append(f"{pr['id']} packs: {pr.get('packs')} -> {packs}")
             pr["packs"] = dict(sorted(packs.items(), key=lambda kv: int(kv[0])))
-        else: failed.append(pr["id"] + " (packs)")
-    data["checked"] = datetime.date.today().isoformat()
-    json.dump(data, open(P, "w"), indent=2)
-    print(f"{os.path.basename(P)} ({cur}):", "; ".join(changes) if changes else "no changes", ("| FAILED: " + ", ".join(failed)) if failed else "")
+        if failed:
+            failures.append(os.path.basename(P) + ": " + "; ".join(failed))
+        data["checked"] = datetime.date.today().isoformat()
+        pending[P] = (data, changes)
+    if failures or not pending:
+        raise SystemExit("No files written. " + (" | ".join(failures) or "No price files found"))
+    for path, (data, changes) in pending.items():
+        with open(path, "w", encoding="utf-8") as target:
+            json.dump(data, target, indent=2)
+        print(os.path.basename(path), "; ".join(changes) or "no changes")
+
+
+if __name__ == "__main__":
+    refresh()
