@@ -38,6 +38,12 @@ class PriceExamples(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.render(text, "sv")
 
+    def test_swedish_examples_follow_pack_prices(self):
+        text = ("{{TEE:pickup5}} {{TEE:shipEach5}} {{TEE:pickup10}} "
+                "{{TEE:hundred+2895}} {{TEE:each100+2895}} {{TEE:employee}}")
+        self.assertEqual(self.render(text, "sv", 79, "SEK"), "6 5,20 6 3685 36,85 33,80")
+        self.assertEqual(self.render(text, "sv", 80, "SEK"), "6 5,20 0 3695 36,95 34")
+
     def test_printing_examples(self):
         text = ("{{TEE:ten:compact}} {{TEE:pickup10:compact}} {{TEE:ship10:compact}} "
                 "{{TEE:budget100:compact}} {{TEE:budget100Each}} "

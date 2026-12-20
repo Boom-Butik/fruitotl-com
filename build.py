@@ -198,6 +198,7 @@ def read_page(path, lang):
         amounts[f"shipEach{size}"] = delivered / size
 
 
+    amounts["pickup5"] = amounts["ship5"] - five
     amounts["pickup10"] = amounts["ship10"] - ten
     for budget in (80, 100, 120):
         remaining = budget - amounts["ship10"]
@@ -1058,6 +1059,8 @@ def main():
         prefix = f"{d}/" if d else ""
         CURRENT_PAGE[0] = "home"
         pages[f"{prefix}index.html"] = build_index(site, langs, abk, all_sites, ctx)
+        if site["lang"] == "sv":
+            pages[f"{prefix}index.html"] = number_placements(pages[f"{prefix}index.html"])
         urls.append((page_url(site), site["index"].get("date_modified", TODAY), "1.0", "weekly", alternates_for(langs, {x["lang"]: page_url(x) for x in langs}) + [("da", "https://fruitoftheloom.dk/")]))
         CURRENT_PAGE[0] = "guides"
         pages[f"{prefix}{site['articles_slug']}.html"] = build_articles_list(site, langs, arts, abk, all_sites, ctx)
@@ -1066,26 +1069,25 @@ def main():
             CURRENT_PAGE[0] = a["key"]
             pages[f"{prefix}{a['slug']}.html"] = build_article(site, langs, a, abk, all_sites, ctx)
             # Keep unchanged guides on their existing campaign labels.
-            numbered = {"bulk-hoodies", "custom-hoodies-cheap", "deals"}
-            if site["lang"] != "sv":
-                numbered.update({
-                    "blank-t-shirts",
-                    "bulk-tshirts",
-                    "cheap-tshirts",
-                    "cheapest",
-                    "event-t-shirts",
-                    "price-per-100",
-                    "shorts-summer",
-                    "t-shirts",
-                    "vs-gildan",
-                    "where-to-buy",
-                    "wholesale",
-                    "workwear",
-                })
-                if site["lang"] in {'it', 'de', 'nl', 'fi', 'fr'}:
-                    numbered.add("quality")
-                if site["lang"] in {'es', 'it', 'pl', 'fi', 'fr', 'pt'}:
-                    numbered.add("printing")
+            numbered = {
+                "bulk-hoodies", "custom-hoodies-cheap", "deals",
+                "blank-t-shirts",
+                "bulk-tshirts",
+                "cheap-tshirts",
+                "cheapest",
+                "event-t-shirts",
+                "price-per-100",
+                "shorts-summer",
+                "t-shirts",
+                "vs-gildan",
+                "where-to-buy",
+                "wholesale",
+                "workwear",
+            }
+            if site["lang"] in {'sv', 'it', 'de', 'nl', 'fi', 'fr'}:
+                numbered.add("quality")
+            if site["lang"] in {'sv', 'es', 'it', 'pl', 'fi', 'fr', 'pt'}:
+                numbered.add("printing")
             if a["key"] in numbered:
                 path = f"{prefix}{a['slug']}.html"
                 pages[path] = number_placements(pages[path])

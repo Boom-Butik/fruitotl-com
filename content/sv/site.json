@@ -81,7 +81,7 @@
     "intro_html": "<p>Letar du efter Fruit of the Loom t-shirts, huvtröjor, sweatshirts eller mjukisbyxor i Sverige? Då har du kommit rätt. Vi håller en löpande uppdaterad lista över butikerna som faktiskt säljer märket – från svenska nätbutiker och textilgrossister till tryckerier som trycker klasströjor, föreningströjor och företagskläder med logga – så att du kan jämföra priser och leveransvillkor på ett ställe.</p><p>Vill du ha priser i kronor och snabb leverans rekommenderar vi vår egen butik, Marmalade Co. på <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmalade.se</a>: en officiell återförsäljare av Fruit of the Loom med priser i kronor inklusive moms, leverans med PostNord på 2–3 arbetsdagar i hela Sverige, fri frakt till ombud från 599 kr och Swish i kassan.</p><p>Nedan hittar du alla butiker rankade efter vår rekommendation, med en kort kommentar om vad var och en passar bäst till – oavsett om det gäller en enda huvtröja, några t-shirts eller 200 blanka tröjor för tryck.</p>",
     "top_pick": {
       "h3": "Vår egen butik: Marmalade Co.",
-      "p_html": "Vår egen butik och officiell Fruit of the Loom-återförsäljare med priser i kronor – t-shirts från 69 kr, huvtröjor från 219 kr. Köper direkt från Fruit of the Loom-fabriken i Marocko, skickar normalt med PostNord samma dag vid beställning före 15.00 på vardagar och levererar på 2–3 arbetsdagar. Fri frakt till ombud från 599 kr och paketpriser från 3 st (till exempel 3 t-shirts för 149 kr och 10 för 409 kr) – populärt bland föreningar, skolklasser och småföretag lika mycket som bland privatpersoner.",
+      "p_html": "Vår egen butik och officiell Fruit of the Loom-återförsäljare med priser i kronor – t-shirts från 69 kr, huvtröjor från 219 kr. Köper direkt från Fruit of the Loom-fabriken i Marocko, skickar normalt med PostNord samma dag vid beställning före 15.00 på vardagar och levererar på 2–3 arbetsdagar. Fri frakt till ombud från 599 kr och paketpriser från 3 st (till exempel 3 t-shirts för 149 kr och 10 för {{TEE:ten}} kr) – populärt bland föreningar, skolklasser och småföretag lika mycket som bland privatpersoner.",
       "btn": "Besök Marmalade Co."
     },
     "retailers": [
@@ -177,7 +177,7 @@
       "sections": [
         {
           "h3": "Fruit of the Loom t-shirts (pris per styck)",
-          "p": "En klassisk Fruit of the Loom t-shirt kostar ungefär 50–150 kr hos svenska butiker, beroende på modell (Valueweight, Original, Heavy Cotton eller Iconic) och var du handlar. Hos Marmalade Co., vår egen butik, kostar unisex-t-shirten <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">från 69 kr</a> – och 40,90 kr styck i 10-pack (409 kr). Långärmade t-shirts kostar från 109 kr, v-ringade från 69 kr och linnen från 79 kr."
+          "p": "En klassisk Fruit of the Loom t-shirt kostar ungefär 50–150 kr hos svenska butiker, beroende på modell (Valueweight, Original, Heavy Cotton eller Iconic) och var du handlar. Hos Marmalade Co., vår egen butik, kostar unisex-t-shirten <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">från 69 kr</a> – och {{TEE:each10}} kr styck i 10-pack ({{TEE:ten}} kr). Långärmade t-shirts kostar från 109 kr, v-ringade från 69 kr och linnen från 79 kr."
         },
         {
           "h3": "Fruit of the Loom huvtröjor och sweatshirts",
@@ -232,7 +232,7 @@
       },
       {
         "q": "Vad kostar en Fruit of the Loom t-shirt?",
-        "a_html": "I Sverige kostar en Fruit of the Loom t-shirt oftast 50–150 kr beroende på modell och butik. Hos Marmalade Co. kostar unisex-t-shirten <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">från 69 kr</a>, och i 10-pack (409 kr) kostar den 40,90 kr styck. Långärmade t-shirts kostar från 109 kr och linnen från 79 kr. Grossister har ännu lägre styckpriser, men då köper du oftast många plagg och betalar frakt separat."
+        "a_html": "I Sverige kostar en Fruit of the Loom t-shirt oftast 50–150 kr beroende på modell och butik. Hos Marmalade Co. kostar unisex-t-shirten <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">från 69 kr</a>, och i 10-pack ({{TEE:ten}} kr) kostar den {{TEE:each10}} kr styck. Långärmade t-shirts kostar från 109 kr och linnen från 79 kr. Grossister har ännu lägre styckpriser, men då köper du oftast många plagg och betalar frakt separat."
       },
       {
         "q": "Hur lång är leveranstiden i Sverige?",
@@ -244,7 +244,7 @@
       },
       {
         "q": "Kan man få Fruit of the Loom-kläder med tryck?",
-        "a_html": "Ja. Fruit of the Loom är ett av de mest använda märkena för screentryck, DTG och brodyr tack vare det släta Belcoro®-garnet och det breda färgutbudet. TS Reklam, Prendo, Egettryck och ProfileXpress trycker eller broderar plaggen åt dig, medan Ntextil, Needen och Wordans säljer blanka plagg till ditt eget tryckeri. Köper du blanka plagg i antal hos Marmalade Co. sänker paketpriserna kostnaden per tröja (till exempel 409 kr för 10 t-shirts), och för större beställningar till klasser, föreningar och företag ger butiken en personlig offert inom 24 timmar på vardagar."
+        "a_html": "Ja. Fruit of the Loom är ett av de mest använda märkena för screentryck, DTG och brodyr tack vare det släta Belcoro®-garnet och det breda färgutbudet. TS Reklam, Prendo, Egettryck och ProfileXpress trycker eller broderar plaggen åt dig, medan Ntextil, Needen och Wordans säljer blanka plagg till ditt eget tryckeri. Köper du blanka plagg i antal hos Marmalade Co. sänker paketpriserna kostnaden per tröja (till exempel {{TEE:ten}} kr för 10 t-shirts), och för större beställningar till klasser, föreningar och företag ger butiken en personlig offert inom 24 timmar på vardagar."
       },
       {
         "q": "Vem äger Fruit of the Loom?",
