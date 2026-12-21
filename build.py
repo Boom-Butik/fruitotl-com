@@ -1059,8 +1059,7 @@ def main():
         prefix = f"{d}/" if d else ""
         CURRENT_PAGE[0] = "home"
         pages[f"{prefix}index.html"] = build_index(site, langs, abk, all_sites, ctx)
-        if site["lang"] == "sv":
-            pages[f"{prefix}index.html"] = number_placements(pages[f"{prefix}index.html"])
+        pages[f"{prefix}index.html"] = number_placements(pages[f"{prefix}index.html"])
         urls.append((page_url(site), site["index"].get("date_modified", TODAY), "1.0", "weekly", alternates_for(langs, {x["lang"]: page_url(x) for x in langs}) + [("da", "https://fruitoftheloom.dk/")]))
         CURRENT_PAGE[0] = "guides"
         pages[f"{prefix}{site['articles_slug']}.html"] = build_articles_list(site, langs, arts, abk, all_sites, ctx)
