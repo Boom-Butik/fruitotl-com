@@ -24,13 +24,21 @@ class _Follow308(urllib.request.HTTPRedirectHandler):
 
 _opener = urllib.request.build_opener(_Follow308)
 
-def _money(s):
-    s = s.replace("\u00a0", " ").replace("€", "").replace("kr", "").strip()
-    if "," in s and "." not in s: s = s.replace(" ", "").replace(",", ".")     # 1 089,00 -> 1089.00
-    else: s = s.replace(",", "").replace(" ", "")                              # 1,089.00 -> 1089.00
-    return float(s)
+def _money(label, cur):
+    # Accept only the two shops' known display formats. Never strip an
+    # arbitrary currency marker and interpret the amount as local money.
+    formats = {
+        "EUR": r"€((?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.[0-9]{2})?)",
+        "SEK": r"((?:[0-9]+|[0-9]{1,3}(?:\s[0-9]{3})+)(?:,[0-9]{2})?)\s*kr",
+    }
+    match = re.fullmatch(formats[cur], label.strip())
+    if not match:
+        raise ValueError(f"Unexpected {cur} pack price")
+    amount = "".join(match[1].split())
+    return float(amount.replace(",", "." if cur == "SEK" else ""))
 
-def xxxl_price(page):
+
+def xxxl_price(page, cur):
     """single-item price in XXXL/3XL, which can be higher than the from-price"""
     out = []
 
@@ -38,7 +46,7 @@ def xxxl_price(page):
         if isinstance(x, dict):
             if x.get("size") in ("XXXL", "3XL"):
                 for o in x["offers"] if isinstance(x.get("offers"), list) else [x.get("offers") or {}]:
-                    if o.get("price") not in (None, ""):
+                    if o.get("priceCurrency") == cur and o.get("price") not in (None, ""):
                         out.append(float(o["price"]))
             for v in x.values():
                 walk(v)
@@ -71,9 +79,12 @@ def fetch(shop, path, cur):
     for lab in re.findall(r'role="radio" aria-checked="(?:true|false)" aria-label="([^"]+)"', page):
         m = re.match(r"^(\d+) [^,]+, (.+)$", html.unescape(lab))
         if m and int(m.group(1)) > 1:
-            try: packs[m.group(1)] = round(_money(m.group(2)), 2)
-            except ValueError: pass
-    return (min(prices) if prices else None), packs, xxxl_price(page)
+            size = m.group(1)
+            price = _money(m.group(2), cur)
+            if size in packs and packs[size] != price:
+                raise ValueError(f"Conflicting prices for pack of {size}")
+            packs[size] = price
+    return (min(prices) if prices else None), packs, xxxl_price(page, cur)
 
 def refresh():
     pending = {}
