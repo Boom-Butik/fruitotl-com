@@ -185,11 +185,14 @@ def read_page(path, lang):
     amounts = {"five": five, "ten": ten, "each5": five / 5, "each10": ten / 10,
                "fifty": ten * 5, "hundred": ten * 10, "twoFifty": ten * 25,
                "save5": single * 5 - five, "save10": single * 10 - ten}
-    if "{{TEE:team}}" in raw or "{{TEE:employee}}" in raw:
-        # Two tees, one polo and one hoodie for each of ten people.
-        team = ten * 2 + sum(Decimal(str(next(p for p in prices["products"]
-                                              if p["id"] == item)["packs"]["10"]))
-                             for item in ("polo", "hoodie"))
+    if any("{{TEE:" + key in raw for key in ("team", "employee", "polo", "hoodie")):
+        # Keep pack totals exact. Only round unit prices for display.
+        for item in ("polo", "hoodie"):
+            product = next(p for p in prices["products"] if p["id"] == item)
+            pack = Decimal(str(product["packs"]["10"]))
+            amounts[item] = pack
+            amounts[item + "Each"] = pack / 10
+        team = ten * 2 + amounts["polo"] + amounts["hoodie"]
         amounts.update(team=team, employee=team / 10)
     amounts["twenty"] = ten * 2
     for size, pack in [(5, five), (10, ten)]:
@@ -217,6 +220,8 @@ def read_page(path, lang):
         else:
             value = amounts[key]
         number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+        if lang == "sv" and key in ("polo", "hoodie"):
+            number = format(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP), ",.2f").replace(",", " ")
         compact = lang == "sv" or key.startswith(("hundred", "fifty")) or match[1].endswith(":compact")
         if compact and number.endswith(".00"):
             number = number[:-3]

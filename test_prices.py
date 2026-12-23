@@ -6,13 +6,13 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
-    def render(self, text, lang="en", ten=40.95, currency="EUR"):
+    def render(self, text, lang="en", ten=40.95, currency="EUR", polo=60, hoodie=120):
         prices = {"currency": currency, "shipping": 6, "free_shipping_from": 80,
                   "products": [
                       {"id": "t-shirt", "price": 7, "packs": {"5": 20, "10": ten}},
                       {"id": "v-neck", "packs": {"5": 21, "10": 36}},
-                      {"id": "polo", "packs": {"10": 60}},
-                      {"id": "hoodie", "packs": {"10": 120}}]}
+                      {"id": "polo", "packs": {"10": polo}},
+                      {"id": "hoodie", "packs": {"10": hoodie}}]}
         with patch.object(build, "load_prices", return_value=prices), \
              patch.object(build, "read_json", return_value={"faq": [{"a": text}]}):
             return build.read_page("example.json", lang)["faq"][0]["a"]
@@ -30,6 +30,13 @@ class PriceExamples(unittest.TestCase):
     def test_workwear_and_savings(self):
         text = "{{TEE:twenty}} {{TEE:team}} {{TEE:employee}} {{TEE:save5}} {{TEE:save10}}"
         self.assertEqual(self.render(text, ten=30), "60.00 240.00 24.00 15.00 40.00")
+
+    def test_workwear_rows_use_exact_packs_before_rounding(self):
+        text = "{{TEE:poloEach}} {{TEE:polo}} {{TEE:hoodieEach}} {{TEE:hoodie}} {{TEE:team}}"
+        self.assertEqual(self.render(text, "fi", 30, "EUR", 61.85, 123.95),
+                         "6,19 61,85 12,40 123,95 245,80")
+        self.assertEqual(self.render(text, "sv", 300, "SEK", 699, 1299),
+                         "69,90 699 129,90 1 299 2598")
 
     def test_swedish_shipping_threshold(self):
         text = "{{TEE:ten}} {{TEE:each10}} {{TEE:ship10}} {{TEE:shipEach10}}"
