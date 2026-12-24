@@ -167,7 +167,15 @@ def load_prices(lang="en"):
     fn = LANG_CFG.get(lang, {}).get("prices", "prices.json")
     if fn not in _PRICES:
         pp = os.path.join(CONTENT, fn)
-        _PRICES[fn] = read_json(pp) if os.path.exists(pp) else {}
+        prices = read_json(pp) if os.path.exists(pp) else {}
+        # The table quotes one pack, the calculator combines smaller ones.
+        for product in prices.get("products", []):
+            for size, price in (product.get("packs") or {}).items():
+                best = pack_total(product, int(size))
+                if round(best * 100) < round(float(price) * 100):
+                    raise ValueError(f"{fn}: {product['id']} x {size}: pack {float(price):.2f}, "
+                                     f"combination {best:.2f}")
+        _PRICES[fn] = prices
     return _PRICES[fn]
 
 def read_page(path, lang):

@@ -59,3 +59,19 @@ class PriceExamples(unittest.TestCase):
     def test_unknown_amount_stops_build(self):
         with self.assertRaises(KeyError):
             self.render("{{TEE:missing}}")
+
+
+class PackConsistency(unittest.TestCase):
+    def load(self, five, ten):
+        prices = {"products": [{"id": "sample", "price": 7,
+                                "packs": {"5": five, "10": ten}}]}
+        with patch.dict(build._PRICES, clear=True), patch.object(build, "read_json", return_value=prices):
+            return build.load_prices()
+
+    def test_cheaper_combination_stops_build(self):
+        with self.assertRaisesRegex(ValueError, "sample.*10.*31.00.*30.00"):
+            self.load(15, 31)
+
+    def test_equal_or_lower_pack_is_valid(self):
+        self.assertTrue(self.load(15, 30))
+        self.assertTrue(self.load(22.95, 40.95))
