@@ -778,7 +778,7 @@ def build_index(site, languages, articles_by_key, all_sites, ctx):
         tags = "".join(f'<span class="tag tag-{t}">{esc(tag_label[t])}</span>' for t in r.get("tags", []))
         tags = f'<div class="tags">{tags}</div>' if tags else ""
         addr = f'<div class="td-address">{esc(r["address"])}</div>' if r.get("address") else ""
-        href = shop_url(lang, "/", "homepage-retailer-row") if re.search(r"marmalade(co)?\.(com|se|dk)", r["url"]) else r["url"]
+        href = shop_url(lang, "/", "homepage-retailer-row") if r["url"].rstrip("/") == shop_base(lang) else r["url"]
         rows.append(f"""      <tr>
         <td>{i+1:02d}</td>
         <td><strong>{esc(r['name'])}</strong><div class="td-info">{tags}{X(r['info'])}{addr}</div></td>
