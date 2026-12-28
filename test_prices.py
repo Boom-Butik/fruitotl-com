@@ -25,10 +25,11 @@ class PriceExamples(unittest.TestCase):
             self.assertEqual(build.read_page("test.json", "fi")["quick_answer"],
                              "80,00 80 89 90 8,50 8,50 10 81 42,15")
 
-    def render(self, text, lang="en", ten=40.95, currency="EUR", polo=60, hoodie=120):
-        prices = {"currency": currency, "shipping": 6, "free_shipping_from": 80,
+    def render(self, text, lang="en", ten=40.95, currency="EUR", polo=60, hoodie=120,
+               three=14.95, shipping=6, free=80):
+        prices = {"currency": currency, "shipping": shipping, "free_shipping_from": free,
                   "products": [
-                      {"id": "t-shirt", "price": 7, "packs": {"3": 14.95, "5": 20, "10": ten}},
+                      {"id": "t-shirt", "price": 7, "packs": {"3": three, "5": 20, "10": ten}},
                       {"id": "v-neck", "packs": {"5": 21, "10": 36}},
                       {"id": "sweatshirt", "packs": {"10": 1039}},
                       {"id": "polo", "packs": {"10": polo}},
@@ -41,6 +42,15 @@ class PriceExamples(unittest.TestCase):
         text = "{{TEE:each10}} {{TEE:hundred}} {{TEE:hundred+200}} {{TEE:each100+200}}"
         self.assertEqual(self.render(text), "4.10 409.50 609.50 6.10")
         self.assertEqual(self.render(text, "de", 30), "3,00 300 500 5,00")
+
+    def test_single_and_three_pack_delivery(self):
+        text = ("{{TEE:single}} {{TEE:pickup1}} {{TEE:ship1}} {{TEE:three}} "
+                "{{TEE:each3}} {{TEE:pickup3}} {{TEE:ship3}} {{TEE:shipEach3}}")
+        self.assertEqual(self.render(text), "7.00 6.00 13.00 14.95 4.98 6.00 20.95 6.98")
+        self.assertEqual(self.render(text, "sv", currency="SEK"), "7 6 13 14,95 4,98 6 20,95 6,98")
+
+        self.assertEqual(self.render(text, three=18, shipping=9, free=18),
+                         "7.00 9.00 16.00 18.00 6.00 0.00 18.00 6.00")
 
     def test_shipping_and_budget(self):
         text = "{{TEE:ship5}} {{TEE:ship10}} {{TEE:shipEach10}} {{TEE:budget80}}"

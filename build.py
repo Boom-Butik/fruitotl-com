@@ -185,11 +185,11 @@ def read_page(path, lang):
     amounts = {"five": five, "ten": ten, "each5": five / 5, "each10": ten / 10,
                "fifty": ten * 5, "hundred": ten * 10, "twoFifty": ten * 25,
                "save5": single * 5 - five, "save10": single * 10 - ten}
-    if "{{TEE:three" in raw:
-        amounts["three"] = Decimal(str(tee["packs"]["3"]))
+    three = Decimal(str(tee["packs"]["3"]))
+    amounts.update(single=single, three=three, each3=three / 3)
     if "{{TEE:festival" in raw:
         items = {p["id"]: p for p in prices["products"]}
-        subtotal = Decimal(str(tee["packs"]["3"])) + sum(
+        subtotal = three + sum(
             Decimal(str(items[key]["price"])) for key in ("tank-top", "shorts", "hoodie")
         )
         pickup = Decimal(str(ship_cost(prices, subtotal)))
@@ -214,14 +214,12 @@ def read_page(path, lang):
         team = ten * 2 + amounts["polo"] + amounts["hoodie"]
         amounts.update(team=team, employee=team / 10)
     amounts["twenty"] = ten * 2
-    for size, pack in [(5, five), (10, ten)]:
+    for size, pack in [(1, single), (3, three), (5, five), (10, ten)]:
         delivered = pack + Decimal(str(ship_cost(prices, pack)))
         amounts[f"ship{size}"] = delivered
         amounts[f"shipEach{size}"] = delivered / size
+        amounts[f"pickup{size}"] = delivered - pack
 
-
-    amounts["pickup5"] = amounts["ship5"] - five
-    amounts["pickup10"] = amounts["ship10"] - ten
     for budget in (80, 100, 120):
         remaining = budget - amounts["ship10"]
         if remaining < 0 and f"TEE:budget{budget}" in raw:
