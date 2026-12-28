@@ -185,6 +185,11 @@ def read_page(path, lang):
     amounts = {"five": five, "ten": ten, "each5": five / 5, "each10": ten / 10,
                "fifty": ten * 5, "hundred": ten * 10, "twoFifty": ten * 25,
                "save5": single * 5 - five, "save10": single * 10 - ten}
+    if "{{TEE:three" in raw:
+        amounts["three"] = Decimal(str(tee["packs"]["3"]))
+    if "{{TEE:sweatshirtEach" in raw:
+        sweat = next(p for p in prices["products"] if p["id"] == "sweatshirt")
+        amounts["sweatshirtEach"] = Decimal(str(sweat["packs"]["10"])) / 10
     if any("{{TEE:" + key in raw for key in ("team", "employee", "polo", "hoodie")):
         # Keep pack totals exact. Only round unit prices for display.
         for item in ("polo", "hoodie"):

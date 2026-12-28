@@ -9,8 +9,9 @@ class PriceExamples(unittest.TestCase):
     def render(self, text, lang="en", ten=40.95, currency="EUR", polo=60, hoodie=120):
         prices = {"currency": currency, "shipping": 6, "free_shipping_from": 80,
                   "products": [
-                      {"id": "t-shirt", "price": 7, "packs": {"5": 20, "10": ten}},
+                      {"id": "t-shirt", "price": 7, "packs": {"3": 14.95, "5": 20, "10": ten}},
                       {"id": "v-neck", "packs": {"5": 21, "10": 36}},
+                      {"id": "sweatshirt", "packs": {"10": 1039}},
                       {"id": "polo", "packs": {"10": polo}},
                       {"id": "hoodie", "packs": {"10": hoodie}}]}
         with patch.object(build, "load_prices", return_value=prices), \
@@ -37,6 +38,12 @@ class PriceExamples(unittest.TestCase):
                          "6,19 61,85 12,40 123,95 245,80")
         self.assertEqual(self.render(text, "sv", 300, "SEK", 699, 1299),
                          "69,90 699 129,90 1 299 2598")
+
+    def test_summer_and_printing(self):
+        for lang in ("fi", "es"):
+            self.assertEqual(self.render("{{TEE:three}} {{TEE:five}}", lang), "14,95 20,00")
+        self.assertEqual(self.render("{{TEE:sweatshirtEach}} {{TEE:hoodieEach}}",
+                                     "sv", 350, "SEK", hoodie=1289), "103,90 128,90")
 
     def test_swedish_shipping_threshold(self):
         text = "{{TEE:ten}} {{TEE:each10}} {{TEE:ship10}} {{TEE:shipEach10}}"
