@@ -187,6 +187,10 @@ def read_page(path, lang):
                "save5": single * 5 - five, "save10": single * 10 - ten}
     three = Decimal(str(tee["packs"]["3"]))
     amounts.update(single=single, three=three, each3=three / 3)
+    for key, field in (("pickupRate", "shipping"), ("homeRate", "home_delivery"),
+                       ("freeFrom", "free_shipping_from")):
+        if "{{TEE:" + key in raw:
+            amounts[key] = Decimal(str(prices[field]))
     if "{{TEE:festival" in raw:
         items = {p["id"]: p for p in prices["products"]}
         subtotal = three + sum(
@@ -195,9 +199,6 @@ def read_page(path, lang):
         pickup = Decimal(str(ship_cost(prices, subtotal)))
         amounts["festivalExact"] = subtotal
         amounts["festivalFee"] = pickup
-        amounts["pickupRate"] = Decimal(str(prices["shipping"]))
-        amounts["homeRate"] = Decimal(str(prices["home_delivery"]))
-        amounts["freeFrom"] = Decimal(str(prices["free_shipping_from"]))
         for key, cost in (("festival", 0), ("festivalPickup", pickup),
                           ("festivalHome", prices["home_delivery"])):
             amounts[key] = (subtotal + Decimal(str(cost))).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
@@ -219,6 +220,10 @@ def read_page(path, lang):
         amounts[f"ship{size}"] = delivered
         amounts[f"shipEach{size}"] = delivered / size
         amounts[f"pickup{size}"] = delivered - pack
+
+    # Each separate order has its own pickup threshold.
+    amounts.update(twoSingles=2 * single, twoFees=2 * amounts["pickup1"],
+                   twoOrders=2 * amounts["ship1"])
 
     for budget in (80, 100, 120):
         remaining = budget - amounts["ship10"]

@@ -52,6 +52,12 @@ class PriceExamples(unittest.TestCase):
         self.assertEqual(self.render(text, three=18, shipping=9, free=18),
                          "7.00 9.00 16.00 18.00 6.00 0.00 18.00 6.00")
 
+    def test_separate_orders_apply_threshold_per_parcel(self):
+        text = ("{{TEE:twoSingles}} {{TEE:twoFees:compact}} {{TEE:twoOrders}} "
+                "{{TEE:pickup5:compact}} {{TEE:ship5}} {{TEE:freeFrom:compact}}")
+        self.assertEqual(self.render(text, shipping=8.5, free=20), "14.00 17 31.00 0 20.00 20")
+        self.assertEqual(self.render(text, shipping=8.5, free=7), "14.00 0 14.00 0 20.00 7")
+
     def test_shipping_and_budget(self):
         text = "{{TEE:ship5}} {{TEE:ship10}} {{TEE:shipEach10}} {{TEE:budget80}}"
         self.assertEqual(self.render(text), "26.00 46.95 4.70 33.05")
