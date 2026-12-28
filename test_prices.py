@@ -13,12 +13,17 @@ class PriceExamples(unittest.TestCase):
                       {"id": "tank-top", "price": 5.95}, {"id": "shorts", "price": 10.95},
                       {"id": "hoodie", "price": 20.95}]}
         text = ("{{TEE:festivalExact}} {{TEE:festival:compact}} "
-                "{{TEE:festivalPickup:compact}} {{TEE:festivalHome:compact}}")
+                "{{TEE:festivalPickup:compact}} {{TEE:festivalHome:compact}} "
+                "{{TEE:festivalFee:compact}} {{TEE:pickupRate:compact}} "
+                "{{TEE:homeRate:compact}} {{TEE:freeFrom:compact}} {{TEE:three}}")
         with patch.object(build, "load_prices", return_value=prices), \
              patch.object(build, "read_json", return_value={"quick_answer": text}):
-            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"], "52,80 53 59 60")
+            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"], "52,80 53 59 60 6 6 7 80 14,95")
             prices["products"][0]["packs"]["3"] = 42.15
-            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"], "80,00 80 80 87")
+            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"], "80,00 80 80 87 0 6 7 80 42,15")
+            prices.update(shipping=8.50, home_delivery=10, free_shipping_from=81)
+            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"],
+                             "80,00 80 89 90 8,50 8,50 10 81 42,15")
 
     def render(self, text, lang="en", ten=40.95, currency="EUR", polo=60, hoodie=120):
         prices = {"currency": currency, "shipping": 6, "free_shipping_from": 80,

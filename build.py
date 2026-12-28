@@ -194,6 +194,10 @@ def read_page(path, lang):
         )
         pickup = Decimal(str(ship_cost(prices, subtotal)))
         amounts["festivalExact"] = subtotal
+        amounts["festivalFee"] = pickup
+        amounts["pickupRate"] = Decimal(str(prices["shipping"]))
+        amounts["homeRate"] = Decimal(str(prices["home_delivery"]))
+        amounts["freeFrom"] = Decimal(str(prices["free_shipping_from"]))
         for key, cost in (("festival", 0), ("festivalPickup", pickup),
                           ("festivalHome", prices["home_delivery"])):
             amounts[key] = (subtotal + Decimal(str(cost))).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
