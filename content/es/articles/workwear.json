@@ -43,7 +43,7 @@
   ],
   "card_tag": "Ropa de empresa",
   "card_title": "Ropa de trabajo con logo: guía de ropa de empresa Fruit of the Loom",
-  "card_desc": "Qué camisetas, polos y sudaderas elegir, estampado o bordado, y un coste real: unos 42 € por empleado en prendas lisas para un equipo de diez, entregado.",
+  "card_desc": "Qué camisetas, polos y sudaderas elegir, estampado o bordado, y un coste real: unos {{TEE:employee}} € por empleado en prendas lisas para un equipo de diez, entregado.",
   "date_published": "2026-09-11",
   "date_modified": "2026-12-16"
 }
