@@ -73,3 +73,17 @@ class PriceExamples(unittest.TestCase):
     def test_unknown_amount_stops_build(self):
         with self.assertRaises(KeyError):
             self.render("{{TEE:missing}}")
+
+    def test_festival_pack_and_delivery(self):
+        prices = {"currency": "EUR", "shipping": 6, "home_delivery": 7,
+                  "free_shipping_from": 80, "products": [
+                      {"id": "t-shirt", "price": 7, "packs": {"3": 14.95, "5": 20, "10": 35}},
+                      {"id": "tank-top", "price": 5.95}, {"id": "shorts", "price": 10.95},
+                      {"id": "hoodie", "price": 20.95}]}
+        text = ("{{TEE:festivalExact}} {{TEE:festival:compact}} "
+                "{{TEE:festivalPickup:compact}} {{TEE:festivalHome:compact}}")
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"quick_answer": text}):
+            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"], "52,80 53 59 60")
+            prices["products"][0]["packs"]["3"] = 42.15
+            self.assertEqual(build.read_page("test.json", "fi")["quick_answer"], "80,00 80 80 87")

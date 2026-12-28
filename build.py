@@ -187,6 +187,16 @@ def read_page(path, lang):
                "save5": single * 5 - five, "save10": single * 10 - ten}
     if "{{TEE:three" in raw:
         amounts["three"] = Decimal(str(tee["packs"]["3"]))
+    if "{{TEE:festival" in raw:
+        items = {p["id"]: p for p in prices["products"]}
+        subtotal = Decimal(str(tee["packs"]["3"])) + sum(
+            Decimal(str(items[key]["price"])) for key in ("tank-top", "shorts", "hoodie")
+        )
+        pickup = Decimal(str(ship_cost(prices, subtotal)))
+        amounts["festivalExact"] = subtotal
+        for key, cost in (("festival", 0), ("festivalPickup", pickup),
+                          ("festivalHome", prices["home_delivery"])):
+            amounts[key] = (subtotal + Decimal(str(cost))).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
     if "{{TEE:sweatshirtEach" in raw:
         sweat = next(p for p in prices["products"] if p["id"] == "sweatshirt")
         amounts["sweatshirtEach"] = Decimal(str(sweat["packs"]["10"])) / 10
