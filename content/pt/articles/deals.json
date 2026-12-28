@@ -21,7 +21,7 @@
     },
     {
       "q": "Há portes grátis nas encomendas Fruit of the Loom?",
-      "a": "Sim, na Marmalade Co.: o envio DHL para ponto de recolha custa {{TEE:pickupRate:compact}} € e é grátis a partir de {{TEE:freeFrom:compact}} €; a entrega ao domicílio custa {{TEE:homeRate:compact}} € seja qual for o valor. A expedição é feita em 0–1 dia útil e a entrega em Portugal demora 2–3 dias úteis. O truque prático é juntar tudo: duas encomendas separadas pagam portes duas vezes, enquanto uma encomenda acima de {{TEE:freeFrom:compact}} € não paga portes para ponto de recolha."
+      "a": "Sim, na Marmalade Co.: o envio DHL para ponto de recolha custa {{TEE:pickupRate:compact}} € e é grátis a partir de {{TEE:freeFrom:compact}} €; a entrega ao domicílio custa {{TEE:homeRate:compact}} € seja qual for o valor. A expedição é feita em 0–1 dia útil e a entrega em Portugal demora 2–3 dias úteis. O truque prático é juntar tudo: duas encomendas separadas pagam portes duas vezes, enquanto uma encomenda de pelo menos {{TEE:freeFrom:compact}} € não paga portes para ponto de recolha."
     },
     {
       "q": "Qual é a melhor altura para comprar Fruit of the Loom barato?",

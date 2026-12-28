@@ -222,7 +222,7 @@ def read_page(path, lang):
         amounts[f"pickup{size}"] = delivered - pack
 
     # Each separate order has its own pickup threshold.
-    amounts.update(twoSingles=2 * single, twoFees=2 * amounts["pickup1"],
+    amounts.update(tenSingles=10 * single, twoSingles=2 * single, twoFees=2 * amounts["pickup1"],
                    twoOrders=2 * amounts["ship1"])
 
     for budget in (80, 100, 120):
