@@ -171,7 +171,7 @@ def load_prices(lang="en"):
     return _PRICES[fn]
 
 def read_page(path, lang):
-    """Expand round-neck pack amounts before rendering text, cards and JSON-LD."""
+    """Expand price examples before rendering text, cards and JSON-LD."""
     page = read_json(path)
     raw = json.dumps(page, ensure_ascii=False)
     if "{{TEE:" not in raw:
@@ -192,6 +192,12 @@ def read_page(path, lang):
         if "{{TEE:" + key in raw:
             amounts[key] = Decimal(str(prices[field]))
     items = {p["id"]: p for p in prices["products"]}
+    if "{{TEE:joggers" in raw:
+        amounts["joggers"] = Decimal(str(items["sweatpants"]["price"]))
+        for key, top in (("joggersHood", "hoodie"), ("joggersCrew", "sweatshirt"),
+                         ("joggersZip", "zip-hoodie")):
+            if "{{TEE:" + key in raw:
+                amounts[key] = amounts["joggers"] + Decimal(str(items[top]["price"]))
     if "{{TEE:festival" in raw:
         subtotal = three + sum(
             Decimal(str(items[key]["price"])) for key in ("tank-top", "shorts", "hoodie")

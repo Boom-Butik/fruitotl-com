@@ -6,6 +6,22 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_joggers_and_tops_sold_separately(self):
+        prices = {"currency": "EUR", "shipping": 6, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
+            {"id": "sweatpants", "price": 13.95}, {"id": "hoodie", "price": 22.95},
+            {"id": "sweatshirt", "price": 17.95}, {"id": "zip-hoodie", "price": 29.95}]}
+        text = "{{TEE:joggers}} {{TEE:joggersHood}} {{TEE:joggersCrew}} {{TEE:joggersZip}}"
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "pt")["body_html"],
+                             "13,95 36,90 31,90 43,90")
+            prices["currency"] = "SEK"
+            for item, amount in zip(prices["products"][1:], [130, 210, 170, 300]):
+                item["price"] = amount
+            self.assertEqual(build.read_page("test.json", "sv")["body_html"],
+                             "130 340 300 430")
+
     def test_print_quote_and_pickup_are_separate(self):
         text = "{{TEE:twenty}} {{TEE:freeFrom}} {{TEE:hundred+246}} {{TEE:each100+246}}"
         self.assertEqual(self.render(text, "pt", ten=30), "60,00 80,00 546 5,46")
