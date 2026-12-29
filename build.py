@@ -198,10 +198,14 @@ def read_page(path, lang):
         amounts["joggers"] = Decimal(str(items["sweatpants"]["price"]))
         amounts["joggersThreeSingles"] = 3 * amounts["joggers"]
         for size in (3, 5, 10):
-            if f"TEE:joggersPack{size}" in raw or f"TEE:joggersEach{size}" in raw:
+            if any(f"TEE:joggers{kind}{size}" in raw for kind in ("Pack", "Each", "Save")):
                 total = Decimal(str(items["sweatpants"]["packs"][str(size)]))
                 amounts[f"joggersPack{size}"] = total
                 amounts[f"joggersEach{size}"] = total / size
+                saving = size * amounts["joggers"] - total
+                if saving <= 0:
+                    raise ValueError(f"No saving on {size} joggers in {path}")
+                amounts[f"joggersSave{size}"] = saving
         if "{{TEE:joggersPLN" in raw:
             # The Polish guide quotes an illustrative exchange rate.
             amounts["joggersPLN"] = (amounts["joggers"] * Decimal("4.3")).quantize(

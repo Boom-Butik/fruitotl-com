@@ -204,7 +204,7 @@
         },
         {
           "h3": "Collegehousut ja collegeasut",
-          "p": "Fruit of the Loomin collegehousuja on kaksi versiota — resorilahkeiset (64-026) ja suoralahkeiset (64-032). Tyypillinen hinta Suomessa on 15–30 €; Marmalade Co. listaa <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegehousut alk. 16,95 €</a>, ja ne ovat usein tarjouksessa noin 11,95 €. Yhdistä ne samanväriseen huppariin tai collegepaitaan, niin kokonainen <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegeasu</a> maksaa noin 34–38 € ennen pakettihintoja."
+          "p": "Fruit of the Loomin collegehousuja on kaksi versiota — resorilahkeiset (64-026) ja suoralahkeiset (64-032). Tyypillinen hinta Suomessa on 15–30 €; Marmalade Co. listaa <a href=\"{{SHOP:/collections/joggingbukser-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegehousut alk. {{TEE:joggers}} €</a>. Yhdistä ne samanväriseen huppariin tai collegepaitaan, niin kokonainen <a href=\"{{SHOP:/collections/joggingsaet-herre-fruit-of-the-loom}}\" rel=\"sponsored nofollow\" target=\"_blank\">collegeasu</a> maksaa noin {{TEE:joggersCrew}}–{{TEE:joggersHood}} € ennen pakettihintoja."
         },
         {
           "h3": "Pikeepaidat, pitkähihaiset ja shortsit",

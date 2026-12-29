@@ -19,6 +19,19 @@ class PriceExamples(unittest.TestCase):
             with self.assertRaises(KeyError):
                 build.read_page("test.json", "fr")
 
+    def test_jogger_savings_use_pack_total_before_rounding(self):
+        joggers = {"id": "sweatpants", "price": 12, "packs": {"5": 48, "10": 91.95}}
+        prices = {"currency": "EUR", "shipping": 6, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}}, joggers]}
+        text = "{{TEE:joggersSave5}} {{TEE:joggersSave10}} {{TEE:joggersEach10}}"
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "de")["body_html"], "12,00 28,05 9,20")
+            for price in (9.60, 9):
+                joggers["price"] = price
+                with self.assertRaisesRegex(ValueError, "No saving"):
+                    build.read_page("test.json", "de")
+
     def test_joggers_and_tops_sold_separately(self):
         prices = {"currency": "EUR", "shipping": 6, "products": [
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
