@@ -191,8 +191,8 @@ def read_page(path, lang):
                        ("freeFrom", "free_shipping_from")):
         if "{{TEE:" + key in raw:
             amounts[key] = Decimal(str(prices[field]))
+    items = {p["id"]: p for p in prices["products"]}
     if "{{TEE:festival" in raw:
-        items = {p["id"]: p for p in prices["products"]}
         subtotal = three + sum(
             Decimal(str(items[key]["price"])) for key in ("tank-top", "shorts", "hoodie")
         )
@@ -202,16 +202,20 @@ def read_page(path, lang):
         for key, cost in (("festival", 0), ("festivalPickup", pickup),
                           ("festivalHome", prices["home_delivery"])):
             amounts[key] = (subtotal + Decimal(str(cost))).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
-    if "{{TEE:sweatshirtEach" in raw:
-        sweat = next(p for p in prices["products"] if p["id"] == "sweatshirt")
-        amounts["sweatshirtEach"] = Decimal(str(sweat["packs"]["10"])) / 10
+    for name, item in (("sweatshirt", "sweatshirt"), ("longSleeve", "long-sleeve"),
+                       ("zipHoodie", "zip-hoodie"), ("polo", "polo"), ("hoodie", "hoodie")):
+        if "{{TEE:" + name + "Single" in raw:
+            amounts[name + "Single"] = Decimal(str(items[item]["price"]))
+        if "{{TEE:" + name + "Each" in raw:
+            amounts[name + "Each"] = Decimal(str(items[item]["packs"]["10"])) / 10
+    if "{{TEE:outfitSingle" in raw:
+        amounts["outfitSingle"] = 2 * single + sum(
+            Decimal(str(items[item]["price"])) for item in ("polo", "hoodie")
+        )
     if any("{{TEE:" + key in raw for key in ("team", "employee", "polo", "hoodie")):
         # Keep pack totals exact. Only round unit prices for display.
         for item in ("polo", "hoodie"):
-            product = next(p for p in prices["products"] if p["id"] == item)
-            pack = Decimal(str(product["packs"]["10"]))
-            amounts[item] = pack
-            amounts[item + "Each"] = pack / 10
+            amounts[item] = Decimal(str(items[item]["packs"]["10"]))
         team = ten * 2 + amounts["polo"] + amounts["hoodie"]
         amounts.update(team=team, employee=team / 10)
     amounts["twenty"] = ten * 2

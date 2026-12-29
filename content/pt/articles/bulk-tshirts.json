@@ -21,7 +21,7 @@
     },
     {
       "q": "Há encomenda mínima para t-shirts em quantidade?",
-      "a": "Não nas lojas pensadas para o consumidor. A Marmalade Co. vende a partir de uma peça e tem preços de pack a partir de 3 peças do mesmo produto (3 por 14,95 €, 5 por {{TEE:five}} €, 10 por {{TEE:ten}} €), por isso o preço de quantidade começa nas três t-shirts. Os grossistas exigem muitas vezes conta de empresa. As estamparias, por outro lado, fazem normalmente orçamentos a partir de 10–25 peças, por causa da preparação."
+      "a": "Não nas lojas pensadas para o consumidor. A Marmalade Co. vende a partir de uma peça e tem preços de pack a partir de 3 peças do mesmo produto (3 por {{TEE:three}} €, 5 por {{TEE:five}} €, 10 por {{TEE:ten}} €), por isso o preço de quantidade começa nas três t-shirts. Os grossistas exigem muitas vezes conta de empresa. As estamparias, por outro lado, fazem normalmente orçamentos a partir de 10–25 peças, por causa da preparação."
     },
     {
       "q": "Que tamanhos devo encomendar para um grupo sem lista de tamanhos?",

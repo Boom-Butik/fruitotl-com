@@ -6,6 +6,25 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_print_quote_and_pickup_are_separate(self):
+        text = "{{TEE:twenty}} {{TEE:freeFrom}} {{TEE:hundred+246}} {{TEE:each100+246}}"
+        self.assertEqual(self.render(text, "pt", ten=30), "60,00 80,00 546 5,46")
+        self.assertEqual(self.render(text, "pl", shipping=9), "81,90 80,00 655,50 6,56")
+
+    def test_workwear_single_and_pack_prices(self):
+        prices = {"currency": "EUR", "shipping": 6, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
+            {"id": "polo", "price": 11, "packs": {"10": 70}},
+            {"id": "hoodie", "price": 22, "packs": {"10": 130}},
+            {"id": "long-sleeve", "price": 10, "packs": {"10": 59.95}},
+            {"id": "zip-hoodie", "price": 29, "packs": {"10": 164.95}}]}
+        text = ("{{TEE:outfitSingle}} {{TEE:employee}} {{TEE:longSleeveEach}} "
+                "{{TEE:zipHoodieSingle}} {{TEE:zipHoodieEach}}")
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "pl")["body_html"],
+                             "47,00 27,20 6,00 29,00 16,50")
+
     def test_festival_pack_and_delivery(self):
         prices = {"currency": "EUR", "shipping": 6, "home_delivery": 7,
                   "free_shipping_from": 80, "products": [
