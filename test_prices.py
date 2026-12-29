@@ -16,6 +16,8 @@ class PriceExamples(unittest.TestCase):
              patch.object(build, "read_json", return_value={"body_html": text}):
             self.assertEqual(build.read_page("test.json", "pt")["body_html"],
                              "13,95 36,90 31,90 43,90")
+            with patch.object(build, "read_json", return_value={"body_html": "{{TEE:joggersPLN:compact}}"}):
+                self.assertEqual(build.read_page("test.json", "pl")["body_html"], "60")
             prices["currency"] = "SEK"
             for item, amount in zip(prices["products"][1:], [130, 210, 170, 300]):
                 item["price"] = amount

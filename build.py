@@ -192,8 +192,15 @@ def read_page(path, lang):
         if "{{TEE:" + key in raw:
             amounts[key] = Decimal(str(prices[field]))
     items = {p["id"]: p for p in prices["products"]}
+    if "{{TEE:singleXXXL" in raw:
+        amounts["singleXXXL"] = Decimal(str(tee["price_xxxl"]))
     if "{{TEE:joggers" in raw:
         amounts["joggers"] = Decimal(str(items["sweatpants"]["price"]))
+        amounts["joggersThreeSingles"] = 3 * amounts["joggers"]
+        if "{{TEE:joggersPLN" in raw:
+            # The Polish guide quotes an illustrative exchange rate.
+            amounts["joggersPLN"] = (amounts["joggers"] * Decimal("4.3")).quantize(
+                Decimal("1"), rounding=ROUND_HALF_UP)
         for key, top in (("joggersHood", "hoodie"), ("joggersCrew", "sweatshirt"),
                          ("joggersZip", "zip-hoodie")):
             if "{{TEE:" + key in raw:
