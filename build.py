@@ -197,6 +197,11 @@ def read_page(path, lang):
     if "{{TEE:joggers" in raw:
         amounts["joggers"] = Decimal(str(items["sweatpants"]["price"]))
         amounts["joggersThreeSingles"] = 3 * amounts["joggers"]
+        for size in (3, 5, 10):
+            if f"TEE:joggersPack{size}" in raw or f"TEE:joggersEach{size}" in raw:
+                total = Decimal(str(items["sweatpants"]["packs"][str(size)]))
+                amounts[f"joggersPack{size}"] = total
+                amounts[f"joggersEach{size}"] = total / size
         if "{{TEE:joggersPLN" in raw:
             # The Polish guide quotes an illustrative exchange rate.
             amounts["joggersPLN"] = (amounts["joggers"] * Decimal("4.3")).quantize(
@@ -262,7 +267,7 @@ def read_page(path, lang):
         else:
             value = amounts[key]
         number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
-        if lang == "sv" and key in ("polo", "hoodie"):
+        if lang == "sv" and key in ("polo", "hoodie", "joggersPack10"):
             number = format(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP), ",.2f").replace(",", " ")
         compact = lang == "sv" or key.startswith(("hundred", "fifty")) or match[1].endswith(":compact")
         if compact and number.endswith(".00"):

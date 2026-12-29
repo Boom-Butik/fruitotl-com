@@ -6,6 +6,19 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_jogger_packs_and_unit_prices(self):
+        prices = {"currency": "EUR", "shipping": 6, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
+            {"id": "sweatpants", "price": 15, "packs": {"3": 32, "5": 48, "10": 91.95}}]}
+        text = "{{TEE:joggersPack3}} {{TEE:joggersEach3}} {{TEE:joggersEach5}} {{TEE:joggersEach10}}"
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "fr")["body_html"],
+                             "32,00 10,67 9,60 9,20")
+            del prices["products"][1]["packs"]["3"]
+            with self.assertRaises(KeyError):
+                build.read_page("test.json", "fr")
+
     def test_joggers_and_tops_sold_separately(self):
         prices = {"currency": "EUR", "shipping": 6, "products": [
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
