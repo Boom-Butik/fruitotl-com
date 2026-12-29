@@ -19,11 +19,11 @@ class PriceExamples(unittest.TestCase):
             {"id": "long-sleeve", "price": 10, "packs": {"10": 59.95}},
             {"id": "zip-hoodie", "price": 29, "packs": {"10": 164.95}}]}
         text = ("{{TEE:outfitSingle}} {{TEE:employee}} {{TEE:longSleeveEach}} "
-                "{{TEE:zipHoodieSingle}} {{TEE:zipHoodieEach}}")
+                "{{TEE:zipHoodieSingle}} {{TEE:zipHoodieEach}} {{TEE:zipExtra}}")
         with patch.object(build, "load_prices", return_value=prices), \
              patch.object(build, "read_json", return_value={"body_html": text}):
             self.assertEqual(build.read_page("test.json", "pl")["body_html"],
-                             "47,00 27,20 6,00 29,00 16,50")
+                             "47,00 27,20 6,00 29,00 16,50 7,00")
 
     def test_festival_pack_and_delivery(self):
         prices = {"currency": "EUR", "shipping": 6, "home_delivery": 7,

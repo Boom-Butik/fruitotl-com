@@ -208,6 +208,9 @@ def read_page(path, lang):
             amounts[name + "Single"] = Decimal(str(items[item]["price"]))
         if "{{TEE:" + name + "Each" in raw:
             amounts[name + "Each"] = Decimal(str(items[item]["packs"]["10"])) / 10
+    if "{{TEE:zipExtra" in raw:
+        amounts["zipExtra"] = (Decimal(str(items["zip-hoodie"]["price"]))
+                               - Decimal(str(items["hoodie"]["price"])))
     if "{{TEE:outfitSingle" in raw:
         amounts["outfitSingle"] = 2 * single + sum(
             Decimal(str(items[item]["price"])) for item in ("polo", "hoodie")
