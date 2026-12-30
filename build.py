@@ -963,15 +963,23 @@ def build_articles_list(site, languages, articles, articles_by_key, all_sites, c
 """
     return h + body
 
+def article_alternates(languages, all_sites, key):
+    per = {}
+    for site in languages:
+        lang = site["lang"]
+        other = all_sites[lang]["articles_by_key"].get(key)
+        if other:
+            per[lang] = page_url(site, other["slug"])
+    alts = alternates_for(languages, per)
+    if key == "size-guide":
+        alts.append(("da", "https://fruitoftheloom.dk/artikel-stoerrelsesguide"))
+    return alts
+
 def build_article(site, languages, a, articles_by_key, all_sites, ctx):
     lang = site["lang"]; ui = site["ui"]
     X = lambda s: expand(s, lang, site, articles_by_key, ctx)
     url = page_url(site, a["slug"])
-    per = {}
-    for L in languages:
-        other = all_sites[L["lang"]]["articles_by_key"].get(a["key"])
-        if other: per[L["lang"]] = page_url(L, other["slug"])
-    alts = alternates_for(languages, per)
+    alts = article_alternates(languages, all_sites, a["key"])
     def target(L):
         other = all_sites[L["lang"]]["articles_by_key"].get(a["key"])
         base = f"/{L['dir']}/" if L["dir"] else "/"
@@ -1176,8 +1184,7 @@ def main():
             if a["key"] in numbered:
                 path = f"{prefix}{a['slug']}.html"
                 pages[path] = number_placements(pages[path])
-            per = {x["lang"]: page_url(x, all_sites[x["lang"]]["articles_by_key"][a["key"]]["slug"]) for x in langs if a["key"] in all_sites[x["lang"]]["articles_by_key"]}
-            urls.append((page_url(site, a["slug"]), a["date_modified"], "0.8", "monthly", alternates_for(langs, per)))
+            urls.append((page_url(site, a["slug"]), a["date_modified"], "0.8", "monthly", article_alternates(langs, all_sites, a["key"])))
     en = all_sites["en"]["site"]
     CURRENT_PAGE[0] = "404"
     pages["404.html"] = build_404(en, langs)
