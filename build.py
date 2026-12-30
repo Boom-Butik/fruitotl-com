@@ -1028,6 +1028,20 @@ REQ_SITE = ["lang","hreflang","og_locale","dir","language_name","region_name","a
 REQ_UI = ["nav_retailers","nav_prices","nav_articles","nav_faq","menu_open","back_to_articles","quick_answer","read_article","all_articles","related_guides","faq_heading","search_placeholder","search_label","showing_all","showing_n","col_retailer","col_area","col_website","col_type","badge_online","badge_store","badge_chain","tag_recommended","tag_cheapest","tag_fast","tag_store","tag_lowprice","mobile_cta","footer_tagline","not_affiliated","breadcrumb_home","logo_sub","language_label","articles_teaser_label","articles_teaser_heading","articles_teaser_p","articles_hero_eyebrow","articles_h1_html","articles_hero_p","articles_title","articles_description","articles_keywords","not_found_title","not_found_p","not_found_btn","og_alt","updated_label"]
 REQ_INDEX = ["title","description","keywords","hero_eyebrow","h1_html","hero_p","stats","breadcrumb_current","quick_answer","intro_label","intro_h2","intro_html","top_pick","retailers","table_heading","price_guide","quality_guide","faq_h2","faq","about","privacy","teaser_keys","brand_desc","website_desc","org_desc","knows_about"]
 
+def check_child_sizes(key, body):
+    if key in ("kids", "size-guide"):
+        tables = re.findall(r"<table\b[^>]*>(.*?)</table>", body, re.S)
+        rows = [re.findall(r"<tr>\s*<td>(\d+)</td>", table) for table in tables]
+        if "92 98 104 116 128 140 152 164".split() not in rows:
+            return "check EU child height table"
+    if key == "kids":
+        for message in re.findall(r"{{CTA:[^|]+\|([^|]+)\|", body):
+            if re.search(r"104\s*[–-]\s*152", message) and "116" not in message:
+                return "check separate sizes for children's tops and hoodies"
+        if re.search(r"<li><strong>[^<]*\b3 cm\b", body):
+            return "check unsupported 3 cm sizing rule"
+
+
 def validate(site, articles, ctx):
     lang = site.get("lang","?")
     for k in REQ_SITE:
@@ -1050,6 +1064,9 @@ def validate(site, articles, ctx):
         if not re.fullmatch(r"[a-z0-9-]+", a.get("slug","")): ctx["errors"].append(f"[{lang}] slug '{a.get('slug')}' must be ascii lowercase/hyphens")
         for d in ("date_published","date_modified"):
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(a.get(d,""))): ctx["errors"].append(f"[{lang}] {a.get('key')}: bad {d}")
+        problem = check_child_sizes(a.get("key"), a.get("body_html", ""))
+        if problem:
+            ctx["errors"].append(f"[{lang}] {a.get('key')}: {problem}")
         if a.get("key") == "size-guide":
             # Kids' height 98-104 can coincide with an old adult range.
             copy = json.dumps(a, ensure_ascii=False)
