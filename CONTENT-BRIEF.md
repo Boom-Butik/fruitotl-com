@@ -49,7 +49,7 @@ wording is "not operated by Fruit of the Loom, Inc. / Fruit of the Loom Internat
 
 Use the [manufacturer's EU chart](https://www.fruitoftheloom.eu/size-guide?language=en_GB) for body measurements. S 89–94 · M 96.5–101.5 · L 104–109 · XL 112–117 · 2XL 119.5–124.5 · 3XL 127–132 · 4XL 134.5–139.5 · 5XL 142–147. No men's XS chest range is given. Check availability per style and colour. A roomier sweatshirt cut does not change the body measurement. Use model-specific sources for flat garment dimensions.
 
-Kids by height: 104 (3–4 y), 116 (5–6), 128 (7–8), 140 (9–11), 152 (12–13), 164 (14–15).
+The [EU youth chart](https://www.fruitoftheloom.eu/size-guide/youth?language=en_GB) lists reference heights in cm with approximate ages in years. The pairs are 92 (1–2), 98 (2–3), 104 (3–4), 116 (5–6), 128 (7–8), 140 (9–11), 152 (12–13) and 164 (14–15). It gives no height intervals or automatic conversion to adult XS. The [international](https://marmaladeco.com/collections/kids) and [Swedish](https://marmalade.se/collections/barn) stores list sizes by style. Check the actual variants and stock separately. The men's waist measurements in cm are S 81, M 86, L 91.5, XL 96.5 and 2XL 101.5. The chart gives no waist values for 3XL to 5XL.
 
 ## Rules for every article
 1. Language: write natively for the target market — not a word-for-word translation. Localise examples, spelling, currency wording (always EUR), and search terms people really use in that language.
