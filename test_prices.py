@@ -1,4 +1,6 @@
 """Price examples in copy must follow the same pack data as the calculator."""
+import shutil
+import subprocess
 import unittest
 from unittest.mock import patch
 
@@ -6,6 +8,22 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_separate_packs_cross_pickup_threshold(self):
+        prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 80, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
+            {"id": "sweatpants", "packs": {"3": 32}},
+            {"id": "hoodie", "packs": {"3": 47.99}},
+            {"id": "sweatshirt", "packs": {"3": 31}},
+            {"id": "zip-hoodie", "packs": {"3": 62}}]}
+        text = "{{TEE:hoodThree}} {{TEE:hoodThreeDelivered}} {{TEE:crewThree}} {{TEE:zipThree}}"
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "en")["body_html"],
+                             "79.99 85.99 63.00 94.00")
+            prices["products"][1]["packs"]["3"] = 32.01
+            self.assertEqual(build.read_page("test.json", "en")["body_html"],
+                             "80.00 80.00 63.01 94.01")
+
     def test_jogger_packs_and_unit_prices(self):
         prices = {"currency": "EUR", "shipping": 6, "products": [
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
@@ -175,3 +193,33 @@ class PriceExamples(unittest.TestCase):
     def test_unknown_amount_stops_build(self):
         with self.assertRaises(KeyError):
             self.render("{{TEE:missing}}")
+
+    @unittest.skipUnless(shutil.which("node"), "JavaScript requires Node")
+    def test_quantity_and_product_link(self):
+        setup = """
+const assert = require('node:assert/strict');
+const events = {}, bind = (name, fn) => events[name] = fn;
+const options = ['/a', '/b'].map(path => ({dataset: {path, packs:'{"1":12,"3":30}'}}));
+const product = {options, selectedIndex:0, addEventListener:bind};
+const qty = {value:'3', max:'10000', addEventListener:bind};
+const t = {}, u = {}, go = {};
+const fields = {'.calc-p':product, '.calc-q':qty, '.calc-t':t, '.calc-u':u, '.calc-go':go};
+const dataset = {base:'https://example.org/__PATH__', lang:'en', ship:'0'};
+const document = {querySelectorAll:() => [{dataset, querySelector:k=>fields[k]}]};
+"""
+        checks = """
+assert.match(t.textContent, /30/);
+product.selectedIndex = 1;
+for(const value of ['1.000', '1e2', '1.5', '', '0', '-1', '10001']){
+  qty.value = value;
+  events.change();
+  assert.equal(t.textContent, '-');
+  assert.equal(u.textContent, '-');
+  assert.equal(go.href, 'https://example.org/b');
+}
+qty.value = '1';
+events.input();
+assert.match(t.textContent, /12/);
+"""
+        script = build.CALC_JS.removeprefix("<script>").removesuffix("</script>")
+        subprocess.run(["node", "-"], input=setup + script + checks, text=True, check=True)
