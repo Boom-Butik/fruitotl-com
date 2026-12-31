@@ -17,8 +17,8 @@
       "price": 6.95,
       "packs": {
         "3": 14.95,
-        "5": 15.0,
-        "10": 30.0
+        "5": 22.95,
+        "10": 40.95
       },
       "price_xxxl": 8.95
     },
@@ -87,7 +87,7 @@
     {
       "id": "sweatpants",
       "path": "/products/fruit-of-the-loom-sweatpants-med-elastik",
-      "price": 16.95,
+      "price": 11.95,
       "packs": {
         "3": 31.95,
         "5": 49.95,
@@ -115,5 +115,5 @@
       }
     }
   ],
-  "checked": "2026-12-16"
+  "checked": "2027-01-01"
 }
