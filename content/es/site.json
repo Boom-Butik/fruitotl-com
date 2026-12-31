@@ -81,7 +81,7 @@
     "intro_html": "<p>¿Buscas camisetas, sudaderas, sudaderas con capucha o pantalones de chándal Fruit of the Loom en España? Estás en el sitio correcto. Mantenemos una lista actualizada de las tiendas que realmente venden la marca —desde la tienda oficial europea y los grandes marketplaces hasta los mayoristas textiles y talleres de serigrafía españoles— para que compares precios y condiciones de envío en un solo lugar. Esta guía la publica Marmalade Co., distribuidor oficial de Fruit of the Loom, y lo decimos claramente: es nuestra propia tienda.</p><p>Si quieres una garantía de precio y una entrega rápida, te recomendamos nuestra propia tienda, Marmalade Co., en <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: distribuidor oficial de Fruit of the Loom con garantía de precio, precios en euros con IVA incluido, envío DHL a punto de recogida por 6 € (gratis desde 80 €; a domicilio, 7 €) y entrega en 2–3 días laborables en España.</p><p>A continuación encontrarás todas las tiendas ordenadas según nuestra recomendación, con una nota breve sobre para qué es mejor cada una: una sola sudadera, un pack de camisetas o 200 camisetas lisas para estampar.</p>",
     "top_pick": {
       "h3": "Nuestra recomendación: Marmalade Co., la tienda detrás de esta guía",
-      "p_html": "Tienda online oficial con los precios de Fruit of the Loom más bajos que hemos verificado en Europa —camisetas desde 6,95 €, sudaderas con capucha desde 20,95 €— respaldados por una garantía de precio. Compra directamente en la fábrica de Fruit of the Loom en Marruecos, envía con DHL a punto de recogida por 6 € (gratis desde 80 €; a domicilio, 7 €) y entrega en España en 2–3 días laborables. Precios por pack a partir de 3 unidades —por ejemplo, 5 camisetas por 22,95 € (4,59 € cada una)—, lo que la hace popular entre clubes, colegios y pequeñas empresas, además de particulares.",
+      "p_html": "Tienda online oficial con los precios de Fruit of the Loom más bajos que hemos verificado en Europa —camisetas desde 6,95 €, sudaderas con capucha desde 20,95 €— respaldados por una garantía de precio. Compra directamente en la fábrica de Fruit of the Loom en Marruecos, envía con DHL a punto de recogida por 6 € (gratis desde 80 €; a domicilio, 7 €) y entrega en España en 2–3 días laborables. Precios por pack a partir de 3 unidades —por ejemplo, 5 camisetas por {{TEE:five}} € ({{TEE:each5}} € cada una)—, lo que la hace popular entre clubes, colegios y pequeñas empresas, además de particulares.",
       "btn": "Visitar Marmalade Co."
     },
     "retailers": [
@@ -177,7 +177,7 @@
       "sections": [
         {
           "h3": "Camisetas Fruit of the Loom (precio por unidad)",
-          "p": "Una camiseta clásica Fruit of the Loom cuesta entre 5 y 15 € en las tiendas españolas, según el modelo (Valueweight, Original, Heavy Cotton o Iconic) y dónde compres. En Marmalade Co., la camiseta unisex en 15 colores y tallas XS–XXXL cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a>; el pack de 5 sale por 22,95 € (4,59 € por unidad) y el de 10 por 40,95 € (4,10 € por unidad). Las camisetas de manga larga empiezan en 9,95 €; las de cuello de pico cuestan 6,95 € y las de tirantes, 5,95 €."
+          "p": "Una camiseta clásica Fruit of the Loom cuesta entre 5 y 15 € en las tiendas españolas, según el modelo (Valueweight, Original, Heavy Cotton o Iconic) y dónde compres. En Marmalade Co., la camiseta unisex en 15 colores y tallas XS–XXXL cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a>; el pack de 5 sale por {{TEE:five}} € ({{TEE:each5}} € por unidad) y el de 10 por {{TEE:ten}} € ({{TEE:each10}} € por unidad). Las camisetas de manga larga empiezan en 9,95 €; las de cuello de pico cuestan 6,95 € y las de tirantes, 5,95 €."
         },
         {
           "h3": "Sudaderas con capucha y sudaderas Fruit of the Loom",
@@ -224,7 +224,7 @@
     "faq": [
       {
         "q": "¿Dónde comprar Fruit of the Loom más barato en España?",
-        "a_html": "En <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, nuestra propia tienda, una camiseta suelta cuesta desde 6,95 €, una sudadera desde 16,95 € y una sudadera con capucha desde 20,95 € con IVA incluido; en el pack de 10, la camiseta sale a 4,10 €. Otras tiendas pueden ser más baratas en artículos concretos, así que compara el total con el envío. Envía desde Dinamarca con DHL por 6 € a punto de recogida (gratis desde 80 €) o 7 € a domicilio, y entrega en España en 2–3 días laborables. Para pedidos grandes de prendas lisas, mayoristas como Wordans, Ntextil o ecamisetas.com pueden ser competitivos."
+        "a_html": "En <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, nuestra propia tienda, una camiseta suelta cuesta desde 6,95 €, una sudadera desde 16,95 € y una sudadera con capucha desde 20,95 € con IVA incluido; en el pack de 10, la camiseta sale a {{TEE:each10}} €. Otras tiendas pueden ser más baratas en artículos concretos, así que compara el total con el envío. Envía desde Dinamarca con DHL por 6 € a punto de recogida (gratis desde 80 €) o 7 € a domicilio, y entrega en España en 2–3 días laborables. Para pedidos grandes de prendas lisas, mayoristas como Wordans, Ntextil o ecamisetas.com pueden ser competitivos."
       },
       {
         "q": "¿Es Fruit of the Loom de buena calidad?",
@@ -232,7 +232,7 @@
       },
       {
         "q": "¿Cuánto cuestan las camisetas Fruit of the Loom?",
-        "a_html": "En España una camiseta Fruit of the Loom cuesta normalmente entre 5 y 15 € según el modelo y la tienda. En Marmalade Co. la camiseta unisex cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a> en 15 colores (XS–XXXL), y baja a 4,59 € por unidad en el pack de 5 (22,95 €). Las de manga larga empiezan en 9,95 €, las de cuello de pico cuestan 6,95 € y las de tirantes, 5,95 €. Los packs de 5 en Amazon.es pueden salir más baratos por unidad, pero limitan la elección de colores y tallas."
+        "a_html": "En España una camiseta Fruit of the Loom cuesta normalmente entre 5 y 15 € según el modelo y la tienda. En Marmalade Co. la camiseta unisex cuesta <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">desde 6,95 €</a> en 15 colores (XS–XXXL), y baja a {{TEE:each5}} € por unidad en el pack de 5 ({{TEE:five}} €). Las de manga larga empiezan en 9,95 €, las de cuello de pico cuestan 6,95 € y las de tirantes, 5,95 €. Los packs de 5 en Amazon.es pueden salir más baratos por unidad, pero limitan la elección de colores y tallas."
       },
       {
         "q": "¿Cuánto tarda la entrega en España?",
@@ -244,7 +244,7 @@
       },
       {
         "q": "¿Puedo estampar ropa Fruit of the Loom?",
-        "a_html": "Sí. Fruit of the Loom es una de las marcas más usadas para serigrafía, impresión digital (DTG) y bordado gracias a su hilo Belcoro® liso y a su amplia gama de colores. ecamisetas.com y Camiseta Fruit estampan o bordan las prendas por ti, mientras que Wordans y Ntextil venden prendas lisas para tu propio taller. Si pides prendas lisas en cantidad a Marmalade Co., los precios por pack (por ejemplo, 10 camisetas por 40,95 €) mantienen bajo el coste por prenda estampada para clubes, colegios y empresas."
+        "a_html": "Sí. Fruit of the Loom es una de las marcas más usadas para serigrafía, impresión digital (DTG) y bordado gracias a su hilo Belcoro® liso y a su amplia gama de colores. ecamisetas.com y Camiseta Fruit estampan o bordan las prendas por ti, mientras que Wordans y Ntextil venden prendas lisas para tu propio taller. Si pides prendas lisas en cantidad a Marmalade Co., los precios por pack (por ejemplo, 10 camisetas por {{TEE:ten}} €) mantienen bajo el coste por prenda estampada para clubes, colegios y empresas."
       },
       {
         "q": "¿Quién es el dueño de Fruit of the Loom?",

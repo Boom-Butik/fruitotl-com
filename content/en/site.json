@@ -81,7 +81,7 @@
     "intro_html": "<p>Looking for Fruit of the Loom t-shirts, hoodies, sweatshirts or jog pants in Europe? You are in the right place. We keep a continuously updated list of the retailers that actually stock the brand — from the official European shop and the big marketplaces to Irish clothing shops and textile wholesalers — so you can compare prices and delivery terms in one place.</p><p>This guide is published by Marmalade Co., and if you want fast delivery and a price guarantee, our own shop on <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">marmaladeco.com</a>: an official Fruit of the Loom retailer with a price guarantee, EUR prices including VAT, DHL to a pickup point for €6 (free from €80) or home delivery for €7, and delivery in 2–3 business days to Ireland, Germany, France, the Netherlands, Belgium, Austria, Italy, Spain, Portugal, Poland and Finland.</p><p>Below you will find every retailer — our own shop first, the others compared on the same criteria — with a short note on what each one is best for — whether that is a single hoodie, a multi-pack of tees or 200 blank shirts for printing.</p>",
     "top_pick": {
       "h3": "Our recommendation: Marmalade Co.",
-      "p_html": "Our own shop and an official online retailer: t-shirts from €6.95, hoodies from €20.95, with a price guarantee on identical products. Buys directly from the Fruit of the Loom factory in Morocco, ships with DHL (€6 to a pickup point, free from €80; €7 home delivery) and delivers in 2–3 business days. Pack prices from 3 pieces — for example 5 t-shirts for €22.95 or 10 for €40.95 — make it popular with clubs, schools and small businesses as well as private shoppers.",
+      "p_html": "Our own shop and an official online retailer: t-shirts from €6.95, hoodies from €20.95, with a price guarantee on identical products. Buys directly from the Fruit of the Loom factory in Morocco, ships with DHL (€6 to a pickup point, free from €80; €7 home delivery) and delivers in 2–3 business days. Pack prices from 3 pieces — for example 5 t-shirts for €{{TEE:five}} or 10 for €{{TEE:ten}} — make it popular with clubs, schools and small businesses as well as private shoppers.",
       "btn": "Visit Marmalade Co."
     },
     "retailers": [
@@ -196,7 +196,7 @@
       "sections": [
         {
           "h3": "Fruit of the Loom t-shirts (price per piece)",
-          "p": "A classic Fruit of the Loom t-shirt costs roughly €5–€15 across European retailers, depending on the model (Valueweight, Original, Heavy Cotton or Iconic) and where you buy. At Marmalade Co., our own shop, the unisex t-shirt in 15 colours and sizes XS–XXXL costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> — or €22.95 for a 5-pack (€4.59 each) and €40.95 for a 10-pack (€4.10 each). Long-sleeve tees start at €9.95, V-necks at €6.95 and tank tops at €5.95."
+          "p": "A classic Fruit of the Loom t-shirt costs roughly €5–€15 across European retailers, depending on the model (Valueweight, Original, Heavy Cotton or Iconic) and where you buy. At Marmalade Co., our own shop, the unisex t-shirt in 15 colours and sizes XS–XXXL costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> — or €{{TEE:five}} for a 5-pack (€{{TEE:each5}} each) and €{{TEE:ten}} for a 10-pack (€{{TEE:each10}} each). Long-sleeve tees start at €9.95, V-necks at €6.95 and tank tops at €5.95."
         },
         {
           "h3": "Fruit of the Loom hoodies and sweatshirts",
@@ -243,7 +243,7 @@
     "faq": [
       {
         "q": "Where can I buy Fruit of the Loom cheapest in Europe?",
-        "a_html": "At <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, our own shop, single t-shirts cost €6.95, sweatshirts €16.95 and hoodies €20.95 incl. VAT, and a 10-pack of t-shirts costs €4.10 each. Other shops can be cheaper on single items, so compare totals including shipping. Marmalade Co. also offers pack prices from 3 pieces and a price guarantee. It is the shop behind this site; it ships from Denmark with DHL (€6 to a pickup point, free from €80; €7 home delivery) and delivers in 2–3 business days to Ireland, Germany, France and eight other EU countries. For bulk orders of blank garments, wholesalers such as Ntextil or Textil-Großhandel can be competitive."
+        "a_html": "At <a href=\"{{SHOP}}\" rel=\"sponsored nofollow\" target=\"_blank\">Marmalade Co.</a>, our own shop, single t-shirts cost €6.95, sweatshirts €16.95 and hoodies €20.95 incl. VAT, and a 10-pack of t-shirts costs €{{TEE:each10}} each. Other shops can be cheaper on single items, so compare totals including shipping. Marmalade Co. also offers pack prices from 3 pieces and a price guarantee. It is the shop behind this site; it ships from Denmark with DHL (€6 to a pickup point, free from €80; €7 home delivery) and delivers in 2–3 business days to Ireland, Germany, France and eight other EU countries. For bulk orders of blank garments, wholesalers such as Ntextil or Textil-Großhandel can be competitive."
       },
       {
         "q": "Is Fruit of the Loom good quality?",
@@ -251,7 +251,7 @@
       },
       {
         "q": "What do Fruit of the Loom t-shirts cost?",
-        "a_html": "In Europe a Fruit of the Loom t-shirt typically costs €5–€15 depending on the model and retailer. At Marmalade Co. the unisex t-shirt costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> in 15 colours (XS–XXXL), or €22.95 for five (€4.59 each) and €40.95 for ten (€4.10 each). Long-sleeve tees start at €9.95, V-necks at €6.95 and tank tops at €5.95. Multi-packs on Amazon and OTTO can be cheaper per piece but usually limit your choice of colours and sizes."
+        "a_html": "In Europe a Fruit of the Loom t-shirt typically costs €5–€15 depending on the model and retailer. At Marmalade Co. the unisex t-shirt costs <a href=\"{{SHOP:/collections/t-shirts-herre}}\" rel=\"sponsored nofollow\" target=\"_blank\">from €6.95</a> in 15 colours (XS–XXXL), or €{{TEE:five}} for five (€{{TEE:each5}} each) and €{{TEE:ten}} for ten (€{{TEE:each10}} each). Long-sleeve tees start at €9.95, V-necks at €6.95 and tank tops at €5.95. Multi-packs on Amazon and OTTO can be cheaper per piece but usually limit your choice of colours and sizes."
       },
       {
         "q": "How long does delivery take in Europe?",
@@ -263,7 +263,7 @@
       },
       {
         "q": "Can I get Fruit of the Loom clothing printed?",
-        "a_html": "Yes. Fruit of the Loom is one of the most widely used brands for screen printing, DTG and embroidery, thanks to its smooth Belcoro® yarn and wide colour range. Clothes2order Ireland and Textil-Großhandel print or embroider the garments for you, while Ntextil sells blanks for your own printer. If you order blank garments in quantity from Marmalade Co., the pack prices (t-shirts from €4.10 each in 10-packs, with a personal quote for larger orders) keep the cost per printed piece low for clubs, schools and businesses."
+        "a_html": "Yes. Fruit of the Loom is one of the most widely used brands for screen printing, DTG and embroidery, thanks to its smooth Belcoro® yarn and wide colour range. Clothes2order Ireland and Textil-Großhandel print or embroider the garments for you, while Ntextil sells blanks for your own printer. If you order blank garments in quantity from Marmalade Co., the pack prices (t-shirts from €{{TEE:each10}} each in 10-packs, with a personal quote for larger orders) keep the cost per printed piece low for clubs, schools and businesses."
       },
       {
         "q": "Who owns Fruit of the Loom?",

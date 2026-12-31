@@ -880,7 +880,7 @@ def build_index(site, languages, articles_by_key, all_sites, ctx):
         tags = "".join(f'<span class="tag tag-{t}">{esc(tag_label[t])}</span>' for t in r.get("tags", []))
         tags = f'<div class="tags">{tags}</div>' if tags else ""
         addr = f'<div class="td-address">{esc(r["address"])}</div>' if r.get("address") else ""
-        href = shop_url(lang, "/", "homepage-retailer-row") if re.search(r"marmalade(co)?\.(com|se|dk)", r["url"]) else r["url"]
+        href = shop_url(lang, "/", "homepage-retailer-row") if r["url"].rstrip("/") == shop_base(lang) else r["url"]
         rows.append(f"""      <tr>
         <td>{i+1:02d}</td>
         <td><strong>{esc(r['name'])}</strong><div class="td-info">{tags}{X(r['info'])}{addr}</div></td>
@@ -1178,8 +1178,7 @@ def main():
         prefix = f"{d}/" if d else ""
         CURRENT_PAGE[0] = "home"
         pages[f"{prefix}index.html"] = build_index(site, langs, abk, all_sites, ctx)
-        if site["lang"] == "sv":
-            pages[f"{prefix}index.html"] = number_placements(pages[f"{prefix}index.html"])
+        pages[f"{prefix}index.html"] = number_placements(pages[f"{prefix}index.html"])
         urls.append((page_url(site), site["index"].get("date_modified", TODAY), "1.0", "weekly", alternates_for(langs, {x["lang"]: page_url(x) for x in langs}) + [("da", "https://fruitoftheloom.dk/")]))
         CURRENT_PAGE[0] = "guides"
         pages[f"{prefix}{site['articles_slug']}.html"] = build_articles_list(site, langs, arts, abk, all_sites, ctx)
