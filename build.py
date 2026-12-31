@@ -264,7 +264,7 @@ def read_page(path, lang):
     if page.get("key") == "price-per-100" and ship_cost(prices, amounts["fifty"]):
         raise ValueError(f"50 shirts no longer qualify for free pickup in {path}")
     amounts["twenty"] = ten * 2
-    for size, pack in [(1, single), (3, three), (5, five), (10, ten)]:
+    for size, pack in [(1, single), (3, three), (5, five), (10, ten), (20, amounts["twenty"])]:
         delivered = pack + Decimal(str(ship_cost(prices, pack)))
         amounts[f"ship{size}"] = delivered
         amounts[f"shipEach{size}"] = delivered / size

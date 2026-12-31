@@ -183,6 +183,11 @@ class PriceExamples(unittest.TestCase):
         self.assertEqual(self.render(text, three=18, shipping=9, free=18),
                          "7.00 9.00 16.00 18.00 6.00 0.00 18.00 6.00")
 
+    def test_two_ten_packs_ship_together(self):
+        text = "{{TEE:twenty}} / {{TEE:ship20}}"
+        self.assertEqual(self.render(text, "es", ten=30, free=80), "60,00 / 66,00")
+        self.assertEqual(self.render(text, "es", ten=40, free=80), "80,00 / 80,00")
+
     def test_french_ten_single_shirts(self):
         text = "{{TEE:ten}} / {{TEE:tenSingles}} / {{TEE:save10}}"
         self.assertEqual(self.render(text, "fr", ten=48), "48,00 / 70,00 / 22,00")
