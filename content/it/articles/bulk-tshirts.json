@@ -21,7 +21,7 @@
     },
     {
       "q": "C'è un ordine minimo per le t-shirt in quantità?",
-      "a": "Non nei negozi pensati anche per i privati. Marmalade Co. vende da un pezzo e ha prezzi a pacchetto fissi per 3, 5 e 10 pezzi dello stesso prodotto (per la t-shirt 14,95 €, {{TEE:five}} € e {{TEE:ten}} €), quindi il prezzo \"in quantità\" parte già da tre t-shirt. I grossisti spesso chiedono un account aziendale più che una quantità minima. Le stamperie invece fanno preventivi di solito da circa 10–25 pezzi per via dei costi di avviamento."
+      "a": "Non nei negozi pensati anche per i privati. Marmalade Co. vende da un pezzo e ha prezzi a pacchetto fissi per 3, 5 e 10 pezzi dello stesso prodotto (per la t-shirt {{TEE:three}} €, {{TEE:five}} € e {{TEE:ten}} €), quindi il prezzo \"in quantità\" parte già da tre t-shirt. I grossisti spesso chiedono un account aziendale più che una quantità minima. Le stamperie invece fanno preventivi di solito da circa 10–25 pezzi per via dei costi di avviamento."
     },
     {
       "q": "Quali taglie ordinare per un gruppo senza elenco taglie?",

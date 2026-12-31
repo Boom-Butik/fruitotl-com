@@ -163,6 +163,17 @@ class PriceExamples(unittest.TestCase):
         self.assertEqual(self.render(text), "4.10 409.50 609.50 6.10")
         self.assertEqual(self.render(text, "de", 30), "3,00 300 500 5,00")
 
+    def test_bulk_table_requires_free_pickup_from_fifty(self):
+        prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 150,
+                  "products": [{"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 18, "10": 30}}]}
+        page = {"key": "price-per-100", "body_html": "{{TEE:twenty}} / {{TEE:fifty}}"}
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value=page):
+            self.assertEqual(build.read_page("test.json", "it")["body_html"], "60,00 / 150")
+            prices["free_shipping_from"] = 150.01
+            with self.assertRaisesRegex(ValueError, "50 shirts"):
+                build.read_page("test.json", "it")
+
     def test_single_and_three_pack_delivery(self):
         text = ("{{TEE:single}} {{TEE:pickup1}} {{TEE:ship1}} {{TEE:three}} "
                 "{{TEE:each3}} {{TEE:pickup3}} {{TEE:ship3}} {{TEE:shipEach3}}")

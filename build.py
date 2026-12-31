@@ -260,6 +260,9 @@ def read_page(path, lang):
         if "{{TEE:team}}" in raw and ship_cost(prices, team):
             raise ValueError(f"Team order no longer qualifies for free pickup in {path}")
         amounts.update(team=team, employee=team / 10)
+    # The 50, 100 and 250 rows quote the pack subtotal as the delivered price.
+    if page.get("key") == "price-per-100" and ship_cost(prices, amounts["fifty"]):
+        raise ValueError(f"50 shirts no longer qualify for free pickup in {path}")
     amounts["twenty"] = ten * 2
     for size, pack in [(1, single), (3, three), (5, five), (10, ten)]:
         delivered = pack + Decimal(str(ship_cost(prices, pack)))
