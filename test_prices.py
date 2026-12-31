@@ -29,6 +29,24 @@ class PriceExamples(unittest.TestCase):
             with self.assertRaises(KeyError):
                 build.read_page("test.json", "sv")
 
+    def test_swedish_examples_require_free_pickup_and_cheaper_sweatshirt(self):
+        prices = {"currency": "SEK", "shipping": 49, "free_shipping_from": 610, "products": [
+            {"id": "t-shirt", "price": 69, "packs": {"3": 149, "5": 229, "10": 409}},
+            {"id": "polo", "packs": {"10": 719}},
+            {"id": "hoodie", "price": 225, "packs": {"10": 1289}},
+            {"id": "sweatshirt", "price": 179}]}
+        text = "{{TEE:team}} {{TEE:hoodieExtra}} {{TEE:hoodie:pack:10}}"
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "sv")["body_html"], "2826 46 1 289")
+            prices["free_shipping_from"] = 3000
+            with self.assertRaisesRegex(ValueError, "free pickup"):
+                build.read_page("test.json", "sv")
+            prices["free_shipping_from"] = 610
+            prices["products"][-1]["price"] = 225
+            with self.assertRaisesRegex(ValueError, "no longer cheaper"):
+                build.read_page("test.json", "sv")
+
     def test_separate_packs_cross_pickup_threshold(self):
         prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 80, "products": [
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},

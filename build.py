@@ -240,6 +240,11 @@ def read_page(path, lang):
             amounts[name + "Single"] = Decimal(str(items[item]["price"]))
         if "{{TEE:" + name + "Each" in raw:
             amounts[name + "Each"] = Decimal(str(items[item]["packs"]["10"])) / 10
+    if "{{TEE:hoodieExtra" in raw:
+        amounts["hoodieExtra"] = (Decimal(str(items["hoodie"]["price"]))
+                                  - Decimal(str(items["sweatshirt"]["price"])))
+        if amounts["hoodieExtra"] <= 0:
+            raise ValueError(f"Sweatshirt no longer cheaper than hoodie in {path}")
     if "{{TEE:zipExtra" in raw:
         amounts["zipExtra"] = (Decimal(str(items["zip-hoodie"]["price"]))
                                - Decimal(str(items["hoodie"]["price"])))
@@ -252,6 +257,8 @@ def read_page(path, lang):
         for item in ("polo", "hoodie"):
             amounts[item] = Decimal(str(items[item]["packs"]["10"]))
         team = ten * 2 + amounts["polo"] + amounts["hoodie"]
+        if "{{TEE:team}}" in raw and lang == "sv" and ship_cost(prices, team):
+            raise ValueError(f"Team order no longer qualifies for free pickup in {path}")
         amounts.update(team=team, employee=team / 10)
     amounts["twenty"] = ten * 2
     for size, pack in [(1, single), (3, three), (5, five), (10, ten)]:
@@ -292,7 +299,7 @@ def read_page(path, lang):
         else:
             value = amounts[key]
         number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
-        if lang == "sv" and key in ("polo", "hoodie", "joggersPack10", "hoodTen", "zipThree"):
+        if lang == "sv" and (product or key in ("polo", "hoodie", "joggersPack10", "hoodTen", "zipThree")):
             number = format(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP), ",.2f").replace(",", " ")
         compact = lang == "sv" or key.startswith(("hundred", "fifty")) or match[1].endswith(":compact")
         if compact and number.endswith(".00"):
