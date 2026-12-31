@@ -313,7 +313,7 @@ def read_page(path, lang):
 
 def ship_cost(P, subtotal):
     """cheapest standard delivery: pickup point / ombud (free from free_shipping_from)"""
-    if P.get("free_shipping_from") and subtotal >= P["free_shipping_from"]: return 0.0
+    if P.get("free_shipping_from") and Decimal(str(subtotal)) >= Decimal(str(P["free_shipping_from"])): return 0.0
     return float(P.get("shipping", 0))
 
 def pack_options(p):

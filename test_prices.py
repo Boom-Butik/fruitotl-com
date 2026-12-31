@@ -183,6 +183,11 @@ class PriceExamples(unittest.TestCase):
         self.assertEqual(self.render(text, three=18, shipping=9, free=18),
                          "7.00 9.00 16.00 18.00 6.00 0.00 18.00 6.00")
 
+    def test_decimal_pickup_threshold(self):
+        text = "{{TEE:ship10}}"
+        self.assertEqual(self.render(text, ten=79.95, free=79.95), "79.95")
+        self.assertEqual(self.render(text, ten=79.94, free=79.95), "85.94")
+
     def test_two_ten_packs_ship_together(self):
         text = "{{TEE:twenty}} / {{TEE:ship20}}"
         self.assertEqual(self.render(text, "es", ten=30, free=80), "60,00 / 66,00")
