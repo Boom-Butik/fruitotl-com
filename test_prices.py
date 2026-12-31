@@ -190,6 +190,8 @@ class PriceExamples(unittest.TestCase):
     def test_workwear_and_savings(self):
         text = "{{TEE:twenty}} {{TEE:team}} {{TEE:employee}} {{TEE:save5}} {{TEE:save10}}"
         self.assertEqual(self.render(text, ten=30), "60.00 240.00 24.00 15.00 40.00")
+        with self.assertRaisesRegex(ValueError, "free pickup"):
+            self.render(text, ten=30, free=241)
 
     def test_workwear_rows_use_exact_packs_before_rounding(self):
         text = "{{TEE:poloEach}} {{TEE:polo}} {{TEE:hoodieEach}} {{TEE:hoodie}} {{TEE:team}}"

@@ -257,7 +257,7 @@ def read_page(path, lang):
         for item in ("polo", "hoodie"):
             amounts[item] = Decimal(str(items[item]["packs"]["10"]))
         team = ten * 2 + amounts["polo"] + amounts["hoodie"]
-        if "{{TEE:team}}" in raw and lang == "sv" and ship_cost(prices, team):
+        if "{{TEE:team}}" in raw and ship_cost(prices, team):
             raise ValueError(f"Team order no longer qualifies for free pickup in {path}")
         amounts.update(team=team, employee=team / 10)
     amounts["twenty"] = ten * 2
