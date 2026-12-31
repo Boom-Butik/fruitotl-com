@@ -247,7 +247,7 @@ def read_page(path, lang):
         amounts["outfitSingle"] = 2 * single + sum(
             Decimal(str(items[item]["price"])) for item in ("polo", "hoodie")
         )
-    if any("{{TEE:" + key in raw for key in ("team", "employee", "polo", "hoodie")):
+    if any("{{TEE:" + key + "}}" in raw for key in ("team", "employee", "polo", "hoodie")):
         # Keep pack totals exact. Only round unit prices for display.
         for item in ("polo", "hoodie"):
             amounts[item] = Decimal(str(items[item]["packs"]["10"]))
@@ -274,7 +274,18 @@ def read_page(path, lang):
 
     def amount(match):
         key = match[1].removesuffix(":compact")
-        if re.fullmatch(r"(hundred|each100)\+\d+", key):
+        if key == "checked":
+            return datetime.date.fromisoformat(prices["checked"]).isoformat()
+        product = re.fullmatch(r"([a-z-]+):(pack|unit|save):(1|3|5|10)", key)
+        if product:
+            item, kind, size = product.groups()
+            row = items[item]
+            base = Decimal(str(row["price"]))
+            total = base if size == "1" else Decimal(str(row["packs"][size]))
+            value = {"pack": total, "unit": total / int(size), "save": base * int(size) - total}[kind]
+            if kind == "save" and value <= 0:
+                raise ValueError(f"No saving on {size} {item} in {path}")
+        elif re.fullmatch(r"(hundred|each100)\+\d+", key):
             # Decoration quote for the entire run, before rounding per shirt.
             total = ten * 10 + Decimal(key.split("+")[1])
             value = total if key.startswith("hundred") else total / 100

@@ -8,6 +8,27 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_table_uses_same_price_snapshot_for_date_and_amounts(self):
+        polo = {"id": "polo", "price": 11, "packs": {"10": 63.95}}
+        prices = {"currency": "EUR", "checked": "2027-01-01", "shipping": 6, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}}, polo]}
+        text = ("December 2026 | {{TEE:checked}} {{TEE:polo:pack:1}} {{TEE:polo:pack:10}} "
+                "{{TEE:polo:unit:10}} {{TEE:polo:save:10}}")
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": text}):
+            self.assertEqual(build.read_page("test.json", "en")["body_html"],
+                             "December 2026 | 2027-01-01 11.00 63.95 6.40 46.05")
+            prices.update(currency="SEK", checked="2027-02-01")
+            polo["packs"]["10"] = 65
+            self.assertEqual(build.read_page("test.json", "sv")["body_html"],
+                             "December 2026 | 2027-02-01 11 65 6,50 45")
+            polo["packs"]["10"] = 110
+            with self.assertRaisesRegex(ValueError, "No saving"):
+                build.read_page("test.json", "sv")
+            del polo["packs"]["10"]
+            with self.assertRaises(KeyError):
+                build.read_page("test.json", "sv")
+
     def test_separate_packs_cross_pickup_threshold(self):
         prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 80, "products": [
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
