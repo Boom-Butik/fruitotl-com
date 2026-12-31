@@ -260,9 +260,15 @@ def read_page(path, lang):
         if "{{TEE:team}}" in raw and ship_cost(prices, team):
             raise ValueError(f"Team order no longer qualifies for free pickup in {path}")
         amounts.update(team=team, employee=team / 10)
-    # The 50, 100 and 250 rows quote the pack subtotal as the delivered price.
-    if page.get("key") == "price-per-100" and ship_cost(prices, amounts["fifty"]):
+    # These examples quote the subtotal as the price including pickup.
+    key = page.get("key")
+    if key in {"price-per-100", "bulk-tshirts"} and ship_cost(prices, amounts["fifty"]):
         raise ValueError(f"50 shirts no longer qualify for free pickup in {path}")
+    if (key in {"blank-t-shirts", "event-t-shirts", "wholesale"}
+            and "{{TEE:hundred" in raw and ship_cost(prices, amounts["hundred"])):
+        raise ValueError(f"100 shirts no longer qualify for free pickup in {path}")
+    if key == "tracksuit" and amounts.get("hoodTenFee"):
+        raise ValueError(f"10 sets no longer qualify for free pickup in {path}")
     amounts["twenty"] = ten * 2
     for size, pack in [(1, single), (3, three), (5, five), (10, ten), (20, amounts["twenty"])]:
         delivered = pack + Decimal(str(ship_cost(prices, pack)))
@@ -356,10 +362,16 @@ XXXL_NOTE = {
     "sv": "Styckvis i XXXL: {items}, före frakt. Flerpackspriset är detsamma i alla storlekar."
 }
 
+def delivery_text(text, prices, lang):
+    for token, field in (("{ship}", "shipping"), ("{free}", "free_shipping_from")):
+        amount = f"{Decimal(str(prices.get(field, 0))):.2f}".removesuffix(".00")
+        text = text.replace(token, amount if lang == "en" else amount.replace(".", ","))
+    return text
+
 def price_table_html(lang, ids=None):
     P = load_prices(lang)
     if not P: return ""
-    L = PRICE_L10N.get(lang, PRICE_L10N["en"]); ship = float(P.get("shipping", 0))
+    L = PRICE_L10N.get(lang, PRICE_L10N["en"])
     prods = [p for p in P["products"] if not ids or p["id"] in ids]
     head = "".join(f"<th>{q} {L['pcs']}</th>" for q in P["quantities"])
     rows = []
@@ -369,12 +381,13 @@ def price_table_html(lang, ids=None):
         for q in P["quantities"]:
             if q not in packs:
                 cells.append("<td>–</td>"); continue
-            sub = packs[q]; total = sub + ship_cost(P, sub)
+            sub = Decimal(str(packs[q]))
+            total = sub + Decimal(str(ship_cost(P, sub)))
             # Round half cents like the interactive calculator, without binary float ties.
-            unit = (Decimal(str(total)) / q).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            unit = (total / q).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
             cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, unit)} {L['each']}</small></td>")
         rows.append(f"<tr><td>{esc(L['names'].get(p['id'], p['id']))}</td>{''.join(cells)}</tr>")
-    cap = L["caption"].replace("{ship}", f"{ship:g}").replace("{free}", f"{float(P.get('free_shipping_from', 0)):g}").replace("{date}", P.get("checked", ""))
+    cap = delivery_text(L["caption"], P, lang).replace("{date}", P.get("checked", ""))
     big = [p for p in prods if p.get("price_xxxl")]  # only single items cost more in XXXL
     if big:
         items = ", ".join(f"{L['names'].get(p['id'], p['id'])} {fmt_money(P, lang, p['price_xxxl'])}" for p in big)
@@ -405,7 +418,7 @@ def calculator_html(lang, site):
                  f'{fmt_money(P, lang, p["price"])}</option>')
     base = shop_url(lang, "/__PATH__", "calculator", raw=True)
     return f"""<div class="calc" data-ship="{ship}" data-free="{free}" data-cur="{P.get('currency', 'EUR')}" data-base="{esc(base)}" data-lang="{lang}">
-<h3>{esc(L['calc_h'])}</h3><p>{esc(L['calc_p'].replace('{ship}', f'{ship:g}').replace('{free}', f'{free:g}'))}</p>
+<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang))}</p>
 <div class="calc-row"><label>{esc(L['product'])}<select class="calc-p">{opts}</select></label><label>{esc(L['qty'])}<input class="calc-q" type="number" min="1" max="10000" value="10"></label></div>
 <div class="calc-out"><div><span>{esc(L['total'])}</span><strong class="calc-t">–</strong></div><div><span>{esc(L['per_piece'])}</span><strong class="calc-u">–</strong></div></div>
 <a class="btn-red calc-go" href="{esc(shop_url(lang, '/collections/all', 'calculator'))}" rel="nofollow sponsored" target="_blank">{esc(L['go'])} →</a>

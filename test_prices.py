@@ -183,6 +183,37 @@ class PriceExamples(unittest.TestCase):
         self.assertEqual(self.render(text, three=18, shipping=9, free=18),
                          "7.00 9.00 16.00 18.00 6.00 0.00 18.00 6.00")
 
+    def test_free_pickup_claims_include_exact_threshold(self):
+        prices = {"currency": "EUR", "shipping": 6, "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 18, "10": 30}},
+            {"id": "sweatpants", "packs": {"10": 105}},
+            {"id": "hoodie", "packs": {"10": 120}}]}
+        for key, token, amount in (("bulk-tshirts", "fifty", 150),
+                                   ("blank-t-shirts", "hundred", 300),
+                                   ("wholesale", "hundred", 300),
+                                   ("event-t-shirts", "hundred", 300),
+                                   ("tracksuit", "hoodTen", 225)):
+            page = {"key": key, "body_html": "{{TEE:" + token + "}}"}
+            with self.subTest(key=key), patch.object(build, "load_prices", return_value=prices), \
+                 patch.object(build, "read_json", return_value=page):
+                prices["free_shipping_from"] = amount
+                build.read_page("test.json", "en")
+                prices["free_shipping_from"] += 0.01
+                with self.assertRaisesRegex(ValueError, "free pickup"):
+                    build.read_page("test.json", "en")
+
+    def test_decimal_shipping_in_table_and_calculator(self):
+        prices = {"currency": "EUR", "shipping": 6.10, "free_shipping_from": 79.95,
+                  "quantities": [10], "products": [
+                      {"id": "t-shirt", "path": "/shirt", "price": 1, "packs": {"10": 1.05}}]}
+        with patch.object(build, "load_prices", return_value=prices):
+            for lang, sep in (("en", "."), ("fi", ","), ("nl", ",")):
+                table = build.price_table_html(lang)
+                self.assertIn("0" + sep + "72", table)
+                for html in (table, build.calculator_html(lang, {})):
+                    self.assertIn("6" + sep + "10", html)
+                    self.assertIn("79" + sep + "95", html)
+
     def test_decimal_pickup_threshold(self):
         text = "{{TEE:ship10}}"
         self.assertEqual(self.render(text, ten=79.95, free=79.95), "79.95")
