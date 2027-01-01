@@ -25,7 +25,7 @@
     },
     {
       "q": "¿Puedo usar una camiseta Fruit of the Loom como camiseta interior?",
-      "a": "Sí. La Valueweight T, de unos 165 g/m², es lo bastante ligera para ir bajo una camisa, cuesta 6,95 €, tiene 15 colores y llega hasta la 3XL. La de cuello en V queda oculta con el cuello abierto; las camisetas de tirantes desde 5,95 € son la opción más ligera."
+      "a": "Sí. La Valueweight T, de unos 165 g/m², es lo bastante ligera para ir bajo una camisa, cuesta desde {{TEE:single}} €, tiene 15 colores y llega hasta la 3XL. La de cuello en V queda oculta con el cuello abierto; las camisetas de tirantes desde 5,95 € son la opción más ligera."
     }
   ],
   "related": [

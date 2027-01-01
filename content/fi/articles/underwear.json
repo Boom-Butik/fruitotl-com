@@ -25,7 +25,7 @@
     },
     {
       "q": "Voiko Fruit of the Loom t-paitaa käyttää aluspaitana?",
-      "a": "Voi. Noin 165 g/m² Valueweight T on riittävän kevyt kauluspaidan alle, maksaa 6,95 € ja on 15 värissä kokoon 3XL asti. V-kaulainen pysyy piilossa avoimen kauluksen alla; alkaen 5,95 € hihattomat ovat kevyin vaihtoehto."
+      "a": "Voi. Noin 165 g/m² Valueweight T on riittävän kevyt kauluspaidan alle, maksaa alkaen {{TEE:single}} € ja on 15 värissä kokoon 3XL asti. V-kaulainen pysyy piilossa avoimen kauluksen alla; alkaen 5,95 € hihattomat ovat kevyin vaihtoehto."
     }
   ],
   "related": [

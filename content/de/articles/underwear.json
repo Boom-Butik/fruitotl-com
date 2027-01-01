@@ -25,7 +25,7 @@
     },
     {
       "q": "Kann ich ein Fruit-of-the-Loom-T-Shirt als Unterhemd tragen?",
-      "a": "Ja. Das Valueweight-T mit ca. 165 g/m² ist leicht genug, um unter einem Hemd zu sitzen, kostet 6,95 € und gibt es in 15 Farben bis 3XL. Das V-Neck-T-Shirt bleibt unter einem offenen Kragen verborgen; Tanktops ab 5,95 € sind die leichteste Option."
+      "a": "Ja. Das Valueweight-T mit ca. 165 g/m² ist leicht genug, um unter einem Hemd zu sitzen, kostet ab {{TEE:single}} € und gibt es in 15 Farben bis 3XL. Das V-Neck-T-Shirt bleibt unter einem offenen Kragen verborgen; Tanktops ab 5,95 € sind die leichteste Option."
     }
   ],
   "related": [

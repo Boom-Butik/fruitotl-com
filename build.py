@@ -341,7 +341,7 @@ def fmt_eur(lang, v):
     if lang == "en": return "€" + s
     s = s.replace(",", "X").replace(".", ",").replace("X", ".")
     if lang in ("pl", "fi", "fr"): s = s.replace(".", " ")
-    return s + " €"
+    return "€ " + s if lang == "nl" else s + " €"
 
 def fmt_money(P, lang, v):
     if P.get("currency") == "SEK":
@@ -381,13 +381,13 @@ CALC_LIMIT = {
     "sv": "Beräkningen gäller till och med storlek XXL.",
 }
 
-def size_note(lang, prices, products, calculator=False):
+def size_note(lang, prices, products):
     names = PRICE_L10N[lang]["names"]
     items = [f"{names.get(p['id'], p['id'])} {fmt_money(prices, lang, p['price_xxxl'])}"
              for p in products if p.get("price_xxxl")]
     if not items:
         return ""
-    limit = CALC_LIMIT[lang] + " " if calculator else ""
+    limit = CALC_LIMIT[lang] + " "
     return " " + limit + XXXL_NOTE[lang].replace("{items}", ", ".join(items))
 
 def price_table_html(lang, ids=None):
@@ -437,7 +437,7 @@ def calculator_html(lang, site):
                  f'{fmt_money(P, lang, p["price"])}</option>')
     base = shop_url(lang, "/__PATH__", "calculator", raw=True)
     return f"""<div class="calc" data-ship="{ship}" data-free="{free}" data-cur="{P.get('currency', 'EUR')}" data-base="{esc(base)}" data-lang="{lang}">
-<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang) + size_note(lang, P, P['products'], calculator=True))}</p>
+<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang) + size_note(lang, P, P['products']))}</p>
 <div class="calc-row"><label>{esc(L['product'])}<select class="calc-p">{opts}</select></label><label>{esc(L['qty'])}<input class="calc-q" type="number" min="1" max="10000" value="10"></label></div>
 <div class="calc-out"><div><span>{esc(L['total'])}</span><strong class="calc-t">–</strong></div><div><span>{esc(L['per_piece'])}</span><strong class="calc-u">–</strong></div></div>
 <a class="btn-red calc-go" href="{esc(shop_url(lang, '/collections/all', 'calculator'))}" rel="nofollow sponsored" target="_blank">{esc(L['go'])} →</a>

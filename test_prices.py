@@ -8,17 +8,17 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
-    def test_calculator_explains_single_item_size_prices(self):
+    def test_table_and_calculator_explain_single_item_size_prices(self):
         item = {"id": "t-shirt", "price": 7, "path": "/test"}
         for lang in build.PRICE_L10N:
-            prices = {"currency": "SEK" if lang == "sv" else "EUR", "products": [item]}
+            prices = {"currency": "SEK" if lang == "sv" else "EUR", "products": [item], "quantities": [1]}
             with self.subTest(lang=lang), patch.object(build, "load_prices", return_value=prices):
                 self.assertNotIn("XXXL", build.calculator_html(lang, {}))
                 item["price_xxxl"] = 91
-                html = build.calculator_html(lang, {})
-                self.assertIn(build.esc(build.CALC_LIMIT[lang]), html)
-                self.assertIn("XXXL", html)
-                self.assertIn(build.fmt_money(prices, lang, 91), html)
+                for html in (build.calculator_html(lang, {}), build.price_table_html(lang)):
+                    self.assertIn(build.esc(build.CALC_LIMIT[lang]), html)
+                    self.assertIn("XXXL", html)
+                    self.assertIn(build.fmt_money(prices, lang, 91), html)
                 del item["price_xxxl"]
 
     def test_table_uses_same_price_snapshot_for_date_and_amounts(self):

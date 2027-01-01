@@ -25,7 +25,7 @@
     },
     {
       "q": "Kan ik een Fruit of the Loom T-shirt als onderhemd dragen?",
-      "a": "Ja. Het Valueweight-T-shirt van ca. 165 g/m² is licht genoeg om onder een overhemd te dragen, kost €6,95 en komt in 15 kleuren tot en met 3XL. Het V-neck T-shirt blijft verborgen onder een open kraag; tanktops vanaf €5,95 zijn de lichtste optie."
+      "a": "Ja. Het Valueweight-T-shirt van ca. 165 g/m² is licht genoeg om onder een overhemd te dragen, kost vanaf €{{TEE:single}} en komt in 15 kleuren tot en met 3XL. Het V-neck T-shirt blijft verborgen onder een open kraag; tanktops vanaf €5,95 zijn de lichtste optie."
     }
   ],
   "related": [
