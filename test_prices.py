@@ -9,6 +9,47 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_build_rejects_packs_beaten_by_smaller_orders(self):
+        for product, size, price in (("sweatpants", "10", 100.95), ("sweatpants", "5", 56.95),
+                                     ("hoodie", "3", 64), ("zip-hoodie", "3", 83.85)):
+            with self.subTest(product=product, size=size), patch.dict(build._PRICES, clear=True):
+                prices = build.read_json(build.CONTENT + "/prices.json")
+                row = next(p for p in prices["products"] if p["id"] == product)
+                row["packs"][size] = price
+                with patch.object(build, "read_json", return_value=prices):
+                    with self.assertRaisesRegex(ValueError, product):
+                        build.load_prices("en")
+                    self.assertFalse(build._PRICES)
+
+    def test_finnish_joggers_follow_hoodie_pack_and_pickup_threshold(self):
+        prices = build.read_json(build.CONTENT + "/prices.json")
+        next(p for p in prices["products"] if p["id"] == "hoodie")["packs"]["3"] = 49.95
+        prices["free_shipping_from"] = 85
+        with patch.object(build, "load_prices", return_value=prices):
+            html = build.read_page(build.CONTENT + "/fi/articles/sweatpants.json", "fi")["body_html"]
+        self.assertIn("kolme hupparia 49,95 €", html)
+        self.assertIn("vähintään 85 €", html)
+
+    def test_local_pack_examples_follow_repricing(self):
+        for lang, file, changes, articles in [
+            ("sv", "prices-sv.json", {"sweatshirt": ("10", 1049), "hoodie": ("10", 1299),
+                                     "polo": ("10", 709)},
+             {"deals": ("1 049 kr", "1 299 kr", "709 kr"),
+              "cheapest": ("1 049 kr",), "where-to-buy": ("129,90 kr",)}),
+            ("de", "prices.json", {"sweatshirt": ("5", 56.95)}, {"sweatshirts": ("11,39 €",)}),
+        ]:
+            prices = build.read_json(build.CONTENT + "/" + file)
+            for row in prices["products"]:
+                if row["id"] in changes:
+                    size, value = changes[row["id"]]
+                    row["packs"][size] = value
+            with patch.object(build, "load_prices", return_value=prices):
+                for key, amounts in articles.items():
+                    path = f"{build.CONTENT}/{lang}/articles/{key}.json"
+                    page = build.read_page(path, lang)
+                    for amount in amounts:
+                        self.assertIn(amount, str(page))
+
     def test_january_copy_in_real_articles(self):
         import json
         from pathlib import Path

@@ -167,7 +167,19 @@ def load_prices(lang="en"):
     fn = LANG_CFG.get(lang, {}).get("prices", "prices.json")
     if fn not in _PRICES:
         pp = os.path.join(CONTENT, fn)
-        _PRICES[fn] = read_json(pp) if os.path.exists(pp) else {}
+        prices = read_json(pp) if os.path.exists(pp) else {}
+        # The table quotes the advertised pack, the calculator minimizes cost.
+        # Reject inconsistent feeds before rendering any language or caching data.
+        for item in prices.get("products", []):
+            for key, price in (item.get("packs") or {}).items():
+                size = int(key)
+                if size <= 1:
+                    continue
+                total = Decimal(str(price))
+                cheapest = Decimal(str(pack_total(item, size))).quantize(Decimal("0.01"))
+                if total > cheapest or total >= size * Decimal(str(item["price"])):
+                    raise ValueError(f"{fn}: check {item['id']} pack of {size} against smaller packs")
+        _PRICES[fn] = prices
     return _PRICES[fn]
 
 def read_page(path, lang):
