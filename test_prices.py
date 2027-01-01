@@ -8,6 +8,41 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_january_copy_in_real_articles(self):
+        import json
+        from pathlib import Path
+
+        languages = build.read_json(Path(build.CONTENT) / "languages.json")
+        config = patch.dict(build.LANG_CFG, {entry["lang"]: entry for entry in languages})
+        config.start()
+        self.addCleanup(config.stop)
+        for lang in build.PRICE_L10N:
+            prices = build.load_prices(lang)
+            note = build.joggers_note(lang, prices, prices["products"])
+            for key in ("deals", "sweatpants", "tracksuit", "cheapest"):
+                path = Path(build.CONTENT) / lang / "articles" / (key + ".json")
+                if not path.exists():
+                    continue
+                with self.subTest(lang=lang, key=key):
+                    raw = path.read_text(encoding="utf-8")
+                    self.assertNotIn("31 gennaio 2027", raw)
+                    self.assertNotIn("31 de enero de 2027", raw)
+                    page = build.read_page(path, lang)
+                    self.assertNotIn("{{TEE:joggers}}", json.loads(raw)["description"])
+                    self.assertNotIn("{{JOGGERS_NOTE}}", page["body_html"])
+                    if not note:
+                        continue
+                    if lang == "en" and key == "cheapest":
+                        self.assertIn(note, page["quick_answer"])
+                        self.assertIn(note, page["body_html"])
+                    with patch.dict(prices, checked="2027-02-01"):
+                        later = build.read_page(path, lang)
+                        self.assertNotIn(note, json.dumps(later, ensure_ascii=False))
+                        self.assertNotIn("{{JOGGERS_NOTE}}", later["body_html"])
+                    for src, dst in zip(json.loads(raw)["faq"], page["faq"], strict=True):
+                        if "{{TEE:joggers}}" in src["a"] or "{{TEE:joggersCrew}}" in src["a"]:
+                            self.assertIn(note, dst["a"])
+
     def test_joggers_deadline_survives_price_expansion(self):
         prices = {"currency": "EUR", "checked": "2027-01-01", "products": [
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},

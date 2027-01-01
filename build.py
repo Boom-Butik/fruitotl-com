@@ -194,15 +194,20 @@ def read_page(path, lang):
     items = {p["id"]: p for p in prices["products"]}
     if "{{TEE:singleXXXL" in raw:
         amounts["singleXXXL"] = Decimal(str(tee["price_xxxl"]))
-    if "{{TEE:joggers" in raw:
+    if "{{TEE:joggers" in raw or "{{TEE:sweatpants:pack:1}}" in raw:
         note = joggers_note(lang, prices, prices["products"])
         if note:
             if "quick_answer" in page:
                 page["quick_answer"] += note
+            for faq in page.get("faq", []):
+                if re.search(r"{{TEE:(?:joggers(?:Hood|Crew|Zip|PLN|ThreeSingles|Save\d+)?|sweatpants:pack:1)}}", faq["a"]):
+                    faq["a"] += note
             for section in page.get("index", {}).get("price_guide", {}).get("sections", []):
                 if "{{TEE:joggers" in section["p"]:
                     section["p"] += note
-            raw = json.dumps(page, ensure_ascii=False)
+        if "body_html" in page:
+            page["body_html"] = page["body_html"].replace("{{JOGGERS_NOTE}}", note)
+        raw = json.dumps(page, ensure_ascii=False)
 
         amounts["joggers"] = Decimal(str(items["sweatpants"]["price"]))
         amounts["joggersThreeSingles"] = 3 * amounts["joggers"]
@@ -408,9 +413,9 @@ def joggers_note(lang, prices, products):
         return ""
     return {
         "en": " The Classic sweatpants offer ends on 31 January 2027. Pack prices may differ between cuffed and open hems.",
-        "es": " La oferta de pantalones de chándal Classic termina el 31 de enero de 2027. El precio del pack puede variar según el modelo.",
+        "es": " La oferta por unidad de los pantalones de chándal Classic termina el 31 de enero de 2027. El precio del pack puede variar según el modelo.",
         "fi": " Classic-collegehousujen tarjous on voimassa 31.1.2027 asti. Pakettihinta voi vaihdella mallin mukaan.",
-        "it": " L’offerta sui pantaloni della tuta Classic è valida fino al 31 gennaio 2027. Il prezzo della confezione può variare in base al modello.",
+        "it": " L’offerta sul singolo paio di pantaloni della tuta Classic è valida fino al 31 gennaio 2027. Il prezzo della confezione può variare in base al modello.",
         "pl": " Promocja na spodnie dresowe Classic trwa do 31 stycznia 2027 r. Cena pakietu zależy od modelu.",
         "pt": " A promoção das calças de treino Classic termina a 31 de janeiro de 2027. O preço do pack pode variar consoante o modelo.",
         "sv": " Erbjudandet på Classic-mjukisbyxor gäller till och med 31 januari 2027. Paketpriset kan skilja sig mellan modeller med och utan mudd.",
