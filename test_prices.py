@@ -8,6 +8,30 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_joggers_deadline_survives_price_expansion(self):
+        prices = {"currency": "EUR", "checked": "2027-01-01", "products": [
+            {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
+            {"id": "sweatpants", "price": 11.95},
+        ]}
+        article = {"quick_answer": "Classic", "body_html": "{{TEE:joggers}} €"}
+        with patch.object(build, "load_prices", return_value=prices), patch.object(build, "read_json", return_value=article):
+            page = build.read_page("example.json", "fr")
+            self.assertIn("31 janvier 2027", page["quick_answer"])
+            self.assertEqual(page["body_html"], "11,95 €")
+
+    def test_joggers_note_matches_price_period_and_model(self):
+        item = {"id": "sweatpants", "price": 11.95, "path": "/test"}
+        prices = {"currency": "EUR", "checked": "2027-01-31", "products": [item, {"id": "t-shirt", "price": 7, "path": "/tee"}], "quantities": [1]}
+        for lang, deadline in (("de", "31. Januar"), ("nl", "31 januari"), ("fr", "31 janvier")):
+            with self.subTest(lang=lang), patch.object(build, "load_prices", return_value=prices):
+                self.assertIn(deadline, build.calculator_html(lang, {}))
+                self.assertIn(deadline, build.price_table_html(lang))
+                self.assertNotIn(deadline, build.price_table_html(lang, ["t-shirt"]))
+                with patch.dict(prices, checked="2027-02-01"):
+                    self.assertNotIn(deadline, build.calculator_html(lang, {}))
+                with patch.dict(item, price=16.95):
+                    self.assertNotIn(deadline, build.price_table_html(lang))
+
     def test_table_and_calculator_explain_single_item_size_prices(self):
         item = {"id": "t-shirt", "price": 7, "path": "/test"}
         for lang in build.PRICE_L10N:

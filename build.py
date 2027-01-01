@@ -195,6 +195,15 @@ def read_page(path, lang):
     if "{{TEE:singleXXXL" in raw:
         amounts["singleXXXL"] = Decimal(str(tee["price_xxxl"]))
     if "{{TEE:joggers" in raw:
+        note = joggers_note(lang, prices, prices["products"])
+        if note:
+            if "quick_answer" in page:
+                page["quick_answer"] += note
+            for section in page.get("index", {}).get("price_guide", {}).get("sections", []):
+                if "{{TEE:joggers" in section["p"]:
+                    section["p"] += note
+            raw = json.dumps(page, ensure_ascii=False)
+
         amounts["joggers"] = Decimal(str(items["sweatpants"]["price"]))
         amounts["joggersThreeSingles"] = 3 * amounts["joggers"]
         for size in (3, 5, 10):
@@ -390,6 +399,19 @@ def size_note(lang, prices, products):
     limit = CALC_LIMIT[lang] + " "
     return " " + limit + XXXL_NOTE[lang].replace("{items}", ", ".join(items))
 
+def joggers_note(lang, prices, products):
+    """Only show the verified offer with its matching January price snapshot."""
+    if not prices.get("checked", "").startswith("2027-01-") or prices.get("currency") != "EUR":
+        return ""
+    if not any(p["id"] == "sweatpants" and p.get("price") == 11.95 for p in products):
+        return ""
+    return {
+        "de": " Die Classic-Jogginghosen sind bis 31. Januar 2027 im Angebot. Der Paketpreis hängt vom Beinabschluss ab.",
+        "nl": " De aanbieding voor de Classic-joggingbroeken loopt tot en met 31 januari 2027. De pakketprijs kan verschillen per model.",
+        "fr": " L’offre sur les joggings Classic est valable jusqu’au 31 janvier 2027 inclus. Les prix par lot peuvent varier selon le modèle.",
+    }.get(lang, "")
+
+
 def price_table_html(lang, ids=None):
     P = load_prices(lang)
     if not P: return ""
@@ -410,7 +432,7 @@ def price_table_html(lang, ids=None):
             cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, unit)} {L['each']}</small></td>")
         rows.append(f"<tr><td>{esc(L['names'].get(p['id'], p['id']))}</td>{''.join(cells)}</tr>")
     cap = delivery_text(L["caption"], P, lang).replace("{date}", P.get("checked", ""))
-    cap += size_note(lang, P, prods)
+    cap += size_note(lang, P, prods) + joggers_note(lang, P, prods)
     return f'<table class="size price-table"><caption>{esc(cap)}</caption><thead><tr><th>{esc(L["product"])}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
 
 def calculator_html(lang, site):
@@ -437,7 +459,7 @@ def calculator_html(lang, site):
                  f'{fmt_money(P, lang, p["price"])}</option>')
     base = shop_url(lang, "/__PATH__", "calculator", raw=True)
     return f"""<div class="calc" data-ship="{ship}" data-free="{free}" data-cur="{P.get('currency', 'EUR')}" data-base="{esc(base)}" data-lang="{lang}">
-<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang) + size_note(lang, P, P['products']))}</p>
+<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang) + size_note(lang, P, P['products']) + joggers_note(lang, P, P['products']))}</p>
 <div class="calc-row"><label>{esc(L['product'])}<select class="calc-p">{opts}</select></label><label>{esc(L['qty'])}<input class="calc-q" type="number" min="1" max="10000" value="10"></label></div>
 <div class="calc-out"><div><span>{esc(L['total'])}</span><strong class="calc-t">–</strong></div><div><span>{esc(L['per_piece'])}</span><strong class="calc-u">–</strong></div></div>
 <a class="btn-red calc-go" href="{esc(shop_url(lang, '/collections/all', 'calculator'))}" rel="nofollow sponsored" target="_blank">{esc(L['go'])} →</a>
