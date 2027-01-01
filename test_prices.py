@@ -22,7 +22,13 @@ class PriceExamples(unittest.TestCase):
     def test_joggers_note_matches_price_period_and_model(self):
         item = {"id": "sweatpants", "price": 11.95, "path": "/test"}
         prices = {"currency": "EUR", "checked": "2027-01-31", "products": [item, {"id": "t-shirt", "price": 7, "path": "/tee"}], "quantities": [1]}
-        for lang, deadline in (("de", "31. Januar"), ("nl", "31 januari"), ("fr", "31 janvier")):
+        deadlines = {
+            "de": "31. Januar", "nl": "31 januari", "fr": "31 janvier",
+            "en": "31 January", "es": "31 de enero", "fi": "31.1.2027",
+            "it": "31 gennaio", "pl": "31 stycznia", "pt": "31 de janeiro", "sv": "31 januari",
+        }
+        for lang, deadline in deadlines.items():
+            prices["currency"], item["price"] = ("SEK", 125) if lang == "sv" else ("EUR", 11.95)
             with self.subTest(lang=lang), patch.object(build, "load_prices", return_value=prices):
                 self.assertIn(deadline, build.calculator_html(lang, {}))
                 self.assertIn(deadline, build.price_table_html(lang))

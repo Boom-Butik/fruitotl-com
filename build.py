@@ -401,11 +401,19 @@ def size_note(lang, prices, products):
 
 def joggers_note(lang, prices, products):
     """Only show the verified offer with its matching January price snapshot."""
-    if not prices.get("checked", "").startswith("2027-01-") or prices.get("currency") != "EUR":
+    currency, price = ("SEK", 125) if lang == "sv" else ("EUR", 11.95)
+    if not prices.get("checked", "").startswith("2027-01-") or prices.get("currency") != currency:
         return ""
-    if not any(p["id"] == "sweatpants" and p.get("price") == 11.95 for p in products):
+    if not any(p["id"] == "sweatpants" and p.get("price") == price for p in products):
         return ""
     return {
+        "en": " The Classic sweatpants offer ends on 31 January 2027. Pack prices may differ between cuffed and open hems.",
+        "es": " La oferta de pantalones de chándal Classic termina el 31 de enero de 2027. El precio del pack puede variar según el modelo.",
+        "fi": " Classic-collegehousujen tarjous on voimassa 31.1.2027 asti. Pakettihinta voi vaihdella mallin mukaan.",
+        "it": " L’offerta sui pantaloni della tuta Classic è valida fino al 31 gennaio 2027. Il prezzo della confezione può variare in base al modello.",
+        "pl": " Promocja na spodnie dresowe Classic trwa do 31 stycznia 2027 r. Cena pakietu zależy od modelu.",
+        "pt": " A promoção das calças de treino Classic termina a 31 de janeiro de 2027. O preço do pack pode variar consoante o modelo.",
+        "sv": " Erbjudandet på Classic-mjukisbyxor gäller till och med 31 januari 2027. Paketpriset kan skilja sig mellan modeller med och utan mudd.",
         "de": " Die Classic-Jogginghosen sind bis 31. Januar 2027 im Angebot. Der Paketpreis hängt vom Beinabschluss ab.",
         "nl": " De aanbieding voor de Classic-joggingbroeken loopt tot en met 31 januari 2027. De pakketprijs kan verschillen per model.",
         "fr": " L’offre sur les joggings Classic est valable jusqu’au 31 janvier 2027 inclus. Les prix par lot peuvent varier selon le modèle.",
