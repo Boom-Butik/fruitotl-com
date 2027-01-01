@@ -428,7 +428,7 @@ CALC_JS = """<script>
 document.querySelectorAll('.calc').forEach(function(c){
  var ship=parseFloat(c.dataset.ship),free=parseFloat(c.dataset.free||'0'),cur=c.dataset.cur||'EUR',lang=c.dataset.lang,base=c.dataset.base;
  var sel=c.querySelector('.calc-p'),q=c.querySelector('.calc-q'),t=c.querySelector('.calc-t'),u=c.querySelector('.calc-u'),go=c.querySelector('.calc-go');
- function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:0,maximumFractionDigits:2}).format(v);}
+ function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:cur==="SEK"&&Number.isInteger(v)?0:2,maximumFractionDigits:2}).format(v);}
  function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
  function run(){var n=Number(q.value),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
   go.href=base.replace('/__PATH__',o.dataset.path);

@@ -301,7 +301,12 @@ const dataset = {base:'https://example.org/__PATH__', lang:'en', ship:'0'};
 const document = {querySelectorAll:() => [{dataset, querySelector:k=>fields[k]}]};
 """
         checks = """
-assert.match(t.textContent, /30/);
+assert.equal(t.textContent, '€30.00');
+options[0].dataset.packs = JSON.stringify({1:7, 10:40.95});
+qty.value = '20';
+events.input();
+assert.equal(t.textContent, '€81.90');
+assert.equal(u.textContent, '€4.10');
 product.selectedIndex = 1;
 for(const value of ['1.000', '1e2', '1.5', '', '0', '-1', '10001']){
   qty.value = value;
