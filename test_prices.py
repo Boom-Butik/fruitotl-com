@@ -1,4 +1,5 @@
 """Price examples in copy must follow the same pack data as the calculator."""
+import re
 import shutil
 import subprocess
 import unittest
@@ -19,7 +20,7 @@ class PriceExamples(unittest.TestCase):
         for lang in build.PRICE_L10N:
             prices = build.load_prices(lang)
             note = build.joggers_note(lang, prices, prices["products"])
-            for key in ("deals", "sweatpants", "tracksuit", "cheapest"):
+            for key in ("deals", "sweatpants", "tracksuit", "cheapest", "sweatshirts", "where-to-buy", "kids"):
                 path = Path(build.CONTENT) / lang / "articles" / (key + ".json")
                 if not path.exists():
                     continue
@@ -32,9 +33,17 @@ class PriceExamples(unittest.TestCase):
                     self.assertNotIn("{{JOGGERS_NOTE}}", page["body_html"])
                     if not note:
                         continue
-                    if lang == "en" and key == "cheapest":
-                        self.assertIn(note, page["quick_answer"])
-                        self.assertIn(note, page["body_html"])
+                    src = json.loads(raw)
+                    quoted = re.search(r"{{TEE:joggers(?:Hood|Crew|Zip|PLN|ThreeSingles)?}}", src["quick_answer"])
+                    self.assertEqual(note in page["quick_answer"], bool(quoted))
+                    blocks = r"<(table|li|p)\b[^>]*>(.*?)</\1>"
+                    before = re.findall(blocks, src["body_html"], re.S)
+                    after = re.findall(blocks, page["body_html"], re.S)
+                    for (tag, original), (_, rendered) in zip(before, after, strict=True):
+                        if re.search(r"{{TEE:(?:joggers(?:Hood|Crew|Zip|ThreeSingles)?|sweatpants:pack:1)}}", original):
+                            if tag == "table":
+                                rendered = rendered.split("</caption>")[0]
+                            self.assertEqual(rendered.count(note), 1)
                     with patch.dict(prices, checked="2027-02-01"):
                         later = build.read_page(path, lang)
                         self.assertNotIn(note, json.dumps(later, ensure_ascii=False))
@@ -48,11 +57,12 @@ class PriceExamples(unittest.TestCase):
             {"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 20, "10": 36}},
             {"id": "sweatpants", "price": 11.95},
         ]}
-        article = {"quick_answer": "Classic", "body_html": "{{TEE:joggers}} €"}
+        article = {"quick_answer": "Classic", "body_html": "{{TEE:joggers}} €{{JOGGERS_NOTE}}"}
         with patch.object(build, "load_prices", return_value=prices), patch.object(build, "read_json", return_value=article):
             page = build.read_page("example.json", "fr")
-            self.assertIn("31 janvier 2027", page["quick_answer"])
-            self.assertEqual(page["body_html"], "11,95 €")
+            self.assertEqual(page["quick_answer"], "Classic")
+            self.assertIn("11,95 €", page["body_html"])
+            self.assertIn("31 janvier 2027", page["body_html"])
 
     def test_joggers_note_matches_price_period_and_model(self):
         item = {"id": "sweatpants", "price": 11.95, "path": "/test"}

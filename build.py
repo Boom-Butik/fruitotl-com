@@ -197,10 +197,11 @@ def read_page(path, lang):
     if "{{TEE:joggers" in raw or "{{TEE:sweatpants:pack:1}}" in raw:
         note = joggers_note(lang, prices, prices["products"])
         if note:
-            if "quick_answer" in page:
+            single_price = re.compile(r"{{TEE:(?:joggers(?:Hood|Crew|Zip|PLN|ThreeSingles|Save\d+)?|sweatpants:pack:1)}}")
+            if single_price.search(page.get("quick_answer", "")):
                 page["quick_answer"] += note
             for faq in page.get("faq", []):
-                if re.search(r"{{TEE:(?:joggers(?:Hood|Crew|Zip|PLN|ThreeSingles|Save\d+)?|sweatpants:pack:1)}}", faq["a"]):
+                if single_price.search(faq["a"]):
                     faq["a"] += note
             for section in page.get("index", {}).get("price_guide", {}).get("sections", []):
                 if "{{TEE:joggers" in section["p"]:
