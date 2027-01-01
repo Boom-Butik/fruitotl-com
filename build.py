@@ -171,14 +171,23 @@ def load_prices(lang="en"):
         # The table quotes the advertised pack, the calculator minimizes cost.
         # Reject inconsistent feeds before rendering any language or caching data.
         for item in prices.get("products", []):
-            for key, price in (item.get("packs") or {}).items():
-                size = int(key)
-                if size <= 1:
-                    continue
-                total = Decimal(str(price))
-                cheapest = Decimal(str(pack_total(item, size))).quantize(Decimal("0.01"))
-                if total > cheapest or total >= size * Decimal(str(item["price"])):
+            packs = item.get("packs") or {}
+            if set(packs) != {"3", "5", "10"}:
+                raise ValueError(f"{fn}: expected packs of 3, 5 and 10 for {item['id']}")
+            previous, count = None, 1
+            for size in (1, 3, 5, 10):
+                value = item.get("price") if size == 1 else packs[str(size)]
+                if type(value) not in (int, float) or not 0 < value < float("inf"):
+                    raise ValueError(f"{fn}: invalid price for {item['id']} x {size}")
+                total = Decimal(str(value))
+                if total != total.quantize(Decimal("0.01")):
+                    raise ValueError(f"{fn}: fractional cents for {item['id']} x {size}")
+                # Bulk examples repeat ten-packs. A smaller pack with a lower
+                # unit price can beat them even when one ten-pack is optimal.
+                if previous is not None and (total * count > previous * size
+                                             or total >= size * Decimal(str(item["price"]))):
                     raise ValueError(f"{fn}: check {item['id']} pack of {size} against smaller packs")
+                previous, count = total, size
         _PRICES[fn] = prices
     return _PRICES[fn]
 
@@ -495,7 +504,7 @@ CALC_JS = """<script>
 document.querySelectorAll('.calc').forEach(function(c){
  var ship=parseFloat(c.dataset.ship),free=parseFloat(c.dataset.free||'0'),cur=c.dataset.cur||'EUR',lang=c.dataset.lang,base=c.dataset.base;
  var sel=c.querySelector('.calc-p'),q=c.querySelector('.calc-q'),t=c.querySelector('.calc-t'),u=c.querySelector('.calc-u'),go=c.querySelector('.calc-go');
- function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:cur==="SEK"&&Number.isInteger(v)?0:2,maximumFractionDigits:2}).format(v);}
+ function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang==='pt'?'pt-PT':lang,{style:'currency',currency:cur,minimumFractionDigits:cur==="SEK"&&Number.isInteger(v)?0:2,maximumFractionDigits:2}).format(v);}
  function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
  function run(){var n=Number(q.value),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
   go.href=base.replace('/__PATH__',o.dataset.path);

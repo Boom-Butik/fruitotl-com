@@ -450,3 +450,43 @@ assert.match(t.textContent, /12/);
 """
         script = build.CALC_JS.removeprefix("<script>").removesuffix("</script>")
         subprocess.run(["node", "-"], input=setup + script + checks, text=True, check=True)
+        portuguese = setup.replace("lang:'en'", "lang:'pt'")
+        subprocess.run(["node", "-"], input=portuguese + script + """
+assert.equal(t.textContent.replaceAll(String.fromCharCode(160), ' '), '30,00 €');
+""", text=True, check=True)
+
+    def test_invalid_or_inverted_pack_prices_never_reach_the_calculator(self):
+        for changes in ({"3": 12}, {"1": 99}, {"0": 5}, {"-3": 5}, {"10": 0}, {"10": -5}, {"5": None}):
+            with self.subTest(changes=changes), patch.dict(build._PRICES, clear=True):
+                prices = build.read_json(build.CONTENT + "/prices.json")
+                tee = next(p for p in prices["products"] if p["id"] == "t-shirt")
+                tee["packs"].update(changes)
+                with patch.object(build, "read_json", return_value=prices):
+                    with self.assertRaisesRegex(ValueError, "t-shirt"):
+                        build.load_prices()
+                    self.assertFalse(build._PRICES)
+
+    def test_shipping_and_current_prices_in_local_copy(self):
+        prices = build.read_json(build.CONTENT + "/prices.json")
+        prices.update(shipping=8, home_delivery=9, free_shipping_from=85)
+        for p in prices["products"]:
+            p["price"] = {"sweatshirt": 18.95, "hoodie": 23.95, "zip-hoodie": 29.95}.get(p["id"], p["price"])
+        with patch.object(build, "load_prices", return_value=prices):
+            fi = str(build.read_page(build.CONTENT + "/fi/articles/sweatpants.json", "fi"))
+            self.assertEqual(fi.count("8 € (ilmainen 85 eurosta"), 4)
+            self.assertEqual(fi.count("kotiinkuljetus 9 €"), 2)
+            de = str(build.read_page(build.CONTENT + "/de/articles/sweatshirts.json", "de"))
+            self.assertIn("5 € Unterschied", de)
+            self.assertIn("Zip-Hoodie: 29,95 €", de)
+            self.assertNotIn("ab 80 €", de)
+        prices = build.read_json(build.CONTENT + "/prices-sv.json")
+        prices["free_shipping_from"] = 620
+        next(p for p in prices["products"] if p["id"] == "sweatshirt")["price"] = 185
+        with patch.object(build, "load_prices", return_value=prices):
+            deals = str(build.read_page(build.CONTENT + "/sv/articles/deals.json", "sv"))
+            self.assertIn("sweatshirts 185 kr", deals)
+            self.assertIn("kostar 185 kr", deals)
+            self.assertIn("sweatshirt <strong>179 kr", deals)
+            where = str(build.read_page(build.CONTENT + "/sv/articles/where-to-buy.json", "sv"))
+            self.assertNotIn("599 kr", where)
+            self.assertIn("sweatshirt 185 kr", where)
