@@ -287,6 +287,11 @@ class PriceExamples(unittest.TestCase):
              patch.object(build, "read_json", return_value={"faq": [{"a": text}]}):
             return build.read_page("example.json", lang)["faq"][0]["a"]
 
+    def test_hoodie_print_totals(self):
+        text = "{{TEE:hoodie50}} {{TEE:hoodie100}} {{TEE:hoodie100+200}} {{TEE:hoodieEach100+200}}"
+        self.assertEqual(self.render(text, "pt", hoodie=121.95), "609,75 1219,50 1419,50 14,20")
+        self.assertEqual(self.render(text, "pl", hoodie=110), "550,00 1100,00 1300,00 13,00")
+
     def test_round_only_after_calculating_totals(self):
         text = "{{TEE:each10}} {{TEE:hundred}} {{TEE:hundred+200}} {{TEE:each100+200}}"
         self.assertEqual(self.render(text), "4.10 409.50 609.50 6.10")

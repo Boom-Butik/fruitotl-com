@@ -337,6 +337,14 @@ def read_page(path, lang):
             value = {"pack": total, "unit": total / int(size), "save": base * int(size) - total}[kind]
             if kind == "save" and value <= 0:
                 raise ValueError(f"No saving on {size} {item} in {path}")
+        elif re.fullmatch(r"hoodie(50|100|Each100)(?:\+\d+)?", key):
+            count, _, extra = key.partition("+")
+            price = Decimal(str(items["hoodie"]["packs"]["10"]))
+            value = price * (5 if count == "hoodie50" else 10) + Decimal(extra or "0")
+            if count == "hoodieEach100":
+                value /= 100
+        elif key == "hoodieTwoFives":
+            value = 2 * Decimal(str(items["hoodie"]["packs"]["5"]))
         elif re.fullmatch(r"(hundred|each100)\+\d+", key):
             # Decoration quote for the entire run, before rounding per shirt.
             total = ten * 10 + Decimal(key.split("+")[1])
