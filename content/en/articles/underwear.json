@@ -25,7 +25,7 @@
     },
     {
       "q": "Can I use a Fruit of the Loom T-shirt as an undershirt?",
-      "a": "Yes. The Valueweight T at approx. 165 g/m² is light enough to sit under a shirt, costs from €6.95 and comes in 15 colours up to 3XL. The V-neck T-shirt stays hidden under an open collar; tank tops from €5.95 are the lightest option."
+      "a": "Yes. The Valueweight T at approx. 165 g/m² is light enough to sit under a shirt, costs from €{{TEE:single}} and comes in 15 colours up to 3XL. The V-neck T-shirt stays hidden under an open collar; tank tops from €5.95 are the lightest option."
     }
   ],
   "related": [

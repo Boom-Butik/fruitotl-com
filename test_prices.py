@@ -8,6 +8,19 @@ import build
 
 
 class PriceExamples(unittest.TestCase):
+    def test_table_and_calculator_explain_single_item_size_prices(self):
+        item = {"id": "t-shirt", "price": 7, "path": "/test"}
+        for lang in build.PRICE_L10N:
+            prices = {"currency": "SEK" if lang == "sv" else "EUR", "products": [item], "quantities": [1]}
+            with self.subTest(lang=lang), patch.object(build, "load_prices", return_value=prices):
+                self.assertNotIn("XXXL", build.calculator_html(lang, {}))
+                item["price_xxxl"] = 91
+                for html in (build.calculator_html(lang, {}), build.price_table_html(lang)):
+                    self.assertIn(build.esc(build.CALC_LIMIT[lang]), html)
+                    self.assertIn("XXXL", html)
+                    self.assertIn(build.fmt_money(prices, lang, 91), html)
+                del item["price_xxxl"]
+
     def test_table_uses_same_price_snapshot_for_date_and_amounts(self):
         polo = {"id": "polo", "price": 11, "packs": {"10": 63.95}}
         prices = {"currency": "EUR", "checked": "2027-01-01", "shipping": 6, "products": [
@@ -301,7 +314,12 @@ const dataset = {base:'https://example.org/__PATH__', lang:'en', ship:'0'};
 const document = {querySelectorAll:() => [{dataset, querySelector:k=>fields[k]}]};
 """
         checks = """
-assert.match(t.textContent, /30/);
+assert.equal(t.textContent, '€30.00');
+options[0].dataset.packs = JSON.stringify({1:7, 10:40.95});
+qty.value = '20';
+events.input();
+assert.equal(t.textContent, '€81.90');
+assert.equal(u.textContent, '€4.10');
 product.selectedIndex = 1;
 for(const value of ['1.000', '1e2', '1.5', '', '0', '-1', '10001']){
   qty.value = value;

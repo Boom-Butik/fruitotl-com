@@ -341,7 +341,7 @@ def fmt_eur(lang, v):
     if lang == "en": return "€" + s
     s = s.replace(",", "X").replace(".", ",").replace("X", ".")
     if lang in ("pl", "fi", "fr"): s = s.replace(".", " ")
-    return s + " €"
+    return "€ " + s if lang == "nl" else s + " €"
 
 def fmt_money(P, lang, v):
     if P.get("currency") == "SEK":
@@ -350,16 +350,16 @@ def fmt_money(P, lang, v):
     return fmt_eur(lang, v)
 
 XXXL_NOTE = {
-    "en": "Single items in XXXL: {items}, before delivery. Pack prices are the same in every size.",
-    "de": "Einzeln in XXXL: {items}, ohne Versand. Der Paketpreis ist in allen Größen gleich.",
-    "nl": "Per stuk in XXXL: {items}, zonder verzending. De pakketprijs is in alle maten gelijk.",
-    "fr": "À l'unité en XXXL : {items}, hors livraison. Le prix par lot est le même dans toutes les tailles.",
-    "es": "Por unidad en XXXL: {items}, sin envío. El precio por pack es el mismo en todas las tallas.",
-    "it": "Pezzo singolo in XXXL: {items}, consegna esclusa. Il prezzo a pacchetto è uguale in tutte le taglie.",
-    "pl": "Pojedyncze sztuki w XXXL: {items}, bez dostawy. Cena pakietu jest taka sama we wszystkich rozmiarach.",
-    "pt": "À unidade em XXXL: {items}, sem entrega. O preço por pack é igual em todos os tamanhos.",
-    "fi": "Yksittäin XXXL-koossa: {items}, ilman toimitusta. Pakettihinta on sama kaikissa kooissa.",
-    "sv": "Styckvis i XXXL: {items}, före frakt. Flerpackspriset är detsamma i alla storlekar."
+    "en": "Single items in XXXL: {items}, before delivery.",
+    "de": "Einzeln in XXXL: {items}, ohne Versand.",
+    "nl": "Per stuk in XXXL: {items}, zonder verzending.",
+    "fr": "À l'unité en XXXL : {items}, hors livraison.",
+    "es": "Por unidad en XXXL: {items}, sin envío.",
+    "it": "Pezzo singolo in XXXL: {items}, consegna esclusa.",
+    "pl": "Pojedyncze sztuki w XXXL: {items}, bez dostawy.",
+    "pt": "À unidade em XXXL: {items}, sem entrega.",
+    "fi": "Yksittäin XXXL-koossa: {items}, ilman toimitusta.",
+    "sv": "Styckvis i XXXL: {items}, före frakt."
 }
 
 def delivery_text(text, prices, lang):
@@ -367,6 +367,28 @@ def delivery_text(text, prices, lang):
         amount = f"{Decimal(str(prices.get(field, 0))):.2f}".removesuffix(".00")
         text = text.replace(token, amount if lang == "en" else amount.replace(".", ","))
     return text
+
+CALC_LIMIT = {
+    "en": "The estimate covers sizes up to and including XXL.",
+    "de": "Die Berechnung gilt bis einschließlich Größe XXL.",
+    "nl": "De berekening geldt tot en met maat XXL.",
+    "fr": "Le calcul va jusqu’à la taille XXL incluse.",
+    "es": "El cálculo incluye las tallas hasta la XXL inclusive.",
+    "it": "Il calcolo vale fino alla taglia XXL inclusa.",
+    "pl": "Kalkulacja obejmuje rozmiary do XXL włącznie.",
+    "pt": "O cálculo aplica-se até ao tamanho XXL inclusive.",
+    "fi": "Laskelma koskee kokoja XXL-kokoon asti, XXL mukaan lukien.",
+    "sv": "Beräkningen gäller till och med storlek XXL.",
+}
+
+def size_note(lang, prices, products):
+    names = PRICE_L10N[lang]["names"]
+    items = [f"{names.get(p['id'], p['id'])} {fmt_money(prices, lang, p['price_xxxl'])}"
+             for p in products if p.get("price_xxxl")]
+    if not items:
+        return ""
+    limit = CALC_LIMIT[lang] + " "
+    return " " + limit + XXXL_NOTE[lang].replace("{items}", ", ".join(items))
 
 def price_table_html(lang, ids=None):
     P = load_prices(lang)
@@ -388,10 +410,7 @@ def price_table_html(lang, ids=None):
             cells.append(f"<td><strong>{fmt_money(P, lang, total)}</strong><br><small>{fmt_money(P, lang, unit)} {L['each']}</small></td>")
         rows.append(f"<tr><td>{esc(L['names'].get(p['id'], p['id']))}</td>{''.join(cells)}</tr>")
     cap = delivery_text(L["caption"], P, lang).replace("{date}", P.get("checked", ""))
-    big = [p for p in prods if p.get("price_xxxl")]  # only single items cost more in XXXL
-    if big:
-        items = ", ".join(f"{L['names'].get(p['id'], p['id'])} {fmt_money(P, lang, p['price_xxxl'])}" for p in big)
-        cap += " " + XXXL_NOTE[lang].replace("{items}", items)
+    cap += size_note(lang, P, prods)
     return f'<table class="size price-table"><caption>{esc(cap)}</caption><thead><tr><th>{esc(L["product"])}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
 
 def calculator_html(lang, site):
@@ -418,7 +437,7 @@ def calculator_html(lang, site):
                  f'{fmt_money(P, lang, p["price"])}</option>')
     base = shop_url(lang, "/__PATH__", "calculator", raw=True)
     return f"""<div class="calc" data-ship="{ship}" data-free="{free}" data-cur="{P.get('currency', 'EUR')}" data-base="{esc(base)}" data-lang="{lang}">
-<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang))}</p>
+<h3>{esc(L['calc_h'])}</h3><p>{esc(delivery_text(L['calc_p'], P, lang) + size_note(lang, P, P['products']))}</p>
 <div class="calc-row"><label>{esc(L['product'])}<select class="calc-p">{opts}</select></label><label>{esc(L['qty'])}<input class="calc-q" type="number" min="1" max="10000" value="10"></label></div>
 <div class="calc-out"><div><span>{esc(L['total'])}</span><strong class="calc-t">–</strong></div><div><span>{esc(L['per_piece'])}</span><strong class="calc-u">–</strong></div></div>
 <a class="btn-red calc-go" href="{esc(shop_url(lang, '/collections/all', 'calculator'))}" rel="nofollow sponsored" target="_blank">{esc(L['go'])} →</a>
@@ -428,7 +447,7 @@ CALC_JS = """<script>
 document.querySelectorAll('.calc').forEach(function(c){
  var ship=parseFloat(c.dataset.ship),free=parseFloat(c.dataset.free||'0'),cur=c.dataset.cur||'EUR',lang=c.dataset.lang,base=c.dataset.base;
  var sel=c.querySelector('.calc-p'),q=c.querySelector('.calc-q'),t=c.querySelector('.calc-t'),u=c.querySelector('.calc-u'),go=c.querySelector('.calc-go');
- function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:0,maximumFractionDigits:2}).format(v);}
+ function f(v){return new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:cur,minimumFractionDigits:cur==="SEK"&&Number.isInteger(v)?0:2,maximumFractionDigits:2}).format(v);}
  function packTotal(packs,n){var best=[0];for(var i=1;i<=n;i++){best[i]=Infinity;for(var s in packs){s=+s;if(s<=i&&best[i-s]+packs[s]<best[i])best[i]=best[i-s]+packs[s];}}return best[n];}
  function run(){var n=Number(q.value),o=sel.options[sel.selectedIndex],packs=JSON.parse(o.dataset.packs);
   go.href=base.replace('/__PATH__',o.dataset.path);

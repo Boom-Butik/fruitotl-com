@@ -25,7 +25,7 @@
     },
     {
       "q": "Puis-je porter un T-shirt Fruit of the Loom en maillot de corps ?",
-      "a": "Oui. Le T-shirt Valueweight d'env. 165 g/m² est assez léger pour se porter sous une chemise, coûte 6,95 € et existe en 15 coloris jusqu'au 3XL. Le T-shirt col V reste caché sous un col ouvert ; les débardeurs dès 5,95 € sont l'option la plus légère."
+      "a": "Oui. Le T-shirt Valueweight d'env. 165 g/m² est assez léger pour se porter sous une chemise, coûte dès {{TEE:single}} € et existe en 15 coloris jusqu'au 3XL. Le T-shirt col V reste caché sous un col ouvert ; les débardeurs dès 5,95 € sont l'option la plus légère."
     }
   ],
   "related": [
