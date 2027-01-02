@@ -337,12 +337,16 @@ def read_page(path, lang):
             value = {"pack": total, "unit": total / int(size), "save": base * int(size) - total}[kind]
             if kind == "save" and value <= 0:
                 raise ValueError(f"No saving on {size} {item} in {path}")
-        elif re.fullmatch(r"hoodie(50|100|Each100)(?:\+\d+)?", key):
+        elif re.fullmatch(r"hoodie(20|50|100|Each100)(?:\+\d+)?", key):
             count, _, extra = key.partition("+")
             price = Decimal(str(items["hoodie"]["packs"]["10"]))
-            value = price * (5 if count == "hoodie50" else 10) + Decimal(extra or "0")
+            packs = {"hoodie20": 2, "hoodie50": 5, "hoodie100": 10, "hoodieEach100": 10}
+            value = price * packs[count] + Decimal(extra or "0")
             if count == "hoodieEach100":
                 value /= 100
+        elif key == "classDifference":
+            hoodie, crew = (Decimal(str(items[k]["packs"]["10"])) for k in ("hoodie", "sweatshirt"))
+            value = 3 * abs(hoodie - crew)
         elif key == "hoodieTwoFives":
             value = 2 * Decimal(str(items["hoodie"]["packs"]["5"]))
         elif re.fullmatch(r"(hundred|each100)\+\d+", key):
@@ -352,7 +356,7 @@ def read_page(path, lang):
         else:
             value = amounts[key]
         number = str(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
-        if lang == "sv" and (product or key in ("polo", "hoodie", "joggersPack10", "hoodTen", "zipThree")):
+        if lang == "sv" and (product or key.startswith("hoodie") or key in ("polo", "joggersPack10", "hoodTen", "zipThree")):
             number = format(value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP), ",.2f").replace(",", " ")
         compact = lang == "sv" or key.startswith(("hundred", "fifty")) or match[1].endswith(":compact")
         if compact and number.endswith(".00"):

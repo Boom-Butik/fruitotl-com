@@ -292,6 +292,21 @@ class PriceExamples(unittest.TestCase):
         self.assertEqual(self.render(text, "pt", hoodie=121.95), "609,75 1219,50 1419,50 14,20")
         self.assertEqual(self.render(text, "pl", hoodie=110), "550,00 1100,00 1300,00 13,00")
 
+    def test_hoodie_print_before_rounding(self):
+        text = "{{TEE:hoodie20}} {{TEE:hoodieEach100+251}}"
+        self.assertEqual(self.render(text, "fi", hoodie=121.95), "243,90 14,71")
+
+    def test_class_difference_uses_three_ten_packs(self):
+        prices = {"currency": "EUR", "shipping": 6, "free_shipping_from": 80,
+                  "products": [{"id": "t-shirt", "price": 7, "packs": {"3": 15, "5": 23, "10": 41}},
+                               {"id": "hoodie", "packs": {"10": 121.95}},
+                               {"id": "sweatshirt", "packs": {"10": 98.95}}]}
+        with patch.object(build, "load_prices", return_value=prices), \
+             patch.object(build, "read_json", return_value={"body_html": "{{TEE:classDifference:compact}}"}):
+            self.assertEqual(build.read_page("example.json", "fi")["body_html"], "69")
+            prices["products"][1]["packs"]["10"] = 122.45
+            self.assertEqual(build.read_page("example.json", "fi")["body_html"], "70,50")
+
     def test_round_only_after_calculating_totals(self):
         text = "{{TEE:each10}} {{TEE:hundred}} {{TEE:hundred+200}} {{TEE:each100+200}}"
         self.assertEqual(self.render(text), "4.10 409.50 609.50 6.10")
